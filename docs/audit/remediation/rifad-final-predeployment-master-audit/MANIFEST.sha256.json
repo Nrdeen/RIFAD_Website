@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-12-21T14:42:11.234Z",
+  "project": "saudiproje-main",
+  "archive": "RIFAD_PREDEPLOY_FINAL_HANDOVER.zip",
+  "sanitized": true,
+  "excluded": [
+    ".env",
+    "data/store.json",
+    "credentials"
+  ],
+  "files": [
+    {
+      "path": "00_INDEX.md",
+      "sha256": "d4660ad0ea5be2414365fe5cc91127fb5041905315bfcd18dbc89c9f1d086877",
+      "bytes": 1436
+    },
+    {
+      "path": "01_SCOPE_AND_BASELINE.md",
+      "sha256": "d0f11dc25575f2f701022f0be8a42e08252d7936e6923e49f7e3e12e8371e868",
+      "bytes": 565
+    },
+    {
+      "path": "02_RESTRICTIONS_AND_SAFETY.md",
+      "sha256": "8bbd9c1abae1c6ac079f54319ba730dd21db7030fa376d0f8b526e90dd72fa7b",
+      "bytes": 451
+    },
+    {
+      "path": "03_EVIDENCE_INVENTORY.md",
+      "sha256": "c3bed1c9db1897b84a480c52cd74b589b7eba8cdf12b7d307626856774016a2d",
+      "bytes": 623
+    },
+    {
+      "path": "04_ROLLBACK_SNAPSHOT.md",
+      "sha256": "1340a569bcb25962d9d58c22b536e5e3d69369420681ec0264c7b9f003d56fe5",
+      "bytes": 522
+    },
+    {
+      "path": "05_ROUTES_AND_OWNER_URLS.md",
+      "sha256": "092858fa05fe4d31e83659f49a594efdc6e043456a64c4f8c8ab9ed14d2b6312",
+      "bytes": 189
+    },
+    {
+      "path": "06_AUTH_AND_IDENTITY.md",
+      "sha256": "e501334d500e1232708a759c5d9d79eb696d2309448c86822a7d8698a250f018",
+      "bytes": 185
+    },
+    {
+      "path": "07_FINANCIAL_COMMISSION_PROMO.md",
+      "sha256": "cc159bb413eea8b6da7e6318facbe0583161cfc75ed003345de7bfca845c241a",
+      "bytes": 197
+    },
+    {
+      "path": "08_SUBSCRIPTION_ENTITLEMENTS.md",
+      "sha256": "6c163c878980b277d39aec0bfd35f6c8238229478899525eec6a6907ce68a71e",
+      "bytes": 149
+    },
+    {
+      "path": "09_SELLER_REPORT_APIS.md",
+      "sha256": "fcad3e20dcb98feefefbd9f36ca955a0ebc5f0e52f87bc44c058ed79c099bfc5",
+      "bytes": 187
+    },
+    {
+      "path": "10_ADMIN_ENTERPRISE_SECURITY.md",
+      "sha256": "947687678e17df1c3a92de098332580788a7412f63c67e29ba4359f10dff8ad5",
+      "bytes": 168
+    },
+    {
+      "path": "11_CMS_DYNAMIC_CONTENT.md",
+      "sha256": "bb9299bd62a44ff44e9be22482157cc1ddaf13e17592a66df158a3e0d76a2cb3",
+      "bytes": 147
+    },
+    {
+      "path": "12_NEWSLETTER.md",
+      "sha256": "b82599a2aa04dba2aa855d24ad9c828a7dfcd035b89f0ecb1a8771cce93747d1",
+      "bytes": 133
+    },
+    {
+      "path": "13_DATA_PROTECTION.md",
+      "sha256": "c3aae241246edc04b0ec085417a5fed4a6fa478e811500cfa93c33b43946533b",
+      "bytes": 179
+    },
+    {
+      "path": "14_POSTGRES_MIGRATIONS.md",
+      "sha256": "76b024a4f1566b857358b860389b4e83c40b4fc2543c966bbcaa5758a1f4ccd0",
+      "bytes": 250
+    },
+    {
+      "path": "15_AI_QUOTA_SECURITY.md",
+      "sha256": "33428c3643eb711684de7bcad6107152771e87e5d8c162c6e5595ac924f1abe3",
+      "bytes": 142
+    },
+    {
+      "path": "16_ACCOUNT_CENTER_PROFILE.md",
+      "sha256": "35d10f25b7fcb1ddc403a0bcfd8e2eaff0413eeffdb5b84e1a559fedfe5f01eb",
+      "bytes": 130
+    },
+    {
+      "path": "17_TRANSLATIONS_AR_EN.md",
+      "sha256": "98803786cd5497c4c3370c47e195ebd98802465f24a724a58c6f25aafd3b408f",
+      "bytes": 175
+    },
+    {
+      "path": "18_MOBILE_PWA_A11Y.md",
+      "sha256": "3c1068a2767c68b400ba3f85532ab0d11eec0172b06bed6daf757bcd9be22e38",
+      "bytes": 179
+    },
+    {
+      "path": "19_SECURITY_RBAC_HEADERS.md",
+      "sha256": "dd612ed4a888b3c18b38de728a70df43f8797acc2684d2e01bb5d7d27b2fc3fb",
+      "bytes": 148
+    },
+    {
+      "path": "20_BUILD_DEPLOY_READINESS.md",
+      "sha256": "1dca996523a4cf0f1b8affa5775cf757712347ce3b727aefc745aa72e21c8ebc",
+      "bytes": 172
+    },
+    {
+      "path": "21_NPM_AUDIT_CLASSIFICATION.md",
+      "sha256": "0b4f723632cc748e412b4d5468be01fd76117deea0b5cc8982902c429bf6ba45",
+      "bytes": 261
+    },
+    {
+      "path": "22_PERFORMANCE_NOTES.md",
+      "sha256": "514c7bc425577fe0b6573a65b897f634510995d67d2fc93dbb24d0264830d867",
+      "bytes": 137
+    },
+    {
+      "path": "23_BACKUP_DISASTER.md",
+      "sha256": "1e9968fc1284acb1b11e446fbedb38f8fdfdf6db0018d8b2c73c989a8ff61a4a",
+      "bytes": 145
+    },
+    {
+      "path": "24_LEGAL_CMS_FINANCIAL.md",
+      "sha256": "324dd7ef98a2d392ef98fb59897eef23fa85a29419866025e15b1a92594b07f7",
+      "bytes": 123
+    },
+    {
+      "path": "25_PREVIEW_VERIFICATION.md",
+      "sha256": "cc6a691705543cbe17d4997c1ea01cc031674bdfa5ee0d64bef7d3b1ce552420",
+      "bytes": 261
+    },
+    {
+      "path": "26_REUSED_EVIDENCE_MAP.md",
+      "sha256": "4b723ebef7b0e2fbdaf702ca6549a956b78221384478915e6ff2d514574ca77f",
+      "bytes": 176
+    },
+    {
+      "path": "27_DOMAIN_ACCEPTANCE_ROLLUP.md",
+      "sha256": "7076209ab4ad2ddd3e1467198dfd774f6ccfe678e0678ea73b6d140b853189bf",
+      "bytes": 275
+    },
+    {
+      "path": "28_USER_JOURNEYS_A_J.md",
+      "sha256": "3cfd268bb6146a4c1fb1e2302a1290945dbe82c054e68d2df7b895dc8610c174",
+      "bytes": 1244
+    },
+    {
+      "path": "29_FULL_TEST_RESULTS.md",
+      "sha256": "1584fcc5515f1da2c9ebffca1163d0550c20f6bb12f0c3cca3ef217b67e32f2c",
+      "bytes": 989
+    },
+    {
+      "path": "30_EVIDENCE_RECONCILIATION.md",
+      "sha256": "b771ef1ddd3673b5775552d544e4694684647579c89346be3c75b4831df407d5",
+      "bytes": 1791
+    },
+    {
+      "path": "31_DEFECT_REGISTER.md",
+      "sha256": "436d3d8027b17d5e3d3b63c01e27a96b253df91cb7b433d8a147a9121c865f89",
+      "bytes": 817
+    },
+    {
+      "path": "32_TECHNICAL_OPS_GUIDE.md",
+      "sha256": "c4de484dad9f97049f1d25c6d8af620cfba0a9ed9bd7b3465ced12c5cbfc9b33",
+      "bytes": 1155
+    },
+    {
+      "path": "33_OWNER_HANDBOOK_AR.md",
+      "sha256": "020acd411654c8bd2c4b7f5896747f38532b30d6f61a7d3106f380ee85032ca8",
+      "bytes": 1785
+    },
+    {
+      "path": "34_DOCUMENTATION_COMPLETION.md",
+      "sha256": "ddaf35d638c3b6863e96fae89c72cbdb54a29ef46695a0d0396521453ba6fb56",
+      "bytes": 587
+    },
+    {
+      "path": "35_FINAL_RELEASE_GATE_REPORT.md",
+      "sha256": "03a9e491ba3ea7bc193beac74fc03a7f7a97350466eac3aa2a0a42f40ff35545",
+      "bytes": 2026
+    },
+    {
+      "path": "evidence/29_FULL_TEST_RESULTS_RAW.txt",
+      "sha256": "f5bd20fd0efb37a5ddfa113116d97848dd6ce7f0b7576e87a881ed479d3b74b9",
+      "bytes": 40480
+    },
+    {
+      "path": "evidence/build-20261221.txt",
+      "sha256": "b42b0bf60147656c59ae0ecf363f0cbc1a2b770618a8fa4e1999339318ddabbc",
+      "bytes": 10344
+    },
+    {
+      "path": "evidence/journeys-smoke-20261221.json",
+      "sha256": "1b9ef15f3c739d5db88936f2f4b4a2867e92d7d292c0c69f4e23e9e2dcb9f401",
+      "bytes": 2452
+    },
+    {
+      "path": "evidence/lint-20261221.txt",
+      "sha256": "059776bd59b98c46c5f7929b4526ae722c37dc0f72571fe3f892299f2be816a4",
+      "bytes": 450
+    },
+    {
+      "path": "evidence/npm-audit-20261221.json",
+      "sha256": "40d1725b72b0d4b298789015d92b06802cb43385ae63f4ed3d367da0ac1c56ec",
+      "bytes": 2809
+    }
+  ]
+}

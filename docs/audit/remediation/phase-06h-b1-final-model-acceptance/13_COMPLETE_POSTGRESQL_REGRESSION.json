@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "006H-B2-PRE-PG-REGRESSION.v1",
+  "executedAt": "2026-12-19T12:10:00+03:00",
+  "harness": {
+    "script": "scripts/pg17-isolated-harness.mjs",
+    "command": "start",
+    "manifest": "docs/audit/remediation/phase-03c/harness-manifest.json",
+    "port": 15433,
+    "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\mirbah-pg-isolated.env",
+    "productionPgTouched": false
+  },
+  "envLoad": "Process env set from mirbah-pg-isolated.env keys (DATABASE_URL, PGHOST, STORAGE_BACKEND=postgres, RATE_LIMIT_BACKEND=postgres) before npm test",
+  "npmTest": {
+    "command": "npm test",
+    "exitCode": 0,
+    "tests": 199,
+    "pass": 199,
+    "fail": 0,
+    "skipped": 0,
+    "previouslySkippedResolved": [
+      "phase06cb-admin-closure PG conversations",
+      "phase06d postgres report jobs fail-closed",
+      "phase07-workflow-parity PG isolated",
+      "phase3-postgres SEC-RATE-01 + discovery",
+      "sec-ai-phase05 + phase05a postgres budget/quota tests"
+    ],
+    "note": "Suite grew +9 tests (shared quota integration + prior unit tests); 0 skips with PG env loaded"
+  }
+}

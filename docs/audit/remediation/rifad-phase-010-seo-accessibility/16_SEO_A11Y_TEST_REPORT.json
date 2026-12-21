@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-12-19T13:45:00+03:00",
+  "npmTest": { "total": 215, "pass": 215, "fail": 0, "baseline": 204, "new": 11 },
+  "newSuites": [
+    "tests/unit/seo-sitemap.test.ts",
+    "tests/unit/seo-head.test.ts",
+    "tests/integration/seo-routes.test.ts"
+  ],
+  "axe": { "status": "not_run", "note": "@axe-core/playwright not in project; manual 010B checklist in 11" }
+}

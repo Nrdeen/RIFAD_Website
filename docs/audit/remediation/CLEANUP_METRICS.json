@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2025-12-21T18:15:00+03:00",
+  "beforeBytesApprox": 2105136192,
+  "afterBytes": 1046564974,
+  "afterBytesWithRebuiltDistApprox": 1163564974,
+  "savedBytesApprox": 1058571218,
+  "archivedRootsBytes": 936571218,
+  "distAndTempsBytesApprox": 122000000,
+  "zip": "C:\\Users\\nrdan\\Desktop\\RIFAD_HISTORICAL_DEVELOPMENT_ARCHIVE.zip",
+  "zipBytes": 623972848,
+  "zipSha256": "8559B5A63ED2231BF87BD165D58DA0C75CDF6DFA898CCE8478FC6BE339C8C99F",
+  "manifest": "C:\\Users\\nrdan\\Desktop\\RIFAD_HISTORICAL_DEVELOPMENT_ARCHIVE.manifest.json",
+  "remainingNote": ".historical-archive-staging empty dir may remain until next reboot if file lock persists"
+}

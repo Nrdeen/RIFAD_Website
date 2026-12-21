@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-17T18:17:35.673Z",
+  "jsonIsolated": {
+    "health": 200,
+    "listings": 200,
+    "bootstrap": 200,
+    "listingCount": 3,
+    "sellerCount": 4
+  },
+  "pgIsolated": {
+    "health": 200,
+    "listings": 200,
+    "bootstrap": 200,
+    "listingCount": 3,
+    "sellerCount": 3
+  },
+  "parityNotes": "Counts may differ by seed; parity asserts HTTP 200 on health/listings/bootstrap endpoints."
+}

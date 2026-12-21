@@ -1,0 +1,11 @@
+{
+  "capturedAt": "2026-12-19T13:45:00+03:00",
+  "port3002": "not used",
+  "harness": "tests/integration/seo-routes.test.ts",
+  "checks": [
+    { "id": "robots", "status": "PASS" },
+    { "id": "sitemap-index", "status": "PASS", "requires": "APP_URL in isolated env" },
+    { "id": "crawler-html", "status": "PASS", "trigger": "X-Seo-Crawler: 1" },
+    { "id": "public-config-api", "status": "PASS" }
+  ]
+}

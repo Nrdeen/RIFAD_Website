@@ -1,0 +1,32 @@
+{
+  "capturedAt": "2026-12-19T13:30:00+03:00",
+  "totalTests": 204,
+  "newTests": [
+    "tests/integration/site-search-api-correctness.test.ts",
+    "tests/unit/listing-query-search.test.ts"
+  ],
+  "cases": [
+    {
+      "id": "legacy-beyond-1500-ar",
+      "api": "GET /api/v1/search",
+      "dataset": "1600 fillers + 1 legacy marker",
+      "result": "PASS"
+    },
+    {
+      "id": "legacy-en-needle",
+      "api": "GET /api/v1/search?q=rifad009a-legacy-needle",
+      "result": "PASS"
+    },
+    {
+      "id": "search-doc-marker-unit",
+      "file": "listing-query-search.test.ts",
+      "result": "PASS"
+    },
+    {
+      "id": "pg-smoke",
+      "skipWhen": "no PG17 isolated env",
+      "result": "PASS when PG env present"
+    }
+  ],
+  "existingSuite": "tests/unit/site-search.test.ts unchanged PASS"
+}

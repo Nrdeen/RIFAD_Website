@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-12-18T16:36:58.059Z",
+  "samples": [
+    {
+      "reportType": "executive",
+      "locale": "ar",
+      "file": "executive-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "executive",
+      "locale": "en",
+      "file": "executive-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "financial",
+      "locale": "ar",
+      "file": "financial-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": 1100,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "financial",
+      "locale": "en",
+      "file": "financial-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": 1100,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "user",
+      "locale": "ar",
+      "file": "user-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "user",
+      "locale": "en",
+      "file": "user-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "breeder",
+      "locale": "ar",
+      "file": "breeder-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "breeder",
+      "locale": "en",
+      "file": "breeder-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "marketplace",
+      "locale": "ar",
+      "file": "marketplace-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "marketplace",
+      "locale": "en",
+      "file": "marketplace-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "moderation",
+      "locale": "ar",
+      "file": "moderation-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "moderation",
+      "locale": "en",
+      "file": "moderation-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "security_ops",
+      "locale": "ar",
+      "file": "security_ops-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "security_ops",
+      "locale": "en",
+      "file": "security_ops-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "support",
+      "locale": "ar",
+      "file": "support-ar.xlsx",
+      "bytes": 7299,
+      "sha256": "319AA77A0EFEF2DCA687ED00ED58AF956F6CF3C6A42CB8A3FA83F4984AE295F2",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    },
+    {
+      "reportType": "support",
+      "locale": "en",
+      "file": "support-en.xlsx",
+      "bytes": 7236,
+      "sha256": "508B4B4DF57C2B904CC3D822D4B45A0B60101A41E36AED8B480F1B1C141A075C",
+      "financialTotalCommissionSar": null,
+      "checksum": "bbe5457543d46f09"
+    }
+  ]
+}

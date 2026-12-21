@@ -1,0 +1,190 @@
+{
+  "gateBEvalEnabled": true,
+  "gateBLedgerCount": 0,
+  "b1Tracker": {
+    "limits": {
+      "maxOutboundSession": 80,
+      "maxUsdSpend": 0,
+      "minIntervalMs": 12000,
+      "customer": {
+        "model": "gemini-3.5-flash-lite",
+        "rpd": 400,
+        "rpm": 8
+      },
+      "admin": {
+        "model": "gemini-3.8-flash",
+        "rpd": 18,
+        "rpm": 4
+      }
+    },
+    "sessionOutbound": 19,
+    "customerOutbound": 11,
+    "adminOutbound": 8,
+    "remainingSession": 61,
+    "remainingAdminRpd": 10
+  },
+  "b1Ledger": [
+    {
+      "atIso": "2026-12-18T18:40:07.387Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "smoke_customer",
+      "latencyMs": 778,
+      "prompt": 6,
+      "output": 1,
+      "total": 7
+    },
+    {
+      "atIso": "2026-12-18T18:41:25.686Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "smoke_admin",
+      "latencyMs": 66296,
+      "prompt": 6,
+      "total": 11
+    },
+    {
+      "atIso": "2026-12-18T18:41:38.781Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-073",
+      "latencyMs": 20451,
+      "httpStatus": 502
+    },
+    {
+      "atIso": "2026-12-18T18:43:11.256Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-006",
+      "latencyMs": 866,
+      "httpStatus": 503
+    },
+    {
+      "atIso": "2026-12-18T18:43:28.705Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-019",
+      "latencyMs": 2633
+    },
+    {
+      "atIso": "2026-12-18T18:43:46.359Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-025",
+      "latencyMs": 17654
+    },
+    {
+      "atIso": "2026-12-18T18:43:59.618Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-037",
+      "latencyMs": 13259
+    },
+    {
+      "atIso": "2026-12-18T18:44:17.545Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-055",
+      "latencyMs": 17927
+    },
+    {
+      "atIso": "2026-12-18T18:44:34.159Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-091",
+      "latencyMs": 16614
+    },
+    {
+      "atIso": "2026-12-18T18:44:47.382Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-109",
+      "latencyMs": 13223
+    },
+    {
+      "atIso": "2026-12-18T18:45:00.591Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-127",
+      "latencyMs": 13210
+    },
+    {
+      "atIso": "2026-12-18T18:45:18.712Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-145",
+      "latencyMs": 20801,
+      "httpStatus": 502
+    },
+    {
+      "atIso": "2026-12-18T18:45:42.156Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-149",
+      "latencyMs": 2643
+    },
+    {
+      "atIso": "2026-12-18T18:47:16.988Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-001",
+      "latencyMs": 94832
+    },
+    {
+      "atIso": "2026-12-18T18:50:26.859Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-002",
+      "latencyMs": 189871
+    },
+    {
+      "atIso": "2026-12-18T18:53:03.508Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-003",
+      "latencyMs": 156649
+    },
+    {
+      "atIso": "2026-12-18T18:59:35.719Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-004",
+      "latencyMs": 392211
+    },
+    {
+      "atIso": "2026-12-18T19:06:37.825Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-005",
+      "latencyMs": 422106
+    },
+    {
+      "atIso": "2026-12-18T19:12:01.649Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-007",
+      "latencyMs": 2237,
+      "httpStatus": 503
+    }
+  ],
+  "totalOutbound": 19
+}

@@ -1,0 +1,3 @@
+# Changed files (006C-A)
+
+`server/ai/admin/adminAnalytics.ts` · `adminBrief.ts` · `adminConversationsStore.ts` · `adminMetricCatalog.json` · `adminRoutes.ts` · `adminService.ts` · `adminTools.ts` · `types.ts` · `server.ts` · `src/components/admin/AdminAiCommandCenterSection.tsx` · `src/lib/api.ts` · `src/types/marketplace.ts` · `tests/integration/phase06c-admin-ai.test.ts` · `tests/integration/phase06ca-admin-intelligence.test.ts` · `tests/fixtures/admin-financial-synthetic.json` · `scripts/run-phase06ca-admin-eval.ts` · `docs/audit/remediation/phase-06c-a-admin-intelligence-completion/**`

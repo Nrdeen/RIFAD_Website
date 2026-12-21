@@ -1,0 +1,23 @@
+{
+  "phase": "RIFAD-014C",
+  "verdict": "PARTIAL",
+  "tests": { "pass": 266, "fail": 0, "verdict": "PASS" },
+  "a11yAxeMatrix": {
+    "scans": 28,
+    "violationCountSumBefore": 48,
+    "violationCountSumAfter": 12,
+    "ruleNodesBefore": {
+      "color-contrast": 70,
+      "region": 56,
+      "landmark-unique": 4,
+      "label-content-name-mismatch": 4
+    },
+    "ruleNodesAfter": { "color-contrast": 70 },
+    "semanticVerdict": "PASS",
+    "contrastVerdict": "BLOCKED_OWNER_APPROVAL"
+  },
+  "blockers": ["color-contrast token palette owner approval"],
+  "port3002Untouched": true,
+  "khaledAdminUntouched": true,
+  "commitPushDeploy": false
+}

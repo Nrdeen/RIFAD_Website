@@ -1,0 +1,11 @@
+{
+  "scannedAt": "2026-12-19T16:28:31.412Z",
+  "files": {
+    "src/App.tsx": "e722647051615d3374fd1b7d04bdc69d6a940a565c83ef7d7dbd593a145a297f",
+    "src/components/AuthView.tsx": "ae87d3294494d0ecadd6324c3ca4e5253f74ec3547832266a883e0f2b1df5961",
+    "src/components/Header.tsx": "9901af709a54840ab7d26c7341499e23009570e9bf9ad462b9eb69689ae7ee29",
+    "src/lib/brand.ts": "b6b6fccd35d4849701059eaf7465313c6fb3c161a6f31c03ba9e4fff2e579600",
+    "server.ts": "f89a800b66af807a673309431875310cb24048fbb5e4630a390a32090b3bcbf7",
+    "package.json": "b4c45d8c80466e2918011d4aceadd17bfb085d382462d023f02bd6db028e1649"
+  }
+}

@@ -1,0 +1,20 @@
+# RIFAD-014A — Advanced verification index
+
+| § | Document |
+|---|----------|
+| 01 | `01_EXECUTIVE_SUMMARY.md` |
+| 02 | `02_BASELINE_REGRESSION.md` |
+| 03 | `03_ADVERSARIAL_SECURITY_MATRIX.json` |
+| 04 | `04_RBAC_VERIFICATION.md` |
+| 05 | `05_MFA_ADVERSARIAL.md` |
+| 06 | `06_PG_CONCURRENCY.md` |
+| 07 | `07_AUDIT_AND_WEBSOCKET.md` |
+| 08 | `08_FAILURE_SCENARIOS.md` |
+| 09 | `09_A11Y_VIOLATION_INVENTORY.md` |
+| 10 | `10_A11Y_BEFORE_AFTER_MATRIX.json` |
+| 11 | `11_LOAD_TIER_MEASUREMENTS.json` |
+| 12 | `12_AI_B2_REGRESSION.md` |
+| 13 | `13_LINT_CLEANUP.md` |
+| 14 | `14_FINAL_GATE_EVIDENCE.md` |
+| 15 | `15_BLOCKERS_AND_RESOURCE_LIMITS.md` |
+| 22 | `22_SCORECARD.json` |

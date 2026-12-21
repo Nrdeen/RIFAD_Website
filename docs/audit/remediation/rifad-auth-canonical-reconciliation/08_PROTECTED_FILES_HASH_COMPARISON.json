@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-19T15:09:48.118Z",
+  "cwd": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "files": {
+    "src/components/Header.tsx": {
+      "type": "file",
+      "sha256": "507f39c3d56f0943a25ed2d3b2aea90eb506fd32c232033a7aa48015ec1a39a0",
+      "bytes": 99224
+    },
+    "src/components/Footer.tsx": {
+      "type": "file",
+      "sha256": "41b0eab062eb875690440339d3ff6102a859e9c9c3eb84c5b67a96184e52758a",
+      "bytes": 26104
+    },
+    "src/components/ListingCard.tsx": {
+      "type": "file",
+      "sha256": "4f14bc25ef6275add770afb9c3b60f980859fc5d61a9ce2e2c67665e0b2a8e90",
+      "bytes": 11543
+    },
+    "src/components/AccountCenterView.tsx": {
+      "type": "file",
+      "sha256": "ec7d8f0b5d9ed073f33bd7cc645cb56a7be0079f9f681d23f23f8b063e03db74",
+      "bytes": 14527
+    },
+    "src/components/accountCenter/config/routes.ts": {
+      "type": "file",
+      "sha256": "82ea4bd72e19a4cf262a23a4796f139ae3c454333bb79103f0618e537c8e608e",
+      "bytes": 6971
+    },
+    "src/components/admin/AdminDashboardPanel.tsx": {
+      "error": "missing"
+    },
+    "src/components/AiAssistantWidget.tsx": {
+      "type": "file",
+      "sha256": "76505de4a20ee03ce545326f70b963cac28c440e3dd9a445003090ad5f4e8887",
+      "bytes": 132243
+    },
+    "server/auth/routes.ts": {
+      "type": "file",
+      "sha256": "d24b2a64d8ef150f860df36ed1937d7d9c13b2825411199ccecc290271e5b7ab",
+      "bytes": 49786
+    },
+    "server/auth/passwordPolicy.ts": {
+      "type": "file",
+      "sha256": "a3088bc4e0c5c6e81dc7599e11de933bdf271c367c1db82b85d215fc395d3654",
+      "bytes": 2782
+    },
+    "drizzle/migrations": {
+      "error": "missing"
+    }
+  }
+}

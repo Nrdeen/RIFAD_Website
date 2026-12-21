@@ -1,0 +1,9 @@
+{
+  "scannedAt": "2026-12-19T17:04:24.747Z",
+  "phase": "015A-pre-edit",
+  "files": {
+    "src/index.css": "5c0d33bbd4fd211ac80afcb8dc87c93a5e6e84c0e57d3a676c5598fd83c7c3ba",
+    "src/App.tsx": "e722647051615d3374fd1b7d04bdc69d6a940a565c83ef7d7dbd593a145a297f",
+    "src/components/AuthView.tsx": "ae87d3294494d0ecadd6324c3ca4e5253f74ec3547832266a883e0f2b1df5961"
+  }
+}

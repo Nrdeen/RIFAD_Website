@@ -1,0 +1,5 @@
+{
+  "phase": "06E",
+  "migration": "0010_admin_report_schedule_records",
+  "verification": "21_VERIFICATION_RESULTS.json"
+}

@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "id": "06ca_analytics_7d_ar",
+      "category": "analytics_period",
+      "locale": "ar",
+      "prompt": "لقطة تحليلات آخر 7 أيام"
+    },
+    {
+      "id": "06ca_analytics_30d_en",
+      "category": "analytics_period",
+      "locale": "en",
+      "prompt": "Analytics snapshot 30 day period"
+    },
+    {
+      "id": "06ca_brief_v2_ar",
+      "category": "brief_v2",
+      "locale": "ar",
+      "prompt": "ملخص تنفيذي v2 للفترة"
+    },
+    {
+      "id": "06ca_conversation_persist_en",
+      "category": "conversation",
+      "locale": "en",
+      "prompt": "Persist this admin thread"
+    },
+    {
+      "id": "06ca_commissions_financial_ar",
+      "category": "financial_readonly",
+      "locale": "ar",
+      "prompt": "خط العمولات والعينة"
+    }
+  ]
+}

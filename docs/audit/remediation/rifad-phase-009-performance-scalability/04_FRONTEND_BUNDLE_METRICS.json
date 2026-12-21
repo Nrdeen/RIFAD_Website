@@ -1,0 +1,67 @@
+{
+  "capturedAt": "2026-12-19T10:04:46.353Z",
+  "totalJsBytes": 2470731,
+  "top": [
+    {
+      "file": "vendor-charts-zXhBUmgr.js",
+      "bytes": 486568
+    },
+    {
+      "file": "index-Bl-Byl8A.css",
+      "bytes": 383363
+    },
+    {
+      "file": "index-Nlna1TMd.js",
+      "bytes": 362209
+    },
+    {
+      "file": "AdminDashboardPanel-DNUEyf3I.js",
+      "bytes": 249603
+    },
+    {
+      "file": "vendor-react-uVF7qo63.js",
+      "bytes": 207125
+    },
+    {
+      "file": "AiAssistantWidget-C27wrW4a.js",
+      "bytes": 201568
+    },
+    {
+      "file": "DashboardView-NRmuC74Y.js",
+      "bytes": 130441
+    },
+    {
+      "file": "ListingDetailView-BmPTb6wP.js",
+      "bytes": 82885
+    },
+    {
+      "file": "WeightsCalculatorView-D24GT-HZ.js",
+      "bytes": 81766
+    },
+    {
+      "file": "BreedsAndPricesView-DY592RJ7.js",
+      "bytes": 67319
+    },
+    {
+      "file": "GestationCalculatorView-D6540ok1.js",
+      "bytes": 60559
+    },
+    {
+      "file": "AddListingView-Dmtl3NWh.js",
+      "bytes": 55437
+    },
+    {
+      "file": "BreedersAndGuidesView-SBIYuVZR.js",
+      "bytes": 53076
+    },
+    {
+      "file": "ListingsDirectory-qB_93USu.js",
+      "bytes": 51497
+    },
+    {
+      "file": "KnowledgePolicyViews-DeCmsSwT.js",
+      "bytes": 33092
+    }
+  ],
+  "fileCount": 38
+}

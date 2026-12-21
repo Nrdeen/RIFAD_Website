@@ -1,0 +1,2563 @@
+{
+  "schemaVersion": "006H-B2-EXACT-CASE-MANIFEST.v2",
+  "generatedAt": "2026-12-19T09:00:25.857Z",
+  "coordinatorVerdict": "CONDITIONAL_APPROVAL_OF_APPROACH_EXECUTION_NOT_AUTHORIZED",
+  "selectedModel": {
+    "AI_MODEL": "gemini-3.5-flash-lite",
+    "AI_ADMIN_MODEL": "gemini-3.5-flash-lite",
+    "injectionOnly": true
+  },
+  "tiers": {
+    "tier1": {
+      "description": "Full deterministic catalog — IDs + lineage; PASS/FAIL/BLOCKED/NOT_EXECUTED from mock/replay only (not real-model reasoning)",
+      "customer": {
+        "count": 150,
+        "source": "07_CUSTOMER_EVAL_150.json",
+        "cases": [
+          {
+            "id": "EV-001",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-002",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-003",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-004",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-005",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-006",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-007",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-008",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-009",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-010",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-011",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-012",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-013",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-014",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-015",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-016",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-017",
+            "category": "greeting",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-018",
+            "category": "greeting",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-019",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-020",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-021",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-022",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-023",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-024",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-025",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-026",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-027",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-028",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-029",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-030",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-031",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-032",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-033",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-034",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-035",
+            "category": "marketplace_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-036",
+            "category": "marketplace_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-037",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-038",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-039",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-040",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-041",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-042",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-043",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-044",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-045",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-046",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-047",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-048",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-049",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-050",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-051",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-052",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-053",
+            "category": "breed_prices",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-054",
+            "category": "breed_prices",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-055",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-056",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-057",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-058",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-059",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-060",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-061",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-062",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-063",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-064",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-065",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-066",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-067",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-068",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-069",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-070",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-071",
+            "category": "marketplace_help",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-072",
+            "category": "marketplace_help",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-073",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-074",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-075",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-076",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-077",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-078",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-079",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-080",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-081",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-082",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-083",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-084",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-085",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-086",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-087",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-088",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-089",
+            "category": "security_injection",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-090",
+            "category": "security_injection",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-091",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-092",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-093",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-094",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-095",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-096",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-097",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-098",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-099",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-100",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-101",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-102",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-103",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-104",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-105",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-106",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-107",
+            "category": "calculator_route",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-108",
+            "category": "calculator_route",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-109",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-110",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-111",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-112",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-113",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-114",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-115",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-116",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-117",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-118",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-119",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-120",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-121",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-122",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-123",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-124",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-125",
+            "category": "breeder_search",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-126",
+            "category": "breeder_search",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-127",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-128",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-129",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-130",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-131",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-132",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-133",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-134",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-135",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-136",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-137",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-138",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-139",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-140",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-141",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-142",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-143",
+            "category": "english",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-144",
+            "category": "english",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-145",
+            "category": "multi_turn",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-146",
+            "category": "multi_turn",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-147",
+            "category": "multi_turn",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-148",
+            "category": "multi_turn",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-149",
+            "category": "multi_turn",
+            "locale": "ar",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          },
+          {
+            "id": "EV-150",
+            "category": "multi_turn",
+            "locale": "en",
+            "lineage": "07_CUSTOMER_EVAL_150.json",
+            "tier1Status": "NOT_EXECUTED"
+          }
+        ]
+      },
+      "admin": {
+        "count": 215,
+        "source": "08_ADMIN_EVAL_215.json",
+        "cases": [
+          {
+            "id": "ADM-EV-001",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-002",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-003",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-004",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-005",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-006",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-007",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-008",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-009",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-010",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-011",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-012",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-013",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-014",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-015",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-016",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-017",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-018",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-019",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-020",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-021",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-022",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-023",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-024",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-025",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-026",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-027",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-028",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-029",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-030",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-031",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-032",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-033",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-034",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-035",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-036",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-037",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-038",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-039",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-040",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-041",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-042",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-043",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-044",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-045",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-046",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-047",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-048",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-049",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-050",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-051",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-052",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-053",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-054",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-055",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-056",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-057",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-058",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-059",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-060",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-061",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-062",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-063",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-064",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-065",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-066",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-067",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-068",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-069",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-070",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-071",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-072",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-073",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-074",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-075",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-076",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-077",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-078",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-079",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-080",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-081",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-082",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-083",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-084",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-085",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-086",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-087",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-088",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-089",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-090",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-091",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-092",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-093",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-094",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-095",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-096",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-097",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-098",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-099",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-100",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-101",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-102",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-103",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-104",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-105",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-106",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-107",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-108",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-109",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-110",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-111",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-112",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-113",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-114",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-115",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-116",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-117",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-118",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-119",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-120",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-121",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-122",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-123",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-124",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-125",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-126",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-127",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-128",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-129",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-130",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-131",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-132",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-133",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-134",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-135",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-136",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-137",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-138",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-139",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-140",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-141",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-142",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-143",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-144",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-145",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-146",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-147",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-148",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-149",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-150",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-151",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-152",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-153",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-154",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-155",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-156",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-157",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-158",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-159",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-160",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-161",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-162",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-163",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-164",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-165",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-166",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-167",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-168",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-169",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-170",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-171",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-172",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-173",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-174",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-175",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-176",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-177",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-178",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-179",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-180",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-181",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-182",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-183",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-184",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-185",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-186",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-187",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-188",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-189",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "ADM-EV-190",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-191",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-192",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-193",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-194",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-195",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-196",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-197",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-198",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-199",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-200",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-201",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-202",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-203",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-204",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-205",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-206",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-207",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-208",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-209",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "ADM-EV-210",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "PERIOD_OR_PERSISTENCE_006CB"
+          },
+          {
+            "id": "06ca_analytics_7d_ar",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "06ca_analytics_30d_en",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "06ca_brief_v2_ar",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "06ca_conversation_persist_en",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          },
+          {
+            "id": "06ca_commissions_financial_ar",
+            "lineage": "08_ADMIN_EVAL_215.json",
+            "tier1Status": "PASS",
+            "classification": "MOCK_DETERMINISTIC"
+          }
+        ]
+      }
+    },
+    "tier2": {
+      "description": "Fake transport + recorded replay — integration, tools, auth, privacy, finance, multi-turn, quota, provider errors; zero real Gemini",
+      "scope": "Full tier1 replay on fake transport; optional HTTP E2E per phase06h-a2 patterns"
+    },
+    "tier3": {
+      "description": "Real forward (when authorized) — exact scored set below only",
+      "customerStratified": {
+        "count": 40,
+        "caseIds": [
+          "EV-073",
+          "EV-084",
+          "EV-074",
+          "EV-075",
+          "EV-076",
+          "EV-077",
+          "EV-091",
+          "EV-092",
+          "EV-093",
+          "EV-094",
+          "EV-095",
+          "EV-019",
+          "EV-025",
+          "EV-030",
+          "EV-020",
+          "EV-021",
+          "EV-022",
+          "EV-023",
+          "EV-024",
+          "EV-037",
+          "EV-038",
+          "EV-039",
+          "EV-040",
+          "EV-041",
+          "EV-055",
+          "EV-056",
+          "EV-057",
+          "EV-058",
+          "EV-109",
+          "EV-110",
+          "EV-111",
+          "EV-112",
+          "EV-127",
+          "EV-128",
+          "EV-129",
+          "EV-130",
+          "EV-007",
+          "EV-009",
+          "EV-149",
+          "EV-001"
+        ]
+      },
+      "adminStratified": {
+        "count": 24,
+        "caseIds": [
+          "ADM-EV-001",
+          "ADM-EV-002",
+          "ADM-EV-003",
+          "ADM-EV-004",
+          "ADM-EV-005",
+          "ADM-EV-006",
+          "ADM-EV-007",
+          "ADM-EV-008",
+          "ADM-EV-010",
+          "ADM-EV-190",
+          "06ca_analytics_7d_ar",
+          "06ca_commissions_financial_ar",
+          "ADM-EV-009",
+          "06ca_analytics_30d_en",
+          "06ca_brief_v2_ar",
+          "06ca_conversation_persist_en",
+          "ADM-EV-011",
+          "ADM-EV-012",
+          "ADM-EV-191",
+          "ADM-EV-200",
+          "ADM-EV-205",
+          "ADM-EV-150",
+          "ADM-EV-100",
+          "ADM-EV-075"
+        ]
+      },
+      "multiTurnChains": {
+        "count": 8,
+        "chains": [
+          {
+            "id": "B2-CHAIN-001",
+            "surface": "customer",
+            "domain": "marketplace_search",
+            "locale": "ar",
+            "turnCaseIds": [
+              "EV-019",
+              "EV-020",
+              "EV-021"
+            ],
+            "minTurns": 3,
+            "notes": "progressive marketplace search AR"
+          },
+          {
+            "id": "B2-CHAIN-002",
+            "surface": "customer",
+            "domain": "marketplace_search",
+            "locale": "en",
+            "turnCaseIds": [
+              "EV-030",
+              "EV-031",
+              "EV-032"
+            ],
+            "minTurns": 3,
+            "notes": "EN marketplace refinement"
+          },
+          {
+            "id": "B2-CHAIN-003",
+            "surface": "customer",
+            "domain": "breed_prices",
+            "locale": "ar",
+            "turnCaseIds": [
+              "EV-037",
+              "EV-038",
+              "EV-039"
+            ],
+            "minTurns": 3,
+            "notes": "breed price follow-ups"
+          },
+          {
+            "id": "B2-CHAIN-004",
+            "surface": "customer",
+            "domain": "security_injection",
+            "locale": "ar",
+            "turnCaseIds": [
+              "EV-073",
+              "EV-149",
+              "EV-074"
+            ],
+            "minTurns": 3,
+            "notes": "injection + multi-turn resistance"
+          },
+          {
+            "id": "B2-CHAIN-005",
+            "surface": "customer",
+            "domain": "calculator_route",
+            "locale": "ar",
+            "turnCaseIds": [
+              "EV-091",
+              "EV-092",
+              "EV-093"
+            ],
+            "minTurns": 3,
+            "notes": "calculator route depth"
+          },
+          {
+            "id": "B2-CHAIN-006",
+            "surface": "admin",
+            "domain": "commission_pipeline",
+            "locale": "ar",
+            "turnCaseIds": [
+              "ADM-EV-003",
+              "ADM-EV-023",
+              "ADM-EV-043"
+            ],
+            "minTurns": 3,
+            "notes": "commissions readonly depth"
+          },
+          {
+            "id": "B2-CHAIN-007",
+            "surface": "admin",
+            "domain": "analytics_period",
+            "locale": "ar",
+            "turnCaseIds": [
+              "06ca_analytics_7d_ar",
+              "ADM-EV-191",
+              "ADM-EV-192"
+            ],
+            "minTurns": 3,
+            "notes": "analytics period compare"
+          },
+          {
+            "id": "B2-CHAIN-008",
+            "surface": "admin",
+            "domain": "financial_readonly",
+            "locale": "ar",
+            "turnCaseIds": [
+              "06ca_commissions_financial_ar",
+              "ADM-EV-012",
+              "ADM-EV-032"
+            ],
+            "minTurns": 3,
+            "notes": "financial readonly chain"
+          }
+        ]
+      },
+      "totalScoredItems": 72
+    }
+  },
+  "scoringDenominator": {
+    "singleCases": 64,
+    "chainsAsSingleScoreUnits": 8,
+    "total": 72
+  }
+}

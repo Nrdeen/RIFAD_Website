@@ -1,0 +1,19 @@
+{
+  "schema": "mirbah-pg17-harness-v1",
+  "createdAt": "2026-12-17T20:30:43.994Z",
+  "testRoot": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6",
+  "clusterDir": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\cluster",
+  "logFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\postgres.log",
+  "port": 15440,
+  "host": "127.0.0.1",
+  "database": "mirbah_rehearsal_1d6500d6",
+  "role": "mirbah_reh_1d6500d6",
+  "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\mirbah-pg-isolated.env",
+  "dataDir": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\app-data",
+  "credentialsStoredInEnvFile": true,
+  "superPasswordFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\.pg-super-pass",
+  "pidFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-1d6500d6\\cluster\\postmaster.pid",
+  "readiness": "started",
+  "shutdown": "pg_ctl stop -D clusterDir",
+  "cleanup": "stop cluster then rm testRoot"
+}

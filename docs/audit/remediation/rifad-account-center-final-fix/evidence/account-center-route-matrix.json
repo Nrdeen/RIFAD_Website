@@ -1,0 +1,61 @@
+{
+  "base": "http://127.0.0.1:3002",
+  "at": "2026-12-21T11:12:16.276Z",
+  "results": [
+    {
+      "path": "/profile",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/overview",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/messages",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/favorites",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/my-listings",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/analytics",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/subscription",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/settings",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/notifications",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/command",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    },
+    {
+      "path": "/dashboard/financials",
+      "ok": true,
+      "heading": "لوحة التحكم | رِفاد"
+    }
+  ]
+}

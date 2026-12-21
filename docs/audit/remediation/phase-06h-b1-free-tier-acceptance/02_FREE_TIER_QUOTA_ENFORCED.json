@@ -1,0 +1,44 @@
+{
+  "limits": {
+    "maxOutboundSession": 80,
+    "maxUsdSpend": 0,
+    "minIntervalMs": 12000,
+    "customer": {
+      "model": "gemini-3.5-flash-lite",
+      "rpd": 400,
+      "rpm": 8
+    },
+    "admin": {
+      "model": "gemini-3.8-flash",
+      "rpd": 18,
+      "rpm": 4
+    }
+  },
+  "runtimeEnv": {
+    "MIRBAH_GATE_B_EVAL_BUDGET_ENABLED": "true",
+    "MIRBAH_B1_DISABLE_MODEL_FALLBACK": "true",
+    "MIRBAH_B1_NO_RETRY": "true"
+  },
+  "snapshot": {
+    "limits": {
+      "maxOutboundSession": 80,
+      "maxUsdSpend": 0,
+      "minIntervalMs": 12000,
+      "customer": {
+        "model": "gemini-3.5-flash-lite",
+        "rpd": 400,
+        "rpm": 8
+      },
+      "admin": {
+        "model": "gemini-3.8-flash",
+        "rpd": 18,
+        "rpm": 4
+      }
+    },
+    "sessionOutbound": 19,
+    "customerOutbound": 11,
+    "adminOutbound": 8,
+    "remainingSession": 61,
+    "remainingAdminRpd": 10
+  }
+}

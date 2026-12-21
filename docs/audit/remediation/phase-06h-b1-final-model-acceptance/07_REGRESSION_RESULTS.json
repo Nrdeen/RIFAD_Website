@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-19T12:10:00+03:00",
+  "repo": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "gates": {
+    "typecheck": "PASS",
+    "lint_typecheck": "PASS",
+    "lint_eslint": "PASS_WARNINGS_ONLY",
+    "npm_test": {
+      "status": "PASS",
+      "tests": 199,
+      "pass": 199,
+      "fail": 0,
+      "skipped": 0,
+      "postgresEnvLoaded": true,
+      "detailRef": "13_COMPLETE_POSTGRESQL_REGRESSION.json",
+      "newTests": [
+        "tests/unit/shared-free-tier-quota.test.ts",
+        "tests/unit/gate-b1-selected-model-no-fallback.test.ts",
+        "tests/integration/phase06h-b2-shared-quota-integration.test.ts"
+      ]
+    },
+    "effectiveRuntimeConfigProbe": {
+      "repoDotEnvEdited": false,
+      "AI_MODEL_in_file": "unset",
+      "AI_ADMIN_MODEL_in_file": "unset",
+      "effectiveWithoutOverrides": "gemini-4-hydrogen",
+      "blocksSelectedLiteUntilInjection": true,
+      "recommendedOverrides": "04_EFFECTIVE_RUNTIME_CONFIGURATION.md"
+    },
+    "npm_build": "PASS",
+    "npm_audit_omit_dev": "PASS_0_vulnerabilities",
+    "postgres": {
+      "harness": "scripts/pg17-isolated-harness.mjs",
+      "port": 15433,
+      "status": "started"
+    }
+  },
+  "006I_dashboard": "UNTOUCHED"
+}

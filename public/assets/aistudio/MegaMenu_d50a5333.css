@@ -1,0 +1,95 @@
+/* ألوان القائمة. اربطها بوضع الداكن عندك بتغيير هذه المتغيرات داخل الوضع الداكن. */
+:root {
+  --mm-bg: #ffffff;
+  --mm-cream: #faf6ef;
+  --mm-line: #eadfcc;
+  --mm-text: #2b211a;
+  --mm-muted: #7a6a5c;
+  --mm-brown: #3b2a1e;
+  --mm-gold: #b88a44;
+  --mm-gold-fg: #ffffff;
+  --mm-backdrop: rgba(30, 20, 12, .35);
+  --mm-visual-w: clamp(260px, 26vw, 400px); /* عرض الصورة الجانبية على حافة اليسار */
+}
+
+/* ضع position: relative على الـ header ليمتد اللوحة بعرضه تحته */
+.mm { position: static; direction: rtl; font-family: inherit; }
+
+.mm__trigger {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 2px; border: 0; background: none; font: inherit;
+  color: var(--mm-text); cursor: pointer; border-bottom: 2px solid transparent;
+}
+.mm__trigger.is-open { color: var(--mm-brown); border-bottom-color: var(--mm-gold); }
+.mm__chev { transition: transform .2s ease; }
+.mm__trigger.is-open .mm__chev { transform: rotate(180deg); }
+:is(.mm__trigger, .mm__tab, .mm__item, .mm__all, .mm__cta):focus-visible { outline: 2px solid var(--mm-gold); outline-offset: 2px; }
+
+.mm__backdrop { position: fixed; inset: 0; background: var(--mm-backdrop); z-index: 40; pointer-events: none; }
+.mm__backdrop[hidden] { display: none; }
+
+/* اللوحة بعرض الصفحة كاملاً: التبويبات ملاصقة لحافة اليمين، والصورة ملاصقة لحافة اليسار */
+.mm__panel {
+  position: absolute; inset-inline: 0; top: 100%; z-index: 50;
+  display: grid; grid-template-columns: minmax(0, 1fr) var(--mm-visual-w);
+  background: var(--mm-bg); border-top: 1px solid var(--mm-line);
+  box-shadow: 0 24px 40px -18px rgba(0, 0, 0, .35);
+}
+.mm__panel[hidden] { display: none; }
+.mm__panel:not([hidden]) { animation: mm-in .16s ease-out; }
+@keyframes mm-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+.mm__main { display: grid; grid-template-columns: 260px minmax(0, 1fr); }
+
+/* عمود التبويبات: ملاصق لحافة اليمين. التبويب النشط يذوب في لوحة المحتوى بدون خط جانبي */
+.mm__tabs { margin: 0; padding: 12px 0; list-style: none; background: var(--mm-cream); border-inline-end: 1px solid var(--mm-line); }
+.mm__content { padding: 24px 32px; }
+.mm__tab {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 24px; color: var(--mm-muted); text-decoration: none; font-weight: 700;
+  transition: background .15s, color .15s;
+}
+.mm__tab:hover { color: var(--mm-brown); background: color-mix(in srgb, var(--mm-line) 45%, transparent); }
+.mm__tab.is-active { background: var(--mm-bg); color: var(--mm-brown); margin-inline-end: -1px; } /* يغطي الخط الفاصل فيتصل بالمحتوى */
+.mm__tab-arrow { transform: rotate(90deg); opacity: 0; color: var(--mm-gold); transition: transform .2s, opacity .2s; }
+.mm__tab:hover .mm__tab-arrow { opacity: .5; }
+.mm__tab.is-active .mm__tab-arrow { opacity: 1; transform: rotate(90deg) translateY(-3px); }
+
+.mm__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 14px; margin-bottom: 18px; border-bottom: 1px solid var(--mm-line); }
+.mm__head h3 { margin: 0; font-size: 1.3rem; color: var(--mm-brown); }
+.mm__all { color: var(--mm-gold); font-weight: 700; text-decoration: none; }
+.mm__all[hidden] { display: none; }
+.mm__all:hover { text-decoration: underline; }
+.mm__grid { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.mm__item { display: block; padding: 12px 16px; border: 1px solid var(--mm-line); border-radius: 10px; color: var(--mm-text); text-decoration: none; transition: border-color .15s, background .15s; }
+.mm__item:hover { border-color: var(--mm-gold); background: var(--mm-cream); color: var(--mm-brown); }
+
+/* الصورة الجانبية: ملاصقة للحافة، بكامل ارتفاع اللوحة */
+.mm__visual { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, var(--mm-cream), var(--mm-line)); }
+.mm__visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mm__visual > span:not(.mm__eyebrow) { font-size: 3rem; font-weight: 700; color: var(--mm-gold); opacity: .35; }
+
+/* بطاقة تعريفية داخل اللوحة الجانبية (الإعلانات، المربون، من نحن) */
+.mm__visual--feature { flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; padding: 32px; }
+.mm__eyebrow { color: var(--mm-gold); font-size: .85rem; }
+.mm__visual--feature h3 { margin: 0; font-size: 1.45rem; line-height: 1.4; color: var(--mm-text); }
+.mm__visual--feature p { margin: 0 0 12px; color: var(--mm-muted); line-height: 1.7; }
+.mm__cta { background: var(--mm-gold); color: var(--mm-gold-fg); padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+.mm__cta:hover { filter: brightness(1.06); }
+
+/* ===== الأجهزة الأصغر ===== */
+@media (max-width: 1000px) {
+  .mm__panel { grid-template-columns: 1fr; }
+  .mm__main { grid-template-columns: 200px minmax(0, 1fr); }
+  .mm__visual { display: none; }
+}
+@media (max-width: 720px) {
+  .mm__panel { max-height: 80vh; overflow-y: auto; }
+  .mm__main { grid-template-columns: 1fr; }
+  .mm__tabs { display: flex; overflow-x: auto; gap: 6px; background: none; padding: 12px 16px 0; border-inline-end: 0; }
+  .mm__content { padding: 16px; }
+  .mm__tab { padding: 8px 14px; border: 1px solid var(--mm-line); border-radius: 999px; white-space: nowrap; color: var(--mm-text); }
+  .mm__tab.is-active { background: var(--mm-brown); color: var(--mm-bg); border-color: var(--mm-brown); margin-inline-end: 0; }
+  .mm__tab-arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .mm__panel:not([hidden]) { animation: none; } .mm__chev { transition: none; } }

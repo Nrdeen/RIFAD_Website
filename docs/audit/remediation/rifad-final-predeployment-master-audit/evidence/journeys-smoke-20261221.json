@@ -1,0 +1,131 @@
+{
+  "base": "http://127.0.0.1:3002",
+  "at": "2026-12-21T15:17:23.716Z",
+  "results": [
+    {
+      "id": "A",
+      "label": "Public home + live",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/api/v1/live",
+          "status": 200,
+          "ok": true
+        },
+        {
+          "path": "/",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Public subscription plans API",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/api/v1/subscription-plans",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Public CMS read",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/api/v1/cms/public",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Login page shell",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/login",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Profile route (SPA)",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/profile",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Account overview",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/account/overview",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Admin portal entry",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/nasl-secure-admin/overview",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Admin enterprise",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/nasl-secure-admin/admin-access",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Admin commissions",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/nasl-secure-admin/commissions",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Admin subscription plans",
+      "status": "PASS",
+      "checks": [
+        {
+          "path": "/nasl-secure-admin/subscription-plans",
+          "status": 200,
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

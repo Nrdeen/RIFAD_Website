@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-18T17:18:49.602Z",
+  "baseUrl": "http://127.0.0.1:60571",
+  "shotDir": "C:\\Users\\nrdan\\Desktop\\saudiproje-main\\docs\\audit\\remediation\\phase-06f-intelligent-monitoring\\screenshots",
+  "cases": [
+    {
+      "id": "ar_360_monitoring-risk",
+      "locale": "ar",
+      "viewport": "360x800",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_360_intelligent-reports",
+      "locale": "ar",
+      "viewport": "360x800",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_monitoring-risk",
+      "locale": "ar",
+      "viewport": "1280x900",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_intelligent-reports",
+      "locale": "ar",
+      "viewport": "1280x900",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_monitoring-risk",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_intelligent-reports",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_monitoring-risk",
+      "locale": "en",
+      "viewport": "360x800",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_intelligent-reports",
+      "locale": "en",
+      "viewport": "360x800",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_monitoring-risk",
+      "locale": "en",
+      "viewport": "1280x900",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_intelligent-reports",
+      "locale": "en",
+      "viewport": "1280x900",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_monitoring-risk",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_intelligent-reports",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "section": "intelligent-reports",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "ok": true
+}

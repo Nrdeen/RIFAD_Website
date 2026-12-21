@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-18T18:17:20.989Z",
+  "designRepo": {
+    "remote": "https://github.com/Nrdeen/admin-.git",
+    "branch": "main",
+    "commit": "93784ae7d0320102663320d625ee6fceb5fe8285"
+  },
+  "rows": [
+    {
+      "path": "src/components/admin/marai/MaraiAdminShell.tsx",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 1603,
+      "designLines": 2154,
+      "deltaLines": 551,
+      "status": "BOTH"
+    },
+    {
+      "path": "src/components/admin/AdminAiCommandCenterSection.tsx",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 377,
+      "designLines": 611,
+      "deltaLines": 234,
+      "status": "BOTH"
+    },
+    {
+      "path": "src/components/admin/AdminIntelligentReportsSection.tsx",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 420,
+      "designLines": 426,
+      "deltaLines": 6,
+      "status": "BOTH"
+    },
+    {
+      "path": "src/components/admin/AdminMonitoringSection.tsx",
+      "originalExists": true,
+      "designExists": false,
+      "originalLines": 199,
+      "designLines": 0,
+      "deltaLines": null,
+      "status": "MISSING_IN_DESIGN"
+    },
+    {
+      "path": "src/components/admin/AdminDecisionIntelligenceSection.tsx",
+      "originalExists": true,
+      "designExists": false,
+      "originalLines": 239,
+      "designLines": 0,
+      "deltaLines": null,
+      "status": "MISSING_IN_DESIGN"
+    },
+    {
+      "path": "src/lib/api.ts",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 1419,
+      "designLines": 1359,
+      "deltaLines": -60,
+      "status": "BOTH"
+    },
+    {
+      "path": "src/types/marketplace.ts",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 878,
+      "designLines": 721,
+      "deltaLines": -157,
+      "status": "BOTH"
+    },
+    {
+      "path": "src/index.css",
+      "originalExists": true,
+      "designExists": true,
+      "originalLines": 5447,
+      "designLines": 5704,
+      "deltaLines": 257,
+      "status": "BOTH"
+    }
+  ]
+}

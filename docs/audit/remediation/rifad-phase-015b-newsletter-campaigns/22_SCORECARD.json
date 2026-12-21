@@ -1,0 +1,17 @@
+{
+  "phase": "RIFAD-015B",
+  "verdict": "PARTIAL",
+  "tests": { "pass": 269, "fail": 0, "deltaFrom015A": 2, "verdict": "PASS" },
+  "publicSubscribe": { "doubleOptIn": "PASS", "consent": "PASS", "verdict": "PASS" },
+  "adminCampaigns": { "ui": "PASS", "api": "PASS", "scheduleWorker": "PARTIAL", "verdict": "PARTIAL" },
+  "emailDelivery": {
+    "mockTransport": "PASS",
+    "realProvider": "BLOCKED",
+    "verdict": "PARTIAL"
+  },
+  "postgres": { "migration": "0017_newsletter_campaigns.sql", "verdict": "PASS" },
+  "blockers": ["real SMTP/ESP integration", "async queue worker", "webhook bounce handling"],
+  "spendUsd": 0,
+  "b2Ledger": "unchanged",
+  "logoTrial": "unchanged"
+}

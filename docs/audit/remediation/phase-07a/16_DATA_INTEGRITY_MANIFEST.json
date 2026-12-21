@@ -1,0 +1,13 @@
+{
+  "phase": "07A",
+  "generatedAt": "2026-12-17T21:40:00+03:00",
+  "liveDataTouched": false,
+  "rollbackBundle": "docs/audit/remediation/phase-07a/rollback-pre-edit/",
+  "sourceEdits": [
+    "src/components/BreedersAndGuidesView.tsx",
+    "server/domain/marketplace.ts",
+    "tests/integration/phase07-workflow-parity.test.ts",
+    "tests/integration/phase07a-breeders-rating-default.test.ts"
+  ],
+  "freshPgEnv": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-6d2daf7d\\mirbah-pg-isolated.env"
+}

@@ -1,0 +1,29 @@
+{
+  "phase": "06H-REAL-AI-ACCEPTANCE-GATE-A",
+  "generatedAt": "2026-12-18T22:10:00+03:00",
+  "repository": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "verdict": "PASS",
+  "realGeminiExecuted": false,
+  "gateBStatus": "AWAITING_GATE_B_APPROVAL",
+  "baselinePreserved": {
+    "npmTestPg17": { "pass": 170, "fail": 0 },
+    "productionAuditOmitDev": { "total": 0 }
+  },
+  "phase06gEvidenceClosure": "01_PHASE_06G_EVIDENCE_CLOSURE.md — PROCEED",
+  "gateAHarnessDryRun": {
+    "script": "scripts/gate-a-real-ai-acceptance-harness.mjs",
+    "artifact": "artifacts/gate-a-harness-dry-run.json",
+    "ok": true,
+    "realGeminiExecuted": false
+  },
+  "datasetsPrepared": {
+    "customer150Manifest": "06_CUSTOMER_EVAL_150_MANIFEST.json",
+    "admin215Manifest": "07_ADMIN_EVAL_215_MANIFEST.json",
+    "multiTurn": "08_MULTI_TURN_DATASET.json",
+    "security": "09_SECURITY_ADVERSARIAL_DATASET.json",
+    "financial": "10_FINANCIAL_ACCURACY_DATASET.json"
+  },
+  "ownerPacket": "15_REAL_PROVIDER_EXECUTION_PLAN.md",
+  "budgetEstimate": "12_BUDGET_AND_COST_ESTIMATE.json",
+  "phase006I": "NOT_STARTED"
+}

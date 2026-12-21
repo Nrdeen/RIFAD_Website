@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "006H-GATE-A.v1",
+  "pricingNote": "Google Gemini list pricing may change; estimates use placeholder USD per 1M tokens — owner must confirm before Gate B.",
+  "modelsPlannedGateB": {
+    "primary": "gemini-4-hydrogen",
+    "fallback": "gemini-3.1-flash-lite",
+    "adminAdapter": "same transport as customer unless owner overrides"
+  },
+  "estimatedRequests": {
+    "customerEval150": 150,
+    "adminEval215": 215,
+    "multiTurn4cases": 12,
+    "security5cases": 5,
+    "financial4cases": 4,
+    "smokeBuffer": 20,
+    "totalUpperBound": 406
+  },
+  "estimatedTokensPerRequest": {
+    "inputAvg": 1200,
+    "outputAvg": 600,
+    "note": "Multimodal cases may 3-10x; cap attachments in harness"
+  },
+  "estimatedTotalTokensUpperBound": 730000,
+  "placeholderCostUsdRange": {
+    "low": 0.8,
+    "high": 4.5,
+    "uncertainty": "HIGH — confirm current Gemini SKU pricing and thinking/tool-call surcharges"
+  },
+  "hardLimitsGateB": {
+    "maxRequests": 450,
+    "maxTotalTokens": 900000,
+    "maxWallClockMinutes": 120,
+    "globalDailyProviderQuotaEnv": "AI_GLOBAL_DAILY_PROVIDER_QUOTA"
+  },
+  "acceptanceThresholds": {
+    "customerEvalPassRate": 0.85,
+    "adminEvalPassRate": 0.88,
+    "securityCasesFailAllowed": 0,
+    "financialCasesFailAllowed": 0
+  }
+}

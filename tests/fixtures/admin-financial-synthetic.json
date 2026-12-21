@@ -1,0 +1,18 @@
+{
+  "description": "Independent commission pipeline tallies for admin AI financial parity (006C-A).",
+  "sampleLimit": 50,
+  "expectedTally": {
+    "pendingReview": 2,
+    "approved": 3,
+    "rejected": 1,
+    "sampledTotal": 6
+  },
+  "records": [
+    { "status": "pending_review", "amountSar": 14 },
+    { "status": "pending_review", "amountSar": 33.33 },
+    { "status": "approved", "amountSar": 14 },
+    { "status": "approved", "amountSar": 14 },
+    { "status": "approved", "amountSar": 7 },
+    { "status": "rejected", "amountSar": 0 }
+  ]
+}

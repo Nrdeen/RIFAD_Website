@@ -1,0 +1,15 @@
+{
+  "capturedAt": "2026-12-19T13:45:00+03:00",
+  "isolatedSample": {
+    "robotsTxt": "text/plain; Disallow /admin,/api",
+    "sitemapXml": "application/xml sitemapindex",
+    "adminApi": "X-Robots-Tag: noindex, nofollow",
+    "listingCrawler": "text/html when X-Seo-Crawler: 1"
+  },
+  "indexHtml": {
+    "lang": "ar",
+    "dir": "rtl",
+    "staticDescription": true,
+    "dynamicHead": "client SeoRouteHead post-hydration"
+  }
+}

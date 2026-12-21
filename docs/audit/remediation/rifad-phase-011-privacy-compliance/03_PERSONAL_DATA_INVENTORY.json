@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "rifad-pii-inventory.v1",
+  "categories": [
+    { "field": "users.phone", "purpose": "auth/identity", "storage": "json|postgres" },
+    { "field": "users.email", "purpose": "optional contact", "storage": "json|postgres" },
+    { "field": "users.name", "purpose": "display", "storage": "json|postgres" },
+    { "field": "credentials.passwordHash", "purpose": "auth", "storage": "json|postgres", "export": "excluded" },
+    { "field": "sessions", "purpose": "session mgmt", "storage": "json|postgres", "export": "excluded" },
+    { "field": "seller_profiles", "purpose": "marketplace", "storage": "json|postgres" },
+    { "field": "listings", "purpose": "marketplace UGC", "storage": "json|postgres" },
+    { "field": "messages", "purpose": "buyer-seller chat", "storage": "json|postgres" },
+    { "field": "conversations", "purpose": "messaging meta", "storage": "json|postgres" },
+    { "field": "commission_records", "purpose": "commercial", "storage": "json|postgres" },
+    { "field": "audit_logs", "purpose": "admin accountability", "storage": "json|postgres" },
+    { "field": "ai_conversations", "purpose": "assistant (mock in tests)", "storage": "json|postgres" },
+    { "field": "localStorage.lang", "purpose": "UI preference", "storage": "browser" },
+    { "field": "session cookie", "purpose": "auth", "storage": "browser/httpOnly" }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "phase-03a-integrity-baseline-v1",
+  "ticket": "MIRBAH-004A",
+  "projectRoot": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "dataDir": "C:\\Users\\nrdan\\Desktop\\saudiproje-main\\data",
+  "generatedAt": "2026-12-17T17:57:23+03:00",
+  "method": "read-only Node hash walk; no file contents exported",
+  "files": {
+    "store.json": {
+      "present": true,
+      "bytes": 124128,
+      "sha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E",
+      "classification": "live-json"
+    },
+    "inquiries.json": {
+      "present": true,
+      "bytes": 723,
+      "sha256": "AF6E2F34C30F39DD9DE19C6DE5407965944779D327372ACFADFBE8097A62C282",
+      "classification": "live-json"
+    },
+    "newsletter-subscribers.json": {
+      "present": true,
+      "bytes": 229,
+      "sha256": "7AAEDA022F5D5A92BC9EA5E4308FD9631995604E3BA7254F30F51B8CC3B5FD4D",
+      "classification": "live-json"
+    },
+    "ai-conversations.json": {
+      "present": true,
+      "bytes": 42153,
+      "sha256": "DF1980F0C3723FCD449FD2FD3CDE40606F9F9B70C402AC038580AB8DA5549E13",
+      "classification": "live-json"
+    },
+    "ai-attachments/index.json": {
+      "present": true,
+      "bytes": 2,
+      "sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+      "classification": "index-metadata-only"
+    }
+  },
+  "directories": {
+    "uploads": {
+      "fileCount": 2,
+      "totalBytes": 307652,
+      "missing": false,
+      "classification": "live-media-local"
+    },
+    "ai-attachments": {
+      "fileCount": 1,
+      "totalBytes": 2,
+      "missing": false,
+      "classification": "live-ai-attachment-store"
+    },
+    "backups": {
+      "fileCount": 7,
+      "totalBytes": 259942,
+      "missing": false,
+      "classification": "operator-backups"
+    }
+  },
+  "locksAndTemp": {
+    ".store.lock": {
+      "present": true,
+      "bytes": 112,
+      "sha256": "428A9CB4A0E233F521552A320A9DDF0586385E21A4E917A4BC03631E2E6982F2",
+      "classification": "lock-ephemeral-exclude-from-parity"
+    },
+    "phase03_isolated_dirs": {
+      "count": 1,
+      "names": [".phase03-isolated-49408"],
+      "classification": "temp-harness-artifact-safe-to-delete-later"
+    }
+  },
+  "parityNotes": [
+    "SHA256 values are fingerprints only; re-compare after any Phase 04 execution.",
+    "Do not import live store.json into disposable PostgreSQL in Phase 03A."
+  ]
+}

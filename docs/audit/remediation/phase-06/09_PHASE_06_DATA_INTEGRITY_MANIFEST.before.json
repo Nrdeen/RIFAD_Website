@@ -1,0 +1,31 @@
+﻿{
+  "dataDir": "C:\\Users\\nrdan\\Desktop\\saudiproje-main\\data",
+  "generatedAt": "2026-12-17T17:09:01.967Z",
+  "files": {
+    "store.json": {
+      "present": true,
+      "bytes": 124128,
+      "sha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E"
+    },
+    "inquiries.json": {
+      "present": true,
+      "bytes": 723,
+      "sha256": "AF6E2F34C30F39DD9DE19C6DE5407965944779D327372ACFADFBE8097A62C282"
+    },
+    "newsletter-subscribers.json": {
+      "present": true,
+      "bytes": 229,
+      "sha256": "7AAEDA022F5D5A92BC9EA5E4308FD9631995604E3BA7254F30F51B8CC3B5FD4D"
+    },
+    "ai-conversations.json": {
+      "present": true,
+      "bytes": 42153,
+      "sha256": "DF1980F0C3723FCD449FD2FD3CDE40606F9F9B70C402AC038580AB8DA5549E13"
+    },
+    ".store.lock": {
+      "present": true,
+      "bytes": 112,
+      "sha256": "428A9CB4A0E233F521552A320A9DDF0586385E21A4E917A4BC03631E2E6982F2"
+    }
+  }
+}

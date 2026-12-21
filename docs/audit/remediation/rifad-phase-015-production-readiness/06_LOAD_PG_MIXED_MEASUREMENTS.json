@@ -1,0 +1,49 @@
+{
+  "phase": "RIFAD-015",
+  "scannedAt": "2026-12-19T16:15:42.384Z",
+  "backend": "postgres-disposable",
+  "pgEnvFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\mirbah-pg-isolated.env",
+  "host": {
+    "cpus": 8,
+    "memMb": 16124
+  },
+  "tiers": [
+    {
+      "id": "tier1",
+      "syntheticListings": 1000,
+      "syntheticUsers": 1000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 130,
+          "throughputRps": 16.74,
+          "p50Ms": 175,
+          "p95Ms": 2912,
+          "p99Ms": 4194
+        },
+        {
+          "concurrency": 75,
+          "requests": 1875,
+          "errors": 845,
+          "throughputRps": 338.39,
+          "p50Ms": 180,
+          "p95Ms": 829,
+          "p99Ms": 1237
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1776,
+          "throughputRps": 601.15,
+          "p50Ms": 229,
+          "p95Ms": 562,
+          "p99Ms": 734
+        }
+      ]
+    }
+  ],
+  "workloadMix": "listings browse, breeds, categories, listing detail, live — no AI",
+  "aiCalls": false,
+  "heapDeltaMb": 8
+}

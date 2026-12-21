@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-17T17:46:47.922Z",
+  "isolatedDataDir": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-phase05-NL13Ws",
+  "npmTestExitCode": 0,
+  "npmTestTail": "ℹ suites 0\nℹ pass 90\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 10337.8137\n",
+  "playwrightExitCode": 0,
+  "playwrightStdout": "{\n  \"base\": \"http://127.0.0.1:61426\",\n  \"shots\": [\n    \"C:\\\\Users\\\\nrdan\\\\Desktop\\\\saudiproje-main\\\\docs\\\\audit\\\\remediation\\\\phase-05\\\\screenshots\\\\desktop-guest-ai-open.png\",\n    \"C:\\\\Users\\\\nrdan\\\\Desktop\\\\saudiproje-main\\\\docs\\\\audit\\\\remediation\\\\phase-05\\\\screenshots\\\\mobile-guest-ai-open.png\"\n  ],\n  \"checks\": [\n    {\n      \"id\": \"desktop_guest_status\",\n      \"guestAccess\": \"allowed\",\n      \"mode\": \"fallback\"\n    },\n    {\n      \"id\": \"mobile_guest_status\",\n      \"guestAccess\": \"allowed\",\n      \"mode\": \"fallback\"\n    }\n  ],\n  \"finishedAt\": \"2026-12-17T17:46:47.911Z\"\n}\n",
+  "playwrightStderr": "",
+  "note": "Real Gemini NOT TESTED — mock provider only in harness."
+}

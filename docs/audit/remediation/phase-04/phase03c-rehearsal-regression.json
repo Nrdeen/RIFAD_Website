@@ -1,0 +1,112 @@
+{
+  "ticket": "MIRBAH-004C",
+  "schema": "phase-03c-rehearsal-v1",
+  "startedAt": "2026-12-17T15:37:54.875Z",
+  "rootCauses": {
+    "pg_restore_exit_1": "pg_restore used superuser password with app role (-U PGUSER)",
+    "json_migrate_failures": "seed script needed tsx; DATABASE_URL ignored PGDATABASE overrides; reconcile on populated DB uses verify-pg-migration",
+    "drizzle_apply_through_0006": "renaming 0007.sql breaks drizzle journal; need --through tag"
+  },
+  "steps": [
+    {
+      "step": "drizzle_apply_fresh",
+      "exitCode": 0,
+      "database": "mirbah_rehearsal_5b1b4e97_c03_5dbf"
+    },
+    {
+      "step": "synthetic_json_seed",
+      "exitCode": 0
+    },
+    {
+      "step": "json_migrate_--preflight-only",
+      "exitCode": 0
+    },
+    {
+      "step": "json_migrate_--dry-run",
+      "exitCode": 0
+    },
+    {
+      "step": "json_migrate_import",
+      "exitCode": 0
+    },
+    {
+      "step": "json_migrate_reconcile_verify",
+      "exitCode": 0
+    },
+    {
+      "step": "json_migrate_duplicate_import_expect_fail",
+      "exitCode": 1,
+      "expectedNonZero": true
+    },
+    {
+      "step": "json_migrate_invalid_fk_preflight",
+      "exitCode": 0,
+      "warningsExpected": true
+    },
+    {
+      "step": "verify_pg_migration",
+      "exitCode": 0
+    },
+    {
+      "step": "pg_dump_populated",
+      "exitCode": 0,
+      "dumpBytes": 111082
+    },
+    {
+      "step": "drizzle_apply_through_0006",
+      "exitCode": 0,
+      "database": "mirbah_rehearsal_5b1b4e97_c03_5dbf_at6_e76e"
+    },
+    {
+      "step": "schema_at_0006_no_rate_limit_table",
+      "exitCode": 0,
+      "rateLimitTableCount": "0"
+    },
+    {
+      "step": "drizzle_apply_0007_upgrade",
+      "exitCode": 0,
+      "database": "mirbah_rehearsal_5b1b4e97_c03_5dbf_at6_e76e"
+    },
+    {
+      "step": "schema_at_0007_has_rate_limit_table",
+      "exitCode": 0,
+      "rateLimitTableCount": "1"
+    },
+    {
+      "step": "pg_restore",
+      "exitCode": 0,
+      "restoreDb": "mirbah_rehearsal_5b1b4e97_c03_5dbf_restore_e4eeb3",
+      "stderrTail": ""
+    },
+    {
+      "step": "pg_restore_user_reconciliation",
+      "exitCode": 0,
+      "userCount": "5"
+    },
+    {
+      "step": "failure_recovery_bad_import",
+      "exitCode": 1,
+      "expectedNonZero": true
+    },
+    {
+      "step": "failure_recovery_rollback_import",
+      "exitCode": 0
+    },
+    {
+      "step": "npm_test_42",
+      "exitCode": 0
+    }
+  ],
+  "rootEnvSha256": "C03CBAE8541C21430732C2DBBCACB50965DCBD6752F81C33858137A8F2AF8AB3",
+  "rootEnvTouched": false,
+  "mediaHashes": {
+    "before": "AC27E30965645445C51AA23F38F8C1FF6175C8833C4B9DAA3FD0A13507BCD7CB",
+    "backup": "AC27E30965645445C51AA23F38F8C1FF6175C8833C4B9DAA3FD0A13507BCD7CB",
+    "afterRestore": "AC27E30965645445C51AA23F38F8C1FF6175C8833C4B9DAA3FD0A13507BCD7CB",
+    "match": true
+  },
+  "liveStoreSha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E",
+  "liveStoreMatches03a": true,
+  "finishedAt": "2026-12-17T15:38:27.222Z",
+  "phaseVerdict": "PASS"
+}

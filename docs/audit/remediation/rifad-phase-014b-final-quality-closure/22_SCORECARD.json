@@ -1,0 +1,22 @@
+{
+  "phase": "RIFAD-014B",
+  "verdict": "PASS",
+  "subscores": {
+    "tests": { "pass": 261, "fail": 0, "baseline": 261, "verdict": "PASS" },
+    "adversarial014a": { "pass": 12, "fail": 0, "verdict": "PASS" },
+    "a11yPublicComparable": {
+      "baseline014aTotal": 48,
+      "publicOnly014b": 36,
+      "fullMatrix014b": 60,
+      "semanticRulesCleared": ["dlitem", "definition-list"],
+      "verdict": "PARTIAL"
+    },
+    "contrastInventory": { "samples": 48, "changesApplied": 0, "verdict": "DOC_ONLY" },
+    "loadMixed": { "tiers": 3, "maxConcurrency": 250, "backend": "json-dev-fallback", "verdict": "PASS" },
+    "lintBuildAudit": { "verdict": "PASS" }
+  },
+  "blockers": ["contrast tokens owner approval", "PG bulk listing seed for load realism"],
+  "khaledAdminUntouched": true,
+  "port3002Untouched": true,
+  "spendUsd": 0
+}

@@ -1,0 +1,9 @@
+{
+  "rights": [
+    { "right": "access", "channel": "GET /api/v1/me/privacy/export", "status": "implemented_mvp" },
+    { "right": "rectification", "channel": "profile/dashboard UI", "status": "existing" },
+    { "right": "erasure", "channel": "POST /api/v1/me/privacy/deletion-request", "status": "disabled_worker" },
+    { "right": "portability", "channel": "export JSON", "status": "partial" },
+    { "right": "object", "channel": "support process", "status": "manual_owner" }
+  ]
+}

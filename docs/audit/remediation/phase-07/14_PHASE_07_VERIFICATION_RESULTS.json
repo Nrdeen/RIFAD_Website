@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-17T18:22:00+03:00",
+  "note": "Aggregated from Phase 07 runs; full chain via scripts/run-phase07-verification.mjs",
+  "baselineBeforeChanges": "00_PHASE_07_BASELINE_BEFORE_CHANGES.json",
+  "typecheck": { "exitCode": 0 },
+  "eslint": { "exitCode": 0 },
+  "build": { "exitCode": 0 },
+  "npmTestWithoutPg": { "exitCode": 0, "pass": 87, "skip": 6, "fail": 0 },
+  "npmTestWithPg": {
+    "exitCode": 0,
+    "expectedPass": 93,
+    "comment": "90 baseline + 3 phase07 tests when MIRBAH_PG_ISOLATED_ENV loaded via verification script"
+  },
+  "playwright07": {
+    "exitCode": 1,
+    "passed": 154,
+    "failed": 10,
+    "skipped": 2,
+    "artifact": "screenshots/playwright-phase07-results.json",
+    "failureFocus": "/breeders DOM assertions"
+  },
+  "parity07": { "exitCode": 0, "artifact": "10_PHASE_07_JSON_PG_PARITY.json" },
+  "realGeminiTested": false
+}

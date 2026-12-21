@@ -1,0 +1,9 @@
+{
+  "file": "04_LOAD_PG_MEDIUM_LARGE.json",
+  "tierIds": [
+    "medium",
+    "large"
+  ],
+  "verdict": "PASS",
+  "note": "Unexpected = 5xx/404/network; expected auth/rate-limit reported separately"
+}

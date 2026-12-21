@@ -1,0 +1,589 @@
+{
+  "generatedAt": "2026-12-17T18:15:18.681Z",
+  "pageViews": [
+    "home",
+    "listings",
+    "detail",
+    "seller",
+    "services",
+    "breeds",
+    "breeders",
+    "pricing",
+    "commission",
+    "weights",
+    "gestation",
+    "feast",
+    "transport",
+    "feed",
+    "occasions",
+    "how",
+    "help",
+    "about",
+    "rules",
+    "privacy",
+    "terms",
+    "contact",
+    "add",
+    "login",
+    "dashboard",
+    "admin",
+    "messages"
+  ],
+  "pathSegments": [
+    "services",
+    "breeders",
+    "pricing",
+    "commission",
+    "weights",
+    "feast",
+    "how",
+    "about",
+    "rules",
+    "privacy",
+    "contact",
+    "add",
+    "register",
+    "login",
+    "profile",
+    "seller-dashboard",
+    "reports",
+    "subscription",
+    "dashboard",
+    "messages"
+  ],
+  "publicRoutes": [
+    {
+      "path": "/",
+      "page": "home",
+      "roles": [
+        "guest",
+        "buyer",
+        "seller",
+        "admin"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/listings",
+      "page": "listings",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/listings/:id",
+      "page": "detail",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/breeds",
+      "page": "breeds",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/breeders",
+      "page": "breeders",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/pricing",
+      "page": "pricing",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/commission",
+      "page": "commission",
+      "roles": [
+        "seller",
+        "admin"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/weights",
+      "page": "weights",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/gestation-calculator",
+      "page": "gestation",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/feast",
+      "page": "feast",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/transport-calculator",
+      "page": "transport",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/feed-calculator",
+      "page": "feed",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/occasions",
+      "page": "occasions",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/help",
+      "page": "help",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/contact",
+      "page": "contact",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/login",
+      "page": "login",
+      "roles": [
+        "guest+"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/register",
+      "page": "login(register)",
+      "roles": [
+        "guest"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/add",
+      "page": "add",
+      "roles": [
+        "seller",
+        "admin"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/dashboard/*",
+      "page": "dashboard",
+      "roles": [
+        "signed-in"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/messages",
+      "page": "messages",
+      "roles": [
+        "signed-in"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    },
+    {
+      "path": "/admin/*",
+      "page": "admin",
+      "roles": [
+        "admin"
+      ],
+      "ar": "yes",
+      "en": "yes"
+    }
+  ],
+  "apiRouteCount": 84,
+  "apiRoutesSample": [
+    {
+      "method": "GET",
+      "path": "/api/v1/live"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ready"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/bootstrap"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me/activity"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/contact"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/service-requests"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/newsletter"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/sellers/:sellerId/reviews"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/sellers/:sellerId/reviews"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/notifications/:id/read"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/notifications/read-all"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/search"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/listings"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/listings/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/view"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/contact"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/listings/:id/likes"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/like"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/listings/:id/like"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/listings/:id/like"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/listings/:id/comments"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/comments"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/comments/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/comments/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/media/upload"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/media/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/media/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/listings/:id"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/commission/settings"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/mark-sold"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/request-featured"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/commissions/declare"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/commissions/submit"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/favorites/toggle"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/conversations"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/conversations"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/conversations/:id/messages"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/conversations/:id/read"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/listings/:id/offers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/listings/:id/offers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/offers/:id/respond"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/seller/verification"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/seller/verification/request"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/reports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/users"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/users/:id/suspend"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/users/:id/reactivate"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/sellers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/sellers/:userId/verification"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/reports"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/reports/:id/resolve"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/audit-logs"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/listings/:id/approve"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/listings/:id/reject"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/breeds"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/categories"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/categories/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/categories/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/listings/auto-categorize"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/comments"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/commissions"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/commission-settings"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/site-customization"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/admin/site-customization"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/site-customization/reset"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/commissions/:id/review"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/users/:id/role"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/listings/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/listings/:id"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/breeds/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/breeds/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/prices"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/prices/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/prices/:id"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/faqs"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/faqs/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/faqs/:id"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/reviews"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/admin/reviews/:id"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/inquiries"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/admin/inquiries/:referenceId"
+    }
+  ]
+}

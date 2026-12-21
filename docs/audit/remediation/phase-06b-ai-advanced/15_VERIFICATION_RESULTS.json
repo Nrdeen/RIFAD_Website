@@ -1,0 +1,28 @@
+{
+  "phase": "06B-AI-ADVANCED",
+  "generatedAt": "2026-12-17T22:45:00+03:00",
+  "typecheck": { "exitCode": 0 },
+  "playwright": {
+    "script": "docs/audit/remediation/phase-06b-ai-advanced/scripts/run-phase06b-playwright.mjs",
+    "ok": true,
+    "artifact": "docs/audit/remediation/phase-06b-ai-advanced/artifacts/playwright-phase06b-results.json"
+  },
+  "npmTestLatest": {
+    "tests": 109,
+    "pass": 109,
+    "skipped": 0,
+    "fail": 0,
+    "note": "Run 2026-12-17 Europe/Istanbul; baseline requires >=102 pass / 0 fail with fresh PG17 harness when PG-dependent cases apply"
+  },
+  "npmTestWithFreshPg17": {
+    "harness": "docs/audit/remediation/phase-06b-ai-advanced/harness-manifest.json",
+    "expected": { "pass": ">=102", "fail": 0 }
+  },
+  "newTests": [
+    "tests/unit/ai-rag-lexical.test.ts",
+    "tests/unit/ai-structured-response.test.ts",
+    "tests/integration/phase06b-ai-advanced.test.ts"
+  ],
+  "realGeminiTested": false,
+  "verdict": "PASS"
+}

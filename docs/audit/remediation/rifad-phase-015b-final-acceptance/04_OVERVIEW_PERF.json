@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-19T19:20:22.806Z",
+  "tiers": [
+    {
+      "subscriberTarget": 0,
+      "runs": [
+        {
+          "concurrency": 1,
+          "errors": 1,
+          "p50Ms": 3,
+          "p95Ms": 3,
+          "durationMs": 3
+        },
+        {
+          "concurrency": 5,
+          "errors": 5,
+          "p50Ms": 10,
+          "p95Ms": 11,
+          "durationMs": 15
+        },
+        {
+          "concurrency": 10,
+          "errors": 10,
+          "p50Ms": 15,
+          "p95Ms": 16,
+          "durationMs": 23
+        },
+        {
+          "concurrency": 25,
+          "errors": 25,
+          "p50Ms": 24,
+          "p95Ms": 29,
+          "durationMs": 35
+        },
+        {
+          "concurrency": 50,
+          "errors": 50,
+          "p50Ms": 96,
+          "p95Ms": 149,
+          "durationMs": 161
+        }
+      ]
+    },
+    {
+      "subscriberTarget": 100,
+      "runs": [
+        {
+          "concurrency": 1,
+          "errors": 1,
+          "p50Ms": 2,
+          "p95Ms": 2,
+          "durationMs": 2
+        },
+        {
+          "concurrency": 5,
+          "errors": 5,
+          "p50Ms": 3,
+          "p95Ms": 5,
+          "durationMs": 5
+        },
+        {
+          "concurrency": 10,
+          "errors": 10,
+          "p50Ms": 5,
+          "p95Ms": 7,
+          "durationMs": 9
+        },
+        {
+          "concurrency": 25,
+          "errors": 25,
+          "p50Ms": 10,
+          "p95Ms": 12,
+          "durationMs": 15
+        },
+        {
+          "concurrency": 50,
+          "errors": 50,
+          "p50Ms": 16,
+          "p95Ms": 22,
+          "durationMs": 29
+        }
+      ]
+    },
+    {
+      "subscriberTarget": 1000,
+      "runs": [
+        {
+          "concurrency": 1,
+          "errors": 1,
+          "p50Ms": 2,
+          "p95Ms": 2,
+          "durationMs": 2
+        },
+        {
+          "concurrency": 5,
+          "errors": 5,
+          "p50Ms": 2,
+          "p95Ms": 3,
+          "durationMs": 4
+        },
+        {
+          "concurrency": 10,
+          "errors": 10,
+          "p50Ms": 5,
+          "p95Ms": 7,
+          "durationMs": 7
+        },
+        {
+          "concurrency": 25,
+          "errors": 25,
+          "p50Ms": 8,
+          "p95Ms": 15,
+          "durationMs": 19
+        },
+        {
+          "concurrency": 50,
+          "errors": 50,
+          "p50Ms": 19,
+          "p95Ms": 28,
+          "durationMs": 32
+        }
+      ]
+    },
+    {
+      "subscriberTarget": 10000,
+      "skipped": true,
+      "reason": "set RIFAD_OVERVIEW_PERF_FULL=1"
+    },
+    {
+      "subscriberTarget": 50000,
+      "skipped": true,
+      "reason": "set RIFAD_OVERVIEW_PERF_FULL=1"
+    }
+  ]
+}

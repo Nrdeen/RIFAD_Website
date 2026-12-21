@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "rifad-009-synthetic-tiers.v1",
+  "capturedAt": "2026-12-19T13:05:00+03:00",
+  "tiers": {
+    "S": {
+      "listingsTarget": 120,
+      "usersTarget": 40,
+      "source": "isolatedMirbahHarness seedSynthetic default",
+      "usedIn": "CWV lab + load steps 10-100"
+    },
+    "M": {
+      "listingsTarget": 1500,
+      "usersTarget": 400,
+      "generation": "documented — bounded generator not run on live data/",
+      "note": "SITE_SEARCH_PUBLISHED_SCAN_LIMIT=1500 aligns with M-tier scan cap"
+    },
+    "L": {
+      "listingsTarget": 10000,
+      "usersTarget": 2500,
+      "generation": "future isolated seed script only",
+      "risk": "Full-table site search without cap was bottleneck (009A finding)"
+    }
+  },
+  "diskChecks": "Harness uses temp DATA_DIR outside repo data/"
+}

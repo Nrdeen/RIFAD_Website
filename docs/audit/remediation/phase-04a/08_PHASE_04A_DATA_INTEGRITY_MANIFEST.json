@@ -1,0 +1,81 @@
+{
+  "schema": "phase-04a-integrity-manifest-v1",
+  "path": "C:/Users/nrdan/Desktop/saudiproje-main",
+  "generatedAt": "2026-12-17T16:23:21.542Z",
+  "envFingerprint": {
+    "present": true,
+    "keys": [
+      {
+        "key": "GEMINI_API_KEY",
+        "valueLength": 53,
+        "sha256": "5D66AB36AFF15930D489D9262FE02CB7579E7CD17569C9FEB31BBB3C9FB8B145"
+      },
+      {
+        "key": "APP_PORT",
+        "valueLength": 4,
+        "sha256": "3BA982075EBA89702C1637B9CE03D8A3D8B6DCE9434DD07A4C30B5525AB27850"
+      },
+      {
+        "key": "APP_URL",
+        "valueLength": 21,
+        "sha256": "547D4990A507FC16F4A2B0DA6AE43C001758A8475BE8DD7AC22A6A95F7D6DC72"
+      },
+      {
+        "key": "AI_PROVIDER",
+        "valueLength": 6,
+        "sha256": "5D72436256ADA53828B51895A94BB8489E9F1AC4FE937A8024EF1594E7045FF6"
+      },
+      {
+        "key": "GOOGLE_CLIENT_ID",
+        "valueLength": 73,
+        "sha256": "42419A89E4378B29295B0E06FBD0A32855845854735F0763B598EB2B1E7C8DA8"
+      },
+      {
+        "key": "GOOGLE_CLIENT_SECRET",
+        "valueLength": 35,
+        "sha256": "9721CA0EF7D221E9684E33B03F0DD2C0C894F48424EAF3C970B97087F7489D71"
+      },
+      {
+        "key": "FACEBOOK_APP_ID",
+        "valueLength": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      {
+        "key": "FACEBOOK_APP_SECRET",
+        "valueLength": 0,
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    ],
+    "fingerprint": "9F41C03BCB082B79C7C748C61BCB786F75451886CB4815B3A3716D6D0EA9BCCC"
+  },
+  "files": {
+    "store.json": {
+      "present": true,
+      "bytes": 124128,
+      "sha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E"
+    },
+    "inquiries.json": {
+      "present": true,
+      "bytes": 723,
+      "sha256": "AF6E2F34C30F39DD9DE19C6DE5407965944779D327372ACFADFBE8097A62C282"
+    },
+    "newsletter-subscribers.json": {
+      "present": true,
+      "bytes": 229,
+      "sha256": "7AAEDA022F5D5A92BC9EA5E4308FD9631995604E3BA7254F30F51B8CC3B5FD4D"
+    },
+    "ai-conversations.json": {
+      "present": true,
+      "bytes": 42153,
+      "sha256": "DF1980F0C3723FCD449FD2FD3CDE40606F9F9B70C402AC038580AB8DA5549E13"
+    },
+    ".store.lock": {
+      "present": true,
+      "bytes": 112,
+      "sha256": "428A9CB4A0E233F521552A320A9DDF0586385E21A4E917A4BC03631E2E6982F2"
+    }
+  },
+  "mediaAggregateSha256": "2055354C7A2BA1773AF94FF3FBC2099B0F7454B4AE7482494B4CCB7F642251B8",
+  "mediaSource": "phase03c-rehearsal-regression.json",
+  "liveStoreMatchesPhase04Before": true
+}

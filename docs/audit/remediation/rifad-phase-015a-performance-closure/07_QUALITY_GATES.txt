@@ -1,0 +1,19 @@
+? pass 269
+? fail 0
+? cancelled 0
+? skipped 0
+? todo 0
+? duration_ms 45163.9332
+
+> react-example@0.0.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+dist/assets/index-CA3OzvsK.js                    491.28 kB ? gzip: 127.76 kB
+
+? built in 3.01s
+
+
+> react-example@0.0.0 lint:eslint
+> eslint "scripts/**/*.mjs"
+
+found 0 vulnerabilities

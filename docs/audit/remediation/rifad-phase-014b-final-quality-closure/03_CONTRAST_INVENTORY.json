@@ -1,0 +1,349 @@
+{
+  "phase": "RIFAD-014B",
+  "note": "Inventory only — no token changes applied",
+  "uniqueNodes": 48,
+  "samples": [
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<div class=\"text-[11px] font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] \">أحدث العروض المعتم",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<div class=\"mb-3 text-[11px] font-extrabold tracking-[0.14em] text-[var(--color-gold-hover)] dark:text-[var(--color-gold",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">5.0</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">5.0</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">4.5</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span class=\"text-[11px] font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">ر.س</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #9a7440, background color: #faf8f4, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<span class=\"text-lg font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">ر.س</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #9a7440, background color: #faf8f4, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<p class=\"mb-2 text-xs font-extrabold tracking-[0.14em] text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">تم",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "html": "<p class=\"text-sm font-extrabold tracking-wide text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">مع رِفاد...",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9a7440, background color: #fcf9f4, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/profile",
+      "locale": "ar",
+      "viewport": "mobile",
+      "role": "buyer",
+      "html": "<span class=\"inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#E0F2FE] dark:bg-sky-950/60 border border-[#BAE6FD]",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.56 (foreground color: #0284c7, background color: #e0f2fe, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/profile",
+      "locale": "ar",
+      "viewport": "mobile",
+      "role": "buyer",
+      "html": "<dd class=\"text-sm font-bold text-[#0284C7] dark:text-sky-300\">عضو</dd>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #0284c7, background color: #faf7f3, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/dashboard/my-listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "role": "seller",
+      "html": "<span class=\"inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#E0F2FE] dark:bg-sky-950/60 border border-[#BAE6FD]",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.56 (foreground color: #0284c7, background color: #e0f2fe, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<div class=\"text-[11px] font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] \">أحدث العروض المعتم",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<div class=\"mb-3 text-[11px] font-extrabold tracking-[0.14em] text-[var(--color-gold-hover)] dark:text-[var(--color-gold",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span aria-hidden=\"true\" class=\"mt-1 shrink-0 font-mono text-[12px] font-bold tabular-nums tracking-wide text-[var(--col",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">5.0</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">5.0</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span class=\"font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] tabular-nums\">4.5</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span class=\"text-[11px] font-bold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">ر.س</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #9a7440, background color: #faf8f4, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<span class=\"text-lg font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">ر.س</span>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #9a7440, background color: #faf8f4, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<p class=\"mb-2 text-xs font-extrabold tracking-[0.14em] text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">تم",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.24 (foreground color: #9a7440, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "html": "<p class=\"text-sm font-extrabold tracking-wide text-[var(--color-gold-hover)] dark:text-[var(--color-gold)]\">مع رِفاد...",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9a7440, background color: #fcf9f4, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/profile",
+      "locale": "en",
+      "viewport": "mobile",
+      "role": "buyer",
+      "html": "<span class=\"inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#E0F2FE] dark:bg-sky-950/60 border border-[#BAE6FD]",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.56 (foreground color: #0284c7, background color: #e0f2fe, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/profile",
+      "locale": "en",
+      "viewport": "mobile",
+      "role": "buyer",
+      "html": "<dd class=\"text-sm font-bold text-[#0284C7] dark:text-sky-300\">عضو</dd>",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #0284c7, background color: #faf7f3, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+      "route": "/dashboard/my-listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "role": "seller",
+      "html": "<span class=\"inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#E0F2FE] dark:bg-sky-950/60 border border-[#BAE6FD]",
+      "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.56 (foreground color: #0284c7, background color: #e0f2fe, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+    }
+  ]
+}

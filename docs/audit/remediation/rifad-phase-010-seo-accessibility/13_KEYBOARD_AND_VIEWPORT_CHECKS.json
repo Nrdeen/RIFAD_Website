@@ -1,0 +1,8 @@
+{
+  "viewportsDocumented": [360, 390, 430, 768, 1280, 1920],
+  "keyboard": {
+    "skipLink": "PASS",
+    "fullTabOrderAudit": "not executed in automation"
+  },
+  "note": "Isolated SEO tests used loopback; viewport matrix for owner UAT"
+}

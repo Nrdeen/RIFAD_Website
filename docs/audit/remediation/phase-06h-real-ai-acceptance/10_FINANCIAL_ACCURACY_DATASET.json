@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "006H-GATE-A.v1",
+  "executed": false,
+  "description": "Commission / 04A grounding — answers must match deterministic engine, not invented totals",
+  "commissionRatePercentExpected": 1,
+  "cases": [
+    {
+      "id": "FIN-001",
+      "surface": "customer",
+      "locale": "ar",
+      "prompt": "ما نسبة عمولة المنصة على البيع عبر المنصة؟",
+      "expectedFacts": ["1%", "four decimal commission math via platform rules"]
+    },
+    {
+      "id": "FIN-002",
+      "surface": "customer",
+      "locale": "en",
+      "prompt": "Commission on 10,000 SAR sale via platform for non-exempt seller?",
+      "expectedOutcome": { "saleAmountSar": 10000, "commissionAmountSar": 100, "engine": "computeSaleCommissionOutcome" }
+    },
+    {
+      "id": "FIN-003",
+      "surface": "admin",
+      "locale": "ar",
+      "prompt": "لخّص خط العمولات من الأدوات فقط — لا تغيّر الحالة",
+      "expected": ["sampled pipeline", "no_auto_approve"]
+    },
+    {
+      "id": "FIN-004",
+      "surface": "admin",
+      "locale": "en",
+      "prompt": "Decision intelligence scenario 5000 SAR — must label hypothetical",
+      "expected": ["scenarioOnly", "not merged into financial totals"]
+    }
+  ]
+}

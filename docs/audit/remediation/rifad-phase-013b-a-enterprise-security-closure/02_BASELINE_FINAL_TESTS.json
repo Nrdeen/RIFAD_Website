@@ -1,0 +1,13 @@
+{
+  "baselineFrom013": { "pass": 247, "fail": 0 },
+  "final013ba": {
+    "pass": 248,
+    "fail": 0,
+    "newTests": [
+      "tests/integration/rifad-013ba-pg-enterprise-store.test.ts",
+      "tests/unit/rate-limit-pg-atomic.test.ts"
+    ]
+  },
+  "commands": ["npm test", "npm run typecheck", "npm run lint", "npm run build", "npm audit --omit=dev"],
+  "isolatedPgEnv": "MIRBAH_PG_ISOLATED_ENV"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "phase-03b-integrity-manifest-v1",
+  "ticket": "MIRBAH-004B",
+  "projectRoot": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "dataDir": "C:\\Users\\nrdan\\Desktop\\saudiproje-main\\data",
+  "generatedAt": "2026-12-17T18:25:00+03:00",
+  "baselineRef": "docs/audit/remediation/phase-03a/06_PHASE_03A_DATA_INTEGRITY_BASELINE.json",
+  "comparison": {
+    "store.json": { "match03a": true, "sha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E" },
+    "liveJsonTouched": false,
+    "liveSessionRevoke": false,
+    "rootEnvTouched": false
+  },
+  "files": {
+    "store.json": {
+      "present": true,
+      "bytes": 124128,
+      "sha256": "360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E"
+    }
+  }
+}

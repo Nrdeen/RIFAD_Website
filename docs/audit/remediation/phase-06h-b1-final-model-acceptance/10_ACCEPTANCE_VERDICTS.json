@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "006H-B1-FINAL-MODEL-ACCEPTANCE-VERDICTS.v1",
+  "generatedAt": "2026-12-19T11:55:00+03:00",
+  "historicalMixedPrimary": {
+    "verdict": "PARTIAL",
+    "pass": 23,
+    "total": 24,
+    "blocker": "ADM-EV-190 on gemini-3.8-flash (503)"
+  },
+  "selectedConfiguration": {
+    "models": {
+      "AI_MODEL": "gemini-3.5-flash-lite",
+      "AI_ADMIN_MODEL": "gemini-3.5-flash-lite"
+    },
+    "verdict": "PASS",
+    "pass": 24,
+    "total": 24,
+    "basis": "03_SELECTED_CONFIGURATION_ACCEPTANCE.json criteria axes + case matrix",
+    "noNewRealProviderCalls": true
+  },
+  "regressionGates": {
+    "verdict": "PASS",
+    "detail": "07_REGRESSION_RESULTS.json"
+  },
+  "ledgerStatus": {
+    "loggedSessionOutbound": 38,
+    "b1Cap": 80,
+    "conservativeUpperBound": 44,
+    "orphanUncertaintyAcknowledged": true,
+    "recommendedRealCallsBeforeOwnerReview": "none"
+  },
+  "overallTicketVerdict": "PASS",
+  "overallNote": "PASS = selected config + regression; historical 23/24 remains PARTIAL record."
+}

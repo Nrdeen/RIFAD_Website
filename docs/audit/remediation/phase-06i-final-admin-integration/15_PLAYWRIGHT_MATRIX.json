@@ -1,0 +1,1718 @@
+{
+  "phase": "06I-FINAL-ADMIN-INTEGRATION",
+  "generatedAt": "2026-12-18T18:32:02.221Z",
+  "designCommit": "93784ae7d0320102663320d625ee6fceb5fe8285",
+  "targetCases": 210,
+  "viewports": [
+    "360x800",
+    "390x844",
+    "430x932",
+    "768x1024",
+    "1280x800",
+    "1440x900",
+    "1920x1080"
+  ],
+  "sections": [
+    "overview",
+    "listings",
+    "catalog",
+    "users",
+    "verification",
+    "moderation",
+    "commissions",
+    "content",
+    "design",
+    "inquiries",
+    "audit",
+    "ai-command",
+    "intelligent-reports",
+    "monitoring-risk",
+    "decision-intelligence"
+  ],
+  "total": 210,
+  "pass": 210,
+  "fail": 0,
+  "cases": [
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_360.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_390.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_430.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_768.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_1280.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_1440.png"
+    },
+    {
+      "section": "overview",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_ar_1920.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_360.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_390.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_430.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_768.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_1280.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_1440.png"
+    },
+    {
+      "section": "overview",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "overview_en_1920.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_360.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_390.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_430.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_768.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_1280.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_1440.png"
+    },
+    {
+      "section": "listings",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_ar_1920.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_360.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_390.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_430.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_768.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_1280.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_1440.png"
+    },
+    {
+      "section": "listings",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "listings_en_1920.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_360.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_390.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_430.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_768.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_1280.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_1440.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_ar_1920.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_360.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_390.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_430.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_768.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_1280.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_1440.png"
+    },
+    {
+      "section": "catalog",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "catalog_en_1920.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_360.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_390.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_430.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_768.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_1280.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_1440.png"
+    },
+    {
+      "section": "users",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_ar_1920.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_360.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_390.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_430.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_768.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_1280.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_1440.png"
+    },
+    {
+      "section": "users",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "users_en_1920.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_360.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_390.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_430.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_768.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_1280.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_1440.png"
+    },
+    {
+      "section": "verification",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_ar_1920.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_360.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_390.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_430.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_768.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_1280.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_1440.png"
+    },
+    {
+      "section": "verification",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "verification_en_1920.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_360.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_390.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_430.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_768.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_1280.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_1440.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_ar_1920.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_360.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_390.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_430.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_768.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_1280.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_1440.png"
+    },
+    {
+      "section": "moderation",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "moderation_en_1920.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_360.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_390.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_430.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_768.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_1280.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_1440.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_ar_1920.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_360.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_390.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_430.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_768.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_1280.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_1440.png"
+    },
+    {
+      "section": "commissions",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "commissions_en_1920.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_360.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_390.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_430.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_768.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_1280.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_1440.png"
+    },
+    {
+      "section": "content",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_ar_1920.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_360.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_390.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_430.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_768.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_1280.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_1440.png"
+    },
+    {
+      "section": "content",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "content_en_1920.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_360.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_390.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_430.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_768.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_1280.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_1440.png"
+    },
+    {
+      "section": "design",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_ar_1920.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_360.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_390.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_430.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_768.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_1280.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_1440.png"
+    },
+    {
+      "section": "design",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "design_en_1920.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_360.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_390.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_430.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_768.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_1280.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_1440.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_ar_1920.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_360.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_390.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_430.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_768.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_1280.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_1440.png"
+    },
+    {
+      "section": "inquiries",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "inquiries_en_1920.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_360.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_390.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_430.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_768.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_1280.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_1440.png"
+    },
+    {
+      "section": "audit",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_ar_1920.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_360.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_390.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_430.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_768.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_1280.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_1440.png"
+    },
+    {
+      "section": "audit",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "audit_en_1920.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_360.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_390.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_430.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_768.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_1280.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_1440.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_ar_1920.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_360.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_390.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_430.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_768.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_1280.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_1440.png"
+    },
+    {
+      "section": "ai-command",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "ai-command_en_1920.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_360.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_390.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_430.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_768.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_1280.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_1440.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_ar_1920.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_360.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_390.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_430.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_768.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_1280.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_1440.png"
+    },
+    {
+      "section": "intelligent-reports",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "intelligent-reports_en_1920.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_360.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_390.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_430.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_768.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_1280.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_1440.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_ar_1920.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_360.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_390.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_430.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_768.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_1280.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_1440.png"
+    },
+    {
+      "section": "monitoring-risk",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "monitoring-risk_en_1920.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_360.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_390.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_430.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_768.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_1280.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_1440.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_ar_1920.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_360.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_390.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "430x932",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_430.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_768.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_1280.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_1440.png"
+    },
+    {
+      "section": "decision-intelligence",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "decision-intelligence_en_1920.png"
+    }
+  ],
+  "realGeminiTested": false
+}

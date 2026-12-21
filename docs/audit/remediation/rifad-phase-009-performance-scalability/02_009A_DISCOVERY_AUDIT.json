@@ -1,0 +1,42 @@
+{
+  "capturedAt": "2026-12-19T13:06:00+03:00",
+  "method": "read-only code review + measured build/bundle/CWV/load/PG EXPLAIN",
+  "findings": [
+    {
+      "id": "F1",
+      "area": "frontend",
+      "severity": "info",
+      "evidence": "Vite code-splitting: 30+ lazy routes in App.tsx; vendor-charts 486KB raw / 136KB gzip",
+      "artifact": "04_FRONTEND_BUNDLE_METRICS.json"
+    },
+    {
+      "id": "F2",
+      "area": "backend",
+      "severity": "medium",
+      "evidence": "searchSite() previously loaded all Published listings into memory (postgres + json)",
+      "action": "SITE_SEARCH_PUBLISHED_SCAN_LIMIT=1500 newest-first"
+    },
+    {
+      "id": "F3",
+      "area": "database",
+      "severity": "low",
+      "evidence": "Existing listings sort indexes in schema; EXPLAIN on isolated PG shows index scan",
+      "artifact": "06_DATABASE_EXPLAIN_ANALYSIS.json"
+    },
+    {
+      "id": "F4",
+      "area": "network",
+      "severity": "info",
+      "evidence": "Hashed /assets immutable cache max-age 31536000 in mountProductionFrontend",
+      "file": "server.ts"
+    },
+    {
+      "id": "F5",
+      "area": "ai",
+      "severity": "info",
+      "evidence": "Perf harness forced AI_PROVIDER=mock; no real Gemini",
+      "policy": "13_AI_FAKE_TRANSPORT_POLICY.md"
+    }
+  ],
+  "notInvented": true
+}

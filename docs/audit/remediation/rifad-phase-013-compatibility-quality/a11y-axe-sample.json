@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "skipped": true,
+  "reason": "axe_core_playwright_not_installed",
+  "axeLoadError": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@axe-core/playwright' imported from C:\\Users\\nrdan\\Desktop\\saudiproje-main\\scripts\\rifad-013-a11y-sample.mjs"
+}

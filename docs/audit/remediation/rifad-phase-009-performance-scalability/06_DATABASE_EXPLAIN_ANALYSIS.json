@@ -1,0 +1,17 @@
+{
+  "capturedAt": "2026-12-19T13:05:00+03:00",
+  "database": "PG17 isolated harness (mirbah-pg-isolated.env)",
+  "queries": [
+    {
+      "id": "published_feed_limit_24",
+      "sql": "SELECT id FROM listings WHERE status = 'Published' ORDER BY published_at DESC NULLS LAST LIMIT 24",
+      "planSummary": "Index Scan listings_filters_idx; execution ~0.075ms (empty seed DB)",
+      "rawPlan": "Limit -> Sort -> Index Scan using listings_filters_idx on listings"
+    }
+  ],
+  "additiveMigration": {
+    "file": "drizzle/0013_rifad009_listings_status_published_idx.sql",
+    "appliedOn": "isolated PG audit only",
+    "note": "IF NOT EXISTS composite (status, published_at DESC, id)"
+  }
+}

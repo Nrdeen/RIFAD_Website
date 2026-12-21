@@ -1,0 +1,19 @@
+{
+  "phase": "06D-B",
+  "beforeEdits": {
+    "packageJsonSha256": "B387F4A9DCA9694AFA6B4800A551E1BD200EF47B313F8BAAF21F414ADDBC11AE",
+    "packageLockSha256": "08EF0E8CCF2C1596C707ED6AD719B8E99829DE44E35313C447AC1BFA3D6819BB",
+    "rollbackCopy": "rollback-pre-edit/"
+  },
+  "afterRemediation": {
+    "packageJsonSha256": "752E4A0B57096190F8BA202BDE8B3FDFB4913BC6F63658AB6806030617E7464A",
+    "packageLockSha256": "9E9CDF976E61D93702C67DA224E423588AC7D57BDA9DB7D902E8594C110CBD01"
+  },
+  "codeChanges": [
+    "package.json (overrides only)",
+    "package-lock.json",
+    "tests/integration/phase06db-dependency-security.test.ts",
+    "scripts/run-phase06db-xlsx-samples.mjs"
+  ],
+  "noApplicationLogicChanges": true
+}

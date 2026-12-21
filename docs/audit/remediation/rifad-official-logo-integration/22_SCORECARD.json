@@ -1,0 +1,9 @@
+{
+  "verdict": "PASS",
+  "scope": "logo swap only",
+  "blockers": [],
+  "tests": 261,
+  "assetsGenerated": true,
+  "centralBrandLogo": true,
+  "pdfEmailHooks": "none found in codebase"
+}

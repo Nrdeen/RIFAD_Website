@@ -1,0 +1,5 @@
+{
+  "route": "/admin/newsletter-campaigns",
+  "backgroundColor": "rgb(247, 248, 246)",
+  "expectedToken": "rgb(247, 248, 246) or dark equivalent"
+}

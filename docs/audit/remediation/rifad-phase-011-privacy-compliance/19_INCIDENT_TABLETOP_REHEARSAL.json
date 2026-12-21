@@ -1,0 +1,11 @@
+{
+  "scenario": "Suspected session cookie leak on isolated harness",
+  "date": "2026-12-19",
+  "steps": [
+    { "step": "Detect abnormal admin audit volume", "actor": "monitoring", "outcome": "alert_raised" },
+    { "step": "Revoke all sessions for user usr_synth_incident_target", "actor": "admin_tools", "outcome": "documented_only_no_live_revoke" },
+    { "step": "Verify crawler cannot access /api/v1/admin", "actor": "automated_test", "outcome": "PASS" },
+    { "step": "Notify users", "actor": "owner_legal", "outcome": "deferred_template" }
+  ],
+  "liveActionsTaken": false
+}

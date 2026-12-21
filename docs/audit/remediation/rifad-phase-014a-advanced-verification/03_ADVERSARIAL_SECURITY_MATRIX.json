@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-12-21T23:01:01.908Z",
+  "total": 12,
+  "pass": 12,
+  "fail": 0,
+  "cases": [
+    {
+      "id": "014A-SEC-RBAC-01",
+      "category": "rbac",
+      "pass": true,
+      "detail": "status=403"
+    },
+    {
+      "id": "014A-SEC-RBAC-02",
+      "category": "rbac",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "id": "014A-SEC-RBAC-03",
+      "category": "rbac",
+      "pass": true,
+      "detail": "suspend status=403"
+    },
+    {
+      "id": "014A-SEC-RBAC-04",
+      "category": "rbac",
+      "pass": true,
+      "detail": "status=403"
+    },
+    {
+      "id": "014A-SEC-ESC-01",
+      "category": "escalation",
+      "pass": true,
+      "detail": "listing_moderator vs staff:manage"
+    },
+    {
+      "id": "014A-SEC-ESC-02",
+      "category": "escalation",
+      "pass": true,
+      "detail": "super_admin_count=2"
+    },
+    {
+      "id": "014A-SEC-MFA-01",
+      "category": "mfa",
+      "pass": true,
+      "detail": "verify=200"
+    },
+    {
+      "id": "014A-SEC-MFA-02",
+      "category": "mfa",
+      "pass": true,
+      "detail": "status=400"
+    },
+    {
+      "id": "014A-SEC-AUDIT-01",
+      "category": "audit",
+      "pass": true,
+      "detail": "leaked=false"
+    },
+    {
+      "id": "014A-SEC-PROD-01",
+      "category": "failure",
+      "pass": true,
+      "detail": "loadConfig production+json"
+    },
+    {
+      "id": "014A-SEC-WS-01",
+      "category": "websocket",
+      "pass": true,
+      "detail": "close=1006 (no session cookie)"
+    },
+    {
+      "id": "014A-SEC-PROD-02",
+      "category": "failure",
+      "pass": true,
+      "detail": "enterprise json in prod"
+    }
+  ]
+}

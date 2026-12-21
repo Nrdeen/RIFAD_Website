@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-17T19:35:00+03:00",
+  "basePath": "/api/v1/ai",
+  "serverModules": [
+    "server/ai/routes.ts",
+    "server/ai/service.ts",
+    "server/ai/config.ts",
+    "server/ai/usageLimiter.ts",
+    "server/ai/geminiProvider.ts",
+    "server/ai/mockProvider.ts",
+    "server/ai/guardrails.ts",
+    "server/ai/marketplaceTools.ts",
+    "server/ai/attachments.ts",
+    "server/ai/conversationsStore.ts",
+    "server/ai/systemPrompt.ts"
+  ],
+  "routes": [
+    { "method": "GET", "path": "/status", "auth": "guest+user (signed guest cookie)", "costly": false, "notes": "Exposes mode/usage; never returns API key" },
+    { "method": "GET", "path": "/conversations", "auth": "ownerKey isolated", "costly": false },
+    { "method": "POST", "path": "/conversations", "auth": "ownerKey isolated", "costly": false },
+    { "method": "GET", "path": "/conversations/:id", "auth": "ownerKey IDOR-checked", "costly": false },
+    { "method": "PATCH", "path": "/conversations/:id", "auth": "ownerKey IDOR-checked", "costly": false },
+    { "method": "DELETE", "path": "/conversations/:id", "auth": "ownerKey IDOR-checked", "costly": false },
+    { "method": "POST", "path": "/feedback", "auth": "ownerKey IDOR-checked", "costly": false },
+    { "method": "POST", "path": "/attachments", "auth": "guest allowed in dev; prod requires session when AI_ALLOW_GUEST=false", "costly": true, "notes": "Magic-byte validation, owner isolation" },
+    { "method": "GET", "path": "/attachments/:id", "auth": "ownerKey IDOR-checked", "costly": false, "notes": "nosniff, private cache" },
+    { "method": "DELETE", "path": "/attachments/:id", "auth": "ownerKey", "costly": false },
+    { "method": "POST", "path": "/transcribe", "auth": "same as chat", "costly": true },
+    { "method": "POST", "path": "/tts", "auth": "same as chat", "costly": true },
+    { "method": "POST", "path": "/chat", "auth": "same", "costly": true, "provider": "gemini|mock" },
+    { "method": "POST", "path": "/chat/stream", "auth": "same", "costly": true, "notes": "SSE + AbortController on client disconnect" }
+  ],
+  "toolAllowlist": [
+    "searchPublishedListings",
+    "getBreedPriceGuides",
+    "getMarketStats",
+    "compareListingsOrBreeds"
+  ],
+  "explicitlyAbsent": ["admin", "commission", "mark-sold", "session revoke"],
+  "emergencyDisable": "AI_ASSISTANT_ENABLED=false → 503 ai_disabled on costly paths"
+}

@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-17T21:38:00+03:00",
+  "freshPgHarness": {
+    "manifest": "docs/audit/remediation/phase-07a/harness-manifest.json",
+    "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-6d2daf7d\\mirbah-pg-isolated.env",
+    "port": 15433,
+    "migrateApply": true
+  },
+  "npmTestWithoutPg": {
+    "exitCode": 0,
+    "tests": 95,
+    "pass": 89,
+    "skip": 6,
+    "fail": 0,
+    "rawLog": "05_NPM_TEST_WITHOUT_PG_RAW.txt"
+  },
+  "npmTestWithPg17": {
+    "exitCode": 0,
+    "tests": 96,
+    "pass": 96,
+    "skip": 0,
+    "fail": 0,
+    "rawLog": "05_NPM_TEST_WITH_PG17_RAW.txt",
+    "note": "Baseline was 90 PG tests at phase-07; +6 integration tests from phase-07/07A"
+  },
+  "playwright07a": {
+    "exitCode": 0,
+    "total": 167,
+    "passed": 165,
+    "failed": 0,
+    "skipped": 2,
+    "breedersFailures": 0
+  },
+  "parity07a": { "exitCode": 0, "artifact": "06_PHASE_07A_JSON_PG_PARITY.json" },
+  "typecheck": 0,
+  "eslint": 0,
+  "build": 0
+}

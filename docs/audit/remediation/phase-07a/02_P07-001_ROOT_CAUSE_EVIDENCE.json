@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-17T21:35:00+03:00",
+  "ticket": "P07-001",
+  "rootCause": {
+    "primary": "Runtime TypeError when rendering breeder cards: `seller.rating.toFixed(1)` if `rating` is undefined after loadStore hydrate (sellers without reviews keep undefined rating).",
+    "secondary": "Phase 07 Playwright used pre-hydration `body.innerText` (≈28 chars) and later relaxed breeders pass (`#root` exists without content), masking the crash.",
+    "notPrimary": "City/specialty null-filter fix alone did not address rating sort/render paths."
+  },
+  "evidence": {
+    "phase07FailureSignature": {
+      "bodyLen": 0,
+      "pageErrors": "uncaught TypeError: Cannot read properties of undefined (reading 'toFixed')",
+      "bootstrapApi": "200 with sellers[]",
+      "source": "docs/audit/remediation/phase-07/screenshots/playwright-phase07-results.json (historical run before 07A)"
+    },
+    "phase07aAfterFix": {
+      "playwrightBreederCases": 10,
+      "allPass": true,
+      "directNavigation": true,
+      "strictAssertions": "bodyLen>200, search input, h2, zero pageErrors",
+      "artifact": "docs/audit/remediation/phase-07a/screenshots/playwright-phase07a-results.json",
+      "totals": { "passed": 165, "failed": 0, "skipped": 2, "total": 167 }
+    },
+    "codeFix": [
+      "src/components/BreedersAndGuidesView.tsx — sellerDisplayMetrics() defaults",
+      "server/domain/marketplace.ts — hydrateStore default rating/totalSales/yearsExperience"
+    ],
+    "regressionTest": "tests/integration/phase07a-breeders-rating-default.test.ts"
+  },
+  "harnessVsApp": "App defect confirmed via unit loadStore + strict UI matrix; harness timing was noise not cause."
+}

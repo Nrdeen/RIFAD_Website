@@ -1,0 +1,202 @@
+﻿
+> react-example@0.0.0 test
+> tsx --test tests/unit/*.test.ts tests/integration/*.test.ts
+
+✔ root package.json must not list xlsx dependency (21.2856ms)
+✔ drizzle-kit is dev-only (OCI prod install must not need it) (1.0579ms)
+✔ root src/server/scripts have no xlsx import path (368.6686ms)
+▶ Phase 06B AI advanced
+  ✔ read-only tool registry exposes public tools to guests (4.454ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64706 [json / media:local]
+  ✔ mock chat returns structured knowledge for help intent (11940.9069ms)
+  ✔ mock provider unit — no empty reply on greeting (2.1232ms)
+✔ Phase 06B AI advanced (11965.1518ms)
+▶ phase06ba gemini adapter orchestration (mocked transport)
+  ✔ authenticated turn exposes 7 tools and executes retrievePlatformKnowledge via adapter (7918.7261ms)
+  ✔ guest bundle omits getAccountSummary declaration (2.7994ms)
+✔ phase06ba gemini adapter orchestration (mocked transport) (7927.74ms)
+▶ phase06c admin AI command center
+  ✔ non-admin cannot access admin ai routes (730.7061ms)
+  ✔ admin chat mock returns structured metrics (295.8396ms)
+  ✔ executive brief v2 has thirteen sections (8.125ms)
+  ✔ admin conversations are isolated per admin user (462.9719ms)
+  ✔ admin gemini adapter uses mocked transport orchestration (10.7344ms)
+✔ phase06c admin AI command center (1518.2855ms)
+TypeError: Cannot read properties of undefined (reading 'user')
+    at <anonymous> (C:\Users\nrdan\Desktop\saudiproje-main\server\ai\admin\adminRoutes.ts:31:32)
+    at Layer.handle [as handle_request] (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\nrdan\Desktop\saudiproje-main\node_modules\express\lib\router\index.js:47:12)
+▶ phase06ca admin intelligence
+  ✔ metric catalog domains A–I are populated (152.6516ms)
+  ✔ financial fixture tally matches fake repo commission tool (5.2579ms)
+  ✔ analytics endpoint security: validateAiInput rejects empty message (10.3889ms)
+✔ phase06ca admin intelligence (175.7382ms)
+▶ phase06cb period engine
+  ✔ yesterday and compare previous period bounds (143.1926ms)
+  ✔ custom range rejects > 366 days (4.0971ms)
+  ✔ snapshot includes historical reconciliation fields (18.154ms)
+✔ phase06cb period engine (172.4515ms)
+▶ phase06cb admin PG conversations
+  ✔ postgres persistence writes and reads isolated owner (717.3239ms)
+✔ phase06cb admin PG conversations (719.1499ms)
+▶ phase06cb fail-closed postgres config
+  ✔ postgres mode without db throws at construction (2.4358ms)
+  ✔ json mode preserved for dev (252.542ms)
+✔ phase06cb fail-closed postgres config (256.0992ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64719 [json / media:local]
+▶ Phase 07 breeders bootstrap
+  ✔ bootstrap exposes sellers for breeders directory (481.1673ms)
+  ✔ GET /breeders serves SPA shell (8022.42ms)
+✔ Phase 07 breeders bootstrap (19129.21ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64740 [json / media:local]
+▶ Phase 07 workflow parity (JSON baseline)
+  ✔ health and listings search respond on JSON isolated (1099.4818ms)
+✔ Phase 07 workflow parity (JSON baseline) (5199.4347ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64787 [postgres / media:local]
+▶ Phase 07 workflow parity (PG isolated)
+  ✔ health and listings search respond on PG isolated harness (2685.3907ms)
+✔ Phase 07 workflow parity (PG isolated) (2686.5488ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64757 [json / media:local]
+▶ Phase 07A breeders rating defaults
+  ✔ loadStore assigns default rating when seller has no reviews (94.5824ms)
+  ✔ GET /breeders returns SPA after synthetic seed (7436.018ms)
+✔ Phase 07A breeders rating defaults (18269.4506ms)
+▶ Phase 08B-PRE unrated breeder metrics
+  ✔ loadStore keeps zero rating without reviews (JSON) (57.6556ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64877 [json / media:local]
+  ✔ bootstrap sellers API exposes unrated seller after synthetic seed (7268.7118ms)
+✔ Phase 08B-PRE unrated breeder metrics (7333.3465ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64896 [json / media:local]
+✔ phase 1 dev server blocks private files and keeps existing controls (45050.8975ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:64910 [json / media:local]
+✔ phase 2 auth hardening, enumeration, sessions, and rate-limit persistence (5031.5195ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65039 [json / media:local]
+✔ phase 2b isolated harness, admin authz, OAuth mock, ws multi-client, rate store (3113.5178ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65078 [json / media:local]
+✔ phase03 isolated auth: register 201, dup 202 no session, login, logout, change-password (3826.1216ms)
+✔ SEC-RATE-01 postgres rate limit shared across limiter instances (1010.9251ms)
+✔ postgres discovery reports split tables after migrations (553.5709ms)
+✔ SEC-AI-01 postgres shared ai daily quota across AiUsageLimiter instances (836.7735ms)
+✔ mock provider chat HTTP records zero real Gemini calls with invocation counter (1073.379ms)
+✔ production guest receives 401 on chat when AI_ALLOW_GUEST=false (391.975ms)
+✔ conversation IDOR: other owner cannot read guest conversation (11.2935ms)
+✔ global provider budget rejects without calling provider when exhausted (260.4291ms)
+✔ production gemini without AI_GLOBAL_DAILY_PROVIDER_QUOTA fails with ai_budget_not_configured (108.6667ms)
+✔ production refuses silent mock provider fallback (2.884ms)
+✔ global provider budget shared across two budget instances on Postgres (640.7263ms)
+✔ last global budget unit: concurrent consume allows only one winner (963.6809ms)
+✔ SEC-AI-01 postgres shared ai daily quota across AiUsageLimiter instances (309.6579ms)
+✔ SafeMarkdown renders script tags as text without HTML injection (97.3537ms)
+✔ prompt injection blocked before provider in chat path (8.4866ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65227 [json / media:local]
+✔ SEC-COM-01 owner PATCH Sold blocked; mark-sold creates commission (3295.8161ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65271 [json / media:local]
+✔ SEC-COM-02 abusive amount and accepted-offer channel enforcement (2356.9167ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65313 [json / media:local]
+✔ partial sale retains Published listing and computes commission on partial amount (4167.8103ms)
+Souq Al-Ghanam server listening on http://127.0.0.1:65371 [json / media:local]
+✔ admin commissions list requires admin role (2074.1345ms)
+✔ loadAiConfig ignores placeholder keys and deprecated Gemini models (4.9824ms)
+✔ validateAiInput blocks empty, oversized, and prompt injection payloads (8.206ms)
+✔ sanitizeAiOutput redacts Saudi phone numbers, emails, and Google API keys (1.1764ms)
+✔ sanitizeHistory limits message length and role values (1.0524ms)
+✔ normalizeSaudiQuery understands Saudi livestock dialect, cities, and price bounds (329.4405ms)
+✔ AiUsageLimiter enforces per-minute burst limit and daily quota with UTC reset (71.4792ms)
+✔ marketplace function-calling tools search published listings only without exposing private seller data (55.5259ms)
+✔ AiAssistantWidget uses SafeMarkdown for assistant output and surfaces guest login requirement from status (6.0769ms)
+✔ greetings and casual small talk respond naturally in Saudi tone without searching listings (3435.6891ms)
+✔ multi-turn search asks region then budget before querying and applies natural filter corrections (671.7356ms)
+✔ MSA breed comparison routes cleanly to breed_prices without listing hallucinations and empty results report honestly (210.4862ms)
+[ai:gemini] Upstream request failed { status: 502, name: 'Error', message: 'Gemini request timeout' }
+✔ tool failures and Gemini API timeouts surface honest errors and never disguise failed searches as empty results (354.5907ms)
+✔ GeminiAiProvider omits search tools for casual turns and invokes function-calling for listing search turns (76.4088ms)
+[ai:gemini] Upstream request failed {
+  status: 429,
+  name: 'Error',
+  message: 'Quota exceeded RESOURCE_EXHAUSTED'
+}
+✔ /api/v1/ai Express routes preserve greeting behavior, multi-turn chat, injection blocking, and rate limits (2337.8047ms)
+✔ AiAttachmentStore validates magic bytes, enforces ownership isolation, and cleans up deleted files (151.8186ms)
+✔ AiConversationStore persists conversations per owner, supports search/rename/feedback/delete, and isolates users (242.1877ms)
+✔ executeGetMarketStatsTool computes live stats from published listings and system prompt forbids vet diagnoses (90.7641ms)
+✔ production environment strictly disallows mock provider and fails safely with 503 without consuming quota (11.0963ms)
+✔ SEC-AI-01: production blocks guest chat/transcribe with ai_auth_required while status reports login_required (6.2141ms)
+✔ client bundle must not ship GEMINI_API_KEY canary or server secrets (595.2778ms)
+✔ multi-breed comparisons, Card 4 listing drafting, and pageContext seller privacy work as designed (349.9815ms)
+✔ GeminiAiProvider handles streaming, tool calls, AbortSignal, multi-attachments, STT, TTS, and 429 mapping (120.1774ms)
+▶ ai conversation intelligence
+  ✔ trimChatHistory keeps last 12 turns (3.6119ms)
+  ✔ summarizeConversationFilters merges multi-turn breed and region hints (103.7872ms)
+✔ ai conversation intelligence (116.1875ms)
+▶ ai-rag-lexical
+  ✔ retrieves commission topic for Arabic query (63.6619ms)
+  ✔ auth-only snippets hidden for guests (5.7744ms)
+✔ ai-rag-lexical (76.51ms)
+▶ ai-structured-response
+  ✔ builds v1 envelope (3.2455ms)
+  ✔ rejects oversized text (26.0662ms)
+✔ ai-structured-response (35.9754ms)
+✔ phase 1 path guard blocks private files and keeps frontend paths (19.9903ms)
+✔ phase 1 resolveTrustedRequestOrigin allows only trusted origins (6.4915ms)
+✔ phase 1 dev config stays on loopback JSON and production gates fail closed (18.422ms)
+✔ phase 1 startup scripts do not use a Unix-only NODE_ENV prefix or print demo passwords (5.3851ms)
+✔ phase 1 production static branch does not serve private paths or API as the SPA (834.614ms)
+✔ phase 1 missing production build fails before opening storage (94.4311ms)
+✔ phase 1 production without a reachable Postgres is rejected and does not create JSON (264.0706ms)
+✔ phase 1 demo startup does not log passwords and does not replace an existing hash (1288.9745ms)
+✔ phase 1 npm start entry rejects JSON production config without logging secrets (9348.4953ms)
+✔ SEC-ENUM-01 register ack message does not reveal account existence (4.8392ms)
+✔ password policy requires at least 12 characters (1.5538ms)
+✔ SEC-RATE-01 shared store survives new RateLimiter instances (2.461ms)
+✔ SEC-RATE-01 json file store persists buckets (125.1597ms)
+✔ session incident execute uses explicit allowlist only (prefixes grant no privilege) (1.7706ms)
+✔ session incident preview never returns full session ids (4.6032ms)
+✔ RBAC policy denies non-owner listing edit and foreign conversation (0.5671ms)
+✔ isolated harness refuses the live DATA_DIR (4.5643ms)
+✔ client password policy matches server minimum 12 chars (5.2238ms)
+✔ SEC-SPLIT-01 json inquiry store append and admin update (74.894ms)
+✔ SEC-SPLIT-01 json newsletter store dedupes email (70.0302ms)
+✔ split data factory uses json when STORAGE_BACKEND=json (10.3737ms)
+✔ a data directory can be locked once; releasing frees it again (893.2715ms)
+✔ different directories are independent (two server instances in one process) (274.3154ms)
+✔ a lock held by a live process on this machine is respected (112.2218ms)
+✔ a stale lock (crashed process) is reclaimed automatically (1120.8105ms)
+✔ a lock left by another host (e.g. previous container on a persistent volume) does not block startup (234.2695ms)
+✔ release never deletes a lock that now belongs to someone else (569.7614ms)
+✔ resolveDataDir: explicit value wins, default is <project>/data (0.8447ms)
+✔ router supports /profile and post-login dashboard tabs: command, subscription, settings, notifications (18.4715ms)
+✔ i18n defines complete post-login account and notification keys in Arabic and English (5.2757ms)
+✔ Header implements Munaqiya-aligned post-login pill trigger, notification popover footer, account menu items, and mobile account drawer (3.4703ms)
+✔ DashboardView implements subscription, settings, and notifications tabs with Google/Facebook linking and logout-all support (44.2917ms)
+✔ resolveSaleAmountSar uses accepted offer per-head pricing for partial quantity (5.923ms)
+✔ resolveSaleAmountSar allows low declared amounts with optional admin anomaly note (1.4653ms)
+✔ resolveSaleAmountSar rejects non-positive invalid amounts (2.2083ms)
+✔ resolveSoldViaPlatform rejects outside-platform when offer accepted (0.8347ms)
+✔ computeSaleCommissionOutcome applies 1% with roundCurrencySar semantics (4.0416ms)
+✔ promo exemption OR: days window beats free-listing counter in evaluateSellerCommissionEligibility (0.7932ms)
+✔ financial precision: 3333.33 SAR at 1% commissions to 33.33 (0.8976ms)
+▶ seller-rating-display
+  ✔ unrated sellers have no average (7.0753ms)
+  ✔ rated sellers expose average (0.59ms)
+  ✔ copy strings (0.7905ms)
+  ✔ aggregate excludes unrated (0.9335ms)
+✔ seller-rating-display (15.4628ms)
+✔ Arabic search normalization converts Arabic-Indic digits, strips punctuation, and derives الـ stems (9.7073ms)
+✔ listingMatchesSearchQuery handles definite article, bilingual terms, sex aliases, and attributes (6.8083ms)
+✔ executeSiteSearch searches listings, breeders, catalog, occasions, tools & FAQs safely (22.6096ms)
+✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (37.9192ms)
+ℹ tests 127
+ℹ suites 16
+ℹ pass 127
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 72462.3787

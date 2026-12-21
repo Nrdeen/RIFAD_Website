@@ -1,0 +1,216 @@
+{
+  "version": "1.0.0",
+  "generatedFrom": "src/lib/router.ts + server/ai (MIRBAH-006B)",
+  "entries": [
+    {
+      "id": "kb_home",
+      "route": "/",
+      "access": "public",
+      "titleAr": "الصفحة الرئيسية",
+      "titleEn": "Home",
+      "bodyAr": "نقطة البداية: بحث عن المواشي، أقسام السلالات، أحدث الإعلانات، ومربون موثقون.",
+      "bodyEn": "Starting point: livestock search, breed sections, latest listings, and verified breeders.",
+      "sourceRef": "src/lib/router.ts:home"
+    },
+    {
+      "id": "kb_listings",
+      "route": "/listings",
+      "access": "public",
+      "titleAr": "دليل الإعلانات",
+      "titleEn": "Listings directory",
+      "bodyAr": "تصفية الإعلانات المنشورة حسب السلالة والمنطقة والسعر. لا يعرض أرقام البائع إلا بعد تسجيل الدخول من صفحة الإعلان.",
+      "bodyEn": "Filter published listings by breed, region, and price. Seller phone is revealed only after login on the listing page.",
+      "sourceRef": "ListingsDirectory"
+    },
+    {
+      "id": "kb_breeders",
+      "route": "/breeders",
+      "access": "public",
+      "titleAr": "دليل المربين",
+      "titleEn": "Breeders directory",
+      "bodyAr": "قائمة المراح والمربين مع توثيق المنصة. التقييمات تظهر فقط عند وجود تقييمات فعلية.",
+      "bodyEn": "Ranch and breeder profiles with platform verification. Ratings show only when real reviews exist.",
+      "sourceRef": "BreedersAndGuidesView"
+    },
+    {
+      "id": "kb_breeds",
+      "route": "/breeds",
+      "access": "public",
+      "titleAr": "مؤشر الأسعار والسلالات",
+      "titleEn": "Breeds and indicative prices",
+      "bodyAr": "أسعار استرشادية موسمية للسلالات السعودية الشائعة — ليست أسعار إعلانات فردية.",
+      "bodyEn": "Seasonal indicative breed prices — not individual listing quotes.",
+      "sourceRef": "BreedsAndPricesView"
+    },
+    {
+      "id": "kb_add",
+      "route": "/add",
+      "access": "seller",
+      "titleAr": "إضافة إعلان",
+      "titleEn": "Add listing",
+      "bodyAr": "يتطلب حساب بائع. نشر الإعلان يتم بعد تعبئة المواصفات والصور وتأكيد المستخدم.",
+      "bodyEn": "Requires a seller account. Publishing happens after specs, media, and user confirmation.",
+      "sourceRef": "AddListingView"
+    },
+    {
+      "id": "kb_commission",
+      "route": "/commission",
+      "access": "seller",
+      "titleAr": "عمولة المنصة 1%",
+      "titleEn": "1% platform commission",
+      "bodyAr": "عمولة 1% على المبيعات عبر المنصة مع رفع إيصال التحويل البنكي من لوحة البائع.",
+      "bodyEn": "1% commission on platform sales with bank transfer receipt upload from the seller dashboard.",
+      "sourceRef": "CommissionView"
+    },
+    {
+      "id": "kb_calc_weights",
+      "route": "/weights",
+      "access": "public",
+      "titleAr": "حاسبة الأوزان",
+      "titleEn": "Weights calculator",
+      "bodyAr": "أداة تقدير أوزان المواشي حسب المدخلات — لا تغني عن الميزان الفعلي.",
+      "bodyEn": "Weight estimation tool — does not replace physical weighing.",
+      "sourceRef": "WeightsCalculatorView"
+    },
+    {
+      "id": "kb_calc_feast",
+      "route": "/feast",
+      "access": "public",
+      "titleAr": "حاسبة الولائم",
+      "titleEn": "Feast calculator",
+      "bodyAr": "تقدير عدد الذبائح أو الرؤوس لمناسبات مثل العيد أو الولائم.",
+      "bodyEn": "Estimate livestock heads for feasts and occasions.",
+      "sourceRef": "FeastCalculatorView"
+    },
+    {
+      "id": "kb_calc_transport",
+      "route": "/transport",
+      "access": "public",
+      "titleAr": "حاسبة النقل",
+      "titleEn": "Transport calculator",
+      "bodyAr": "تقدير تكلفة أو مسافة نقل المواشي بين المناطق.",
+      "bodyEn": "Estimate transport cost or distance between regions.",
+      "sourceRef": "TransportCalculatorView"
+    },
+    {
+      "id": "kb_rules",
+      "route": "/rules",
+      "access": "public",
+      "titleAr": "قواعد المنصة",
+      "titleEn": "Marketplace rules",
+      "bodyAr": "سياسات النشر والتواصل الآمن ومنع الاحتيال — مراجعة قبل البيع أو الشراء.",
+      "bodyEn": "Publishing, safe contact, and anti-fraud rules.",
+      "sourceRef": "KnowledgePolicyViews"
+    },
+    {
+      "id": "kb_how",
+      "route": "/how",
+      "access": "public",
+      "titleAr": "كيف يعمل مرباح",
+      "titleEn": "How it works",
+      "bodyAr": "خطوات البحث، التواصل، إتمام البيع خارج المنصة، وتسجيل العمولة.",
+      "bodyEn": "Search, contact, off-platform sale completion, and commission reporting.",
+      "sourceRef": "HowItWorksView"
+    },
+    {
+      "id": "kb_messages",
+      "route": "/messages",
+      "access": "auth",
+      "titleAr": "المراسلات",
+      "titleEn": "Messages",
+      "bodyAr": "محادثات المشترين والبائعين المسجلين — غير متاحة للزوار.",
+      "bodyEn": "Buyer-seller messaging for signed-in users only.",
+      "sourceRef": "MessagesView"
+    },
+    {
+      "id": "kb_dashboard",
+      "route": "/dashboard",
+      "access": "auth",
+      "titleAr": "لوحة البائع",
+      "titleEn": "Seller dashboard",
+      "bodyAr": "إعلاناتي، المحفظة، العمولات، والإعدادات.",
+      "bodyEn": "My listings, wallet, commissions, settings.",
+      "sourceRef": "DashboardView"
+    },
+    {
+      "id": "kb_ai_assistant",
+      "route": "widget:ai",
+      "access": "public",
+      "titleAr": "المساعد الذكي",
+      "titleEn": "Smart assistant",
+      "bodyAr": "قراءة فقط: بحث إعلانات منشورة، أسعار استرشادية، إحصائيات، ومعرفة المنصة. لا ينشر إعلانات ولا يكشف هواتف.",
+      "bodyEn": "Read-only: published listing search, guides, stats, platform knowledge. Cannot publish listings or reveal phones.",
+      "sourceRef": "server/ai/service.ts"
+    },
+    {
+      "id": "kb_payment",
+      "route": "policy:payments",
+      "access": "public",
+      "titleAr": "الدفع",
+      "titleEn": "Payments",
+      "bodyAr": "لا يوجد دفع إلكتروني داخل مرباح؛ الاتفاق بعد المعاينة المباشرة.",
+      "bodyEn": "No in-app electronic payment; deals close after in-person inspection.",
+      "sourceRef": "systemPrompt.ts"
+    },
+    {
+      "id": "kb_login",
+      "route": "/login",
+      "access": "public",
+      "titleAr": "تسجيل الدخول",
+      "titleEn": "Login",
+      "bodyAr": "دخول البائعين والمشترين للوصول إلى المراسلات ونشر الإعلانات وكشف أرقام التواصل.",
+      "bodyEn": "Sign in to message, publish listings, and reveal seller contact on listings.",
+      "sourceRef": "LoginView"
+    },
+    {
+      "id": "kb_register",
+      "route": "/register",
+      "access": "public",
+      "titleAr": "إنشاء حساب",
+      "titleEn": "Register",
+      "bodyAr": "تسجيل حساب جديد لبدء البيع أو الشراء ومتابعة المفضلة والعروض.",
+      "bodyEn": "Create an account to buy, sell, favorites, and offers.",
+      "sourceRef": "RegisterView"
+    },
+    {
+      "id": "kb_favorites",
+      "route": "/favorites",
+      "access": "auth",
+      "titleAr": "المفضلة",
+      "titleEn": "Favorites",
+      "bodyAr": "إعلانات حفظتها للمراجعة لاحقاً — تتطلب تسجيل الدخول.",
+      "bodyEn": "Saved listings for later — requires sign-in.",
+      "sourceRef": "FavoritesView"
+    },
+    {
+      "id": "kb_services",
+      "route": "/services",
+      "access": "public",
+      "titleAr": "طلب خدمات",
+      "titleEn": "Field services",
+      "bodyAr": "طلب نقل مواشي، فحص بيطري، أو خدمات ميدانية عبر نموذج الطلب.",
+      "bodyEn": "Request transport, vet inspection, or field services via the request form.",
+      "sourceRef": "ServicesView"
+    },
+    {
+      "id": "kb_occasions",
+      "route": "/occasions",
+      "access": "public",
+      "titleAr": "مناسبات ومواسم",
+      "titleEn": "Seasons and occasions",
+      "bodyAr": "محتوى موسمي عن العيد والاضاحي ومواسم السوق — مرجع إرشادي وليس أسعار ملزمة.",
+      "bodyEn": "Seasonal content for Eid and market peaks — indicative only.",
+      "sourceRef": "OccasionsViews"
+    },
+    {
+      "id": "kb_calc_slaughter",
+      "route": "/slaughter",
+      "access": "public",
+      "titleAr": "حاسبة الذبح واللحم",
+      "titleEn": "Slaughter yield calculator",
+      "bodyAr": "تقدير وزن الذبيحة واللحم القابل للاستخدام من المدخلات — أداة حاسبة في الموقع.",
+      "bodyEn": "Estimate carcass and meat yield from inputs — on-site calculator tool.",
+      "sourceRef": "SlaughterCalculatorView"
+    }
+  ]
+}

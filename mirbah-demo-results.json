@@ -1,0 +1,98 @@
+{
+  "baseUrl": "http://127.0.0.1:3002",
+  "listingTitle": "نعيمي الرياض — عرض عميل مِرباح",
+  "listingId": "lst_4fa06a",
+  "scenarios": [
+    {
+      "id": "auth_seller_login",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "auth_buyer_login",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "auth_admin_login",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "seller_create_listing_1500",
+      "status": "PASS",
+      "detail": "lst_4fa06a"
+    },
+    {
+      "id": "admin_approve_listing",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "id": "buyer_search_listing",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "buyer_favorite",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "id": "buyer_like",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "id": "buyer_message_seller",
+      "status": "PASS",
+      "detail": "conv_61ffe0"
+    },
+    {
+      "id": "seller_reply",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "buyer_offer_1300",
+      "status": "PASS",
+      "detail": "201"
+    },
+    {
+      "id": "seller_price_edit_1400",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "id": "admin_reapprove_after_price_edit",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "id": "seller_mark_sold_commission",
+      "status": "PASS",
+      "detail": "amount=0"
+    },
+    {
+      "id": "commission_calculator_10000_to_100",
+      "status": "PASS",
+      "detail": "got 100"
+    },
+    {
+      "id": "subscription_page_api",
+      "status": "NOT TESTED",
+      "detail": "UI-only; no fake payment API"
+    },
+    {
+      "id": "health_endpoint",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ai_gemini_chat",
+      "status": "BLOCKED",
+      "detail": "504 (timeout or provider)"
+    }
+  ],
+  "generatedAt": "2026-12-05T12:48:31.342Z"
+}

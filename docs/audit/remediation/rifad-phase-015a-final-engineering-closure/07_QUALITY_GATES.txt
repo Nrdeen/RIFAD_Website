@@ -1,0 +1,94 @@
+﻿RIFAD-015A quality gates — 2026-12-19T20:36:01.9379854+03:00
+
+> react-example@0.0.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+scripts/rifad-015a-pg-bulk-seed.ts(94,57): error TS2353: Object literal may only specify known properties, and 'breedName' does not exist in type '{ id?: string | undefined; title: string; description?: string | null | undefined; city: string; sex?: string | null | undefined; vaccinated?: boolean | undefined; isNegotiable?: boolean | undefined; allowPriceOffers?: boolean | undefined; isFeatured?: boolean | undefined; }'.
+--- LINT ---
+
+> react-example@0.0.0 lint
+> npm run lint:typecheck && npm run lint:eslint
+
+
+> react-example@0.0.0 lint:typecheck
+> tsc -p tsconfig.json --noEmit
+
+scripts/rifad-015a-pg-bulk-seed.ts(94,57): error TS2353: Object literal may only specify known properties, and 'breedName' does not exist in type '{ id?: string | undefined; title: string; description?: string | null | undefined; city: string; sex?: string | null | undefined; vaccinated?: boolean | undefined; isNegotiable?: boolean | undefined; allowPriceOffers?: boolean | undefined; isFeatured?: boolean | undefined; }'.
+--- BUILD ---
+
+> react-example@0.0.0 build
+> vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 2691 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    2.60 kB │ gzip:   1.02 kB
+dist/assets/index-cneRFHrm.css                   392.25 kB │ gzip:  58.81 kB
+dist/assets/modal-focus-BjClrarp.js                0.67 kB │ gzip:   0.40 kB
+dist/assets/rolldown-runtime-BWaJ3C7D.js           0.91 kB │ gzip:   0.51 kB
+dist/assets/brand-BygPRUaY.js                      1.21 kB │ gzip:   0.43 kB
+dist/assets/commission-TKVnqSrv.js                 2.66 kB │ gzip:   1.14 kB
+dist/assets/bilingual-DDGj0S-S.js                  3.32 kB │ gzip:   1.44 kB
+dist/assets/ReceiptUploader-ZjtfzO3h.js            7.37 kB │ gzip:   2.74 kB
+dist/assets/AdminShared-CwDGFhmH.js                8.52 kB │ gzip:   2.90 kB
+dist/assets/AdminLoginPortal-C7YUEKuE.js          11.05 kB │ gzip:   3.17 kB
+dist/assets/HowItWorksView-CriRVyS4.js            15.56 kB │ gzip:   3.89 kB
+dist/assets/FeedCalculatorView-OVQ76hzf.js        17.33 kB │ gzip:   4.18 kB
+dist/assets/i18n-Uu9MRIHK.js                      18.68 kB │ gzip:   6.35 kB
+dist/assets/TransportCalculatorView-DuW91cZc.js   19.83 kB │ gzip:   4.79 kB
+dist/assets/FeastCalculatorView-BrYp7eeg.js       21.16 kB │ gzip:   4.28 kB
+dist/assets/MessagesView-DTxXpG-F.js              27.13 kB │ gzip:   6.80 kB
+dist/assets/SellerProfileView-BzYM7JQS.js         27.85 kB │ gzip:   6.65 kB
+dist/assets/ServicesView-DMccDiw-.js              29.20 kB │ gzip:   6.82 kB
+dist/assets/PricingView-Bybs-U6k.js               30.24 kB │ gzip:   8.56 kB
+dist/assets/OccasionsView-5eEMA4ti.js             31.43 kB │ gzip:   6.97 kB
+dist/assets/vendor-icons-CmfGyh8P.js              33.35 kB │ gzip:  10.86 kB
+dist/assets/KnowledgePolicyViews-DtP3MZMU.js      40.54 kB │ gzip:  10.60 kB
+dist/assets/CommissionView-z0cIy8h9.js            41.59 kB │ gzip:   9.12 kB
+dist/assets/AuthView-BpTOJan0.js                  49.25 kB │ gzip:  11.70 kB
+dist/assets/BreedersAndGuidesView-DoL7qQkY.js     68.32 kB │ gzip:  15.34 kB
+dist/assets/ListingsDirectory-TEwjsgM4.js         68.58 kB │ gzip:  15.12 kB
+dist/assets/AddListingView-Cb7TkVNw.js            72.23 kB │ gzip:  16.02 kB
+dist/assets/GestationCalculatorView-CWV-swml.js   77.28 kB │ gzip:  17.92 kB
+dist/assets/BreedsAndPricesView-CccQlkuG.js       88.37 kB │ gzip:  17.75 kB
+dist/assets/WeightsCalculatorView-ChpW-y4W.js    103.76 kB │ gzip:  23.86 kB
+dist/assets/ListingDetailView-CLKzCV78.js        144.51 kB │ gzip:  30.44 kB
+dist/assets/AccountCenterView-CR1Emha6.js        173.01 kB │ gzip:  36.47 kB
+dist/assets/AiAssistantWidget-Yo1AuSsc.js        228.42 kB │ gzip:  65.61 kB
+dist/assets/AdminDashboardPanel-D8pQQnx4.js      346.49 kB │ gzip:  62.73 kB
+dist/assets/vendor-react-C9RRnvsJ.js             400.81 kB │ gzip: 120.77 kB
+dist/assets/vendor-charts-CnFCxZYG.js            491.81 kB │ gzip: 140.40 kB
+dist/assets/index-CnACTkxy.js                    569.94 kB │ gzip: 136.82 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 14.22s
+[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 12.5s of this 13.6s build (92%).
+The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - plugin vite:css transform (64%, 8.7s, 2 calls)
+  - plugin vite:prepare-out-dir renderStart (12%, 1.6s, 1 call)
+Additional callback time came from the callbacks below and from callbacks under 1s.
+1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:
+  - plugin @tailwindcss/vite:generate:build transform (2 calls)
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+System.Management.Automation.RemoteException
+--- NPM AUDIT ---
+found 0 vulnerabilities
+--- TESTS ---
+✔ normalizeUsername rejects invalid characters (0.4939ms)
+✔ resolveLoginIdentifier username channel (0.5015ms)
+✔ resolveLoginIdentifier rejects multiple channels (0.448ms)
+✔ classifyLoginIdentifierInput maps admin portal strings (9.2889ms)
+ℹ tests 267
+ℹ suites 42
+ℹ pass 267
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 94829.4781

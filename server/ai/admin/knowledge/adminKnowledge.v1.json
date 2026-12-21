@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "ak_overview",
+      "titleAr": "لوحة النظرة العامة",
+      "titleEn": "Overview dashboard",
+      "bodyAr": "إحصاءات المستخدمين والإعلانات والبلاغات من getAdminOverview — للقراءة فقط.",
+      "bodyEn": "User, listing, and report counts from getAdminOverview — read-only."
+    },
+    {
+      "id": "ak_moderation",
+      "titleAr": "طابور المراجعة",
+      "titleEn": "Moderation queue",
+      "bodyAr": "إعلانات Pending وبلاغات مفتوحة — لا موافقة تلقائية عبر المساعد.",
+      "bodyEn": "Pending listings and open reports — assistant cannot auto-approve."
+    },
+    {
+      "id": "ak_commissions",
+      "titleAr": "العمولات",
+      "titleEn": "Commissions",
+      "bodyAr": "ملخص حالة العمولات من البيانات المحلية؛ لا تعديل مالي عبر AI.",
+      "bodyEn": "Commission pipeline summary from local data; no financial mutation via AI."
+    },
+    {
+      "id": "ak_audit",
+      "titleAr": "سجل التدقيق",
+      "titleEn": "Audit log",
+      "bodyAr": "بحث مقروء في سجل التدقيق مع حد أقصى للنتائج.",
+      "bodyEn": "Read-only audit log search with capped results."
+    },
+    {
+      "id": "ak_dual",
+      "titleAr": "مساعدان منفصلان",
+      "titleEn": "Dual assistants",
+      "bodyAr": "مساعد الزوار للسوق؛ مركز الذكاء الإداري للمشرفين فقط على /api/v1/admin/ai.",
+      "bodyEn": "Public marketplace assistant vs admin command center on /api/v1/admin/ai only."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment & secrets (placeholders only via .env.example)
+.env
+.env.*
+!.env.example
+
+# Local runtime data — never commit live business stores or uploads
+/data/*
+!/data/.gitkeep
+data-evidence-*/
+**/store.json
+
+# Caches, logs, test artifacts
+.cache/
+.vite/
+*.log
+*.tmp.txt
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
+
+# Archives & production bundles (ship separately)
+*.zip
+.historical-archive-staging/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp

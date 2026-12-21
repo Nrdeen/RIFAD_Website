@@ -1,0 +1,17 @@
+{
+  "phase": "RIFAD-013B",
+  "verdict": "PARTIAL",
+  "technical": {
+    "rbacCatalog": "PASS",
+    "backendEnforcement": "PASS",
+    "staffProvisioning": "PASS",
+    "totpMfa": "PASS",
+    "recoveryCodes": "PASS",
+    "sessionRevokeApi": "PASS",
+    "auditAppend": "PASS",
+    "pgStoreAdapter": "DEFERRED",
+    "ownerKhaledChanges": "NONE",
+    "uiRedesign": "FROZEN"
+  },
+  "tests": { "integration013b": 3, "pass": 3 }
+}

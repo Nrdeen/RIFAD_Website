@@ -1,0 +1,21 @@
+﻿{
+  "dataDir": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-d251c8bc\\app-data",
+  "generatedAt": "2026-12-17T20:13:10.784Z",
+  "files": {
+    "store.json": {
+      "present": false
+    },
+    "inquiries.json": {
+      "present": false
+    },
+    "newsletter-subscribers.json": {
+      "present": false
+    },
+    "ai-conversations.json": {
+      "present": false
+    },
+    ".store.lock": {
+      "present": false
+    }
+  }
+}

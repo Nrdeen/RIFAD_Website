@@ -1,0 +1,17 @@
+{
+  "phase": "rifad-official-logo-integration",
+  "scannedAt": "2026-12-19T13:45:00.000Z",
+  "masterAsset": { "width": 819, "height": 819, "hasAlpha": true },
+  "gates": {
+    "npmTest": { "pass": 261, "fail": 0 },
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "build": "PASS"
+  },
+  "staticAssetProbe": "/assets/brand/favicon-32.png",
+  "viewportsVerified": [390, 768, 1440, 1920],
+  "locales": ["ar", "en"],
+  "port3002Untouched": true,
+  "khaledAdminUntouched": true,
+  "legacyEmblemRemovedFromSrc": true
+}

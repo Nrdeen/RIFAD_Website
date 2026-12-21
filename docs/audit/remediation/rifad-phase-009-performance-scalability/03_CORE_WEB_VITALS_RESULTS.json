@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-12-19T10:04:46.353Z",
+  "note": "Lab synthetic — isolated harness; not field CWV",
+  "baseUrl": "http://127.0.0.1:54251",
+  "port": 54251,
+  "samples": [
+    {
+      "label": "desktop-1440",
+      "environment": "lab-loopback",
+      "domContentLoadedMs": 3876.0999999940395,
+      "loadEventEndMs": 3881.0999999940395,
+      "fcpMs": 3960,
+      "transferSize": 2295
+    },
+    {
+      "label": "mobile-iPhone13",
+      "environment": "lab-loopback",
+      "domContentLoadedMs": 672.5999999940395,
+      "loadEventEndMs": 676.7000000029802,
+      "fcpMs": 744,
+      "transferSize": 2295
+    }
+  ]
+}

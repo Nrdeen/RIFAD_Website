@@ -1,0 +1,197 @@
+{
+  "generatedAt": "2026-12-17T20:19:21.549Z",
+  "cases": [
+    {
+      "id": "ar_360_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_390_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_768_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1440_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_customer",
+      "surface": "customer",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_390_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_768_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1440_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_customer",
+      "surface": "customer",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_360_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_390_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_768_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1440_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_admin",
+      "surface": "admin",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "360x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_390_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "390x844",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_768_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "768x1024",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "1280x800",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1440_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "1440x900",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_admin",
+      "surface": "admin",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>معاينة قوائم مرباح</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ألوان القائمة. اربطها بوضع الداكن عندك بتغيير هذه المتغيرات داخل الوضع الداكن. */
+:root {
+  --mm-bg: #ffffff;
+  --mm-cream: #faf6ef;
+  --mm-line: #eadfcc;
+  --mm-text: #2b211a;
+  --mm-muted: #7a6a5c;
+  --mm-brown: #3b2a1e;
+  --mm-gold: #b88a44;
+  --mm-gold-fg: #ffffff;
+  --mm-backdrop: rgba(30, 20, 12, .35);
+  --mm-visual-w: clamp(260px, 26vw, 400px); /* عرض الصورة الجانبية على حافة اليسار */
+}
+
+/* ضع position: relative على الـ header ليمتد اللوحة بعرضه تحته */
+.mm { position: static; direction: rtl; font-family: inherit; }
+
+.mm__trigger {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 2px; border: 0; background: none; font: inherit;
+  color: var(--mm-text); cursor: pointer; border-bottom: 2px solid transparent;
+}
+.mm__trigger.is-open { color: var(--mm-brown); border-bottom-color: var(--mm-gold); }
+.mm__chev { transition: transform .2s ease; }
+.mm__trigger.is-open .mm__chev { transform: rotate(180deg); }
+:is(.mm__trigger, .mm__tab, .mm__item, .mm__all, .mm__cta):focus-visible { outline: 2px solid var(--mm-gold); outline-offset: 2px; }
+
+.mm__backdrop { position: fixed; inset: 0; background: var(--mm-backdrop); z-index: 40; pointer-events: none; }
+.mm__backdrop[hidden] { display: none; }
+
+/* اللوحة بعرض الصفحة كاملاً: التبويبات ملاصقة لحافة اليمين، والصورة ملاصقة لحافة اليسار */
+.mm__panel {
+  position: absolute; inset-inline: 0; top: 100%; z-index: 50;
+  display: grid; grid-template-columns: minmax(0, 1fr) var(--mm-visual-w);
+  background: var(--mm-bg); border-top: 1px solid var(--mm-line);
+  box-shadow: 0 24px 40px -18px rgba(0, 0, 0, .35);
+}
+.mm__panel[hidden] { display: none; }
+.mm__panel:not([hidden]) { animation: mm-in .16s ease-out; }
+@keyframes mm-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+.mm__main { display: grid; grid-template-columns: 260px minmax(0, 1fr); }
+
+/* عمود التبويبات: ملاصق لحافة اليمين. التبويب النشط يذوب في لوحة المحتوى بدون خط جانبي */
+.mm__tabs { margin: 0; padding: 12px 0; list-style: none; background: var(--mm-cream); border-inline-end: 1px solid var(--mm-line); }
+.mm__content { padding: 24px 32px; }
+.mm__tab {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 24px; color: var(--mm-muted); text-decoration: none; font-weight: 700;
+  transition: background .15s, color .15s;
+}
+.mm__tab:hover { color: var(--mm-brown); background: color-mix(in srgb, var(--mm-line) 45%, transparent); }
+.mm__tab.is-active { background: var(--mm-bg); color: var(--mm-brown); margin-inline-end: -1px; } /* يغطي الخط الفاصل فيتصل بالمحتوى */
+.mm__tab-arrow { transform: rotate(90deg); opacity: 0; color: var(--mm-gold); transition: transform .2s, opacity .2s; }
+.mm__tab:hover .mm__tab-arrow { opacity: .5; }
+.mm__tab.is-active .mm__tab-arrow { opacity: 1; transform: rotate(90deg) translateY(-3px); }
+
+.mm__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 14px; margin-bottom: 18px; border-bottom: 1px solid var(--mm-line); }
+.mm__head h3 { margin: 0; font-size: 1.3rem; color: var(--mm-brown); }
+.mm__all { color: var(--mm-gold); font-weight: 700; text-decoration: none; }
+.mm__all[hidden] { display: none; }
+.mm__all:hover { text-decoration: underline; }
+.mm__grid { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.mm__item { display: block; padding: 12px 16px; border: 1px solid var(--mm-line); border-radius: 10px; color: var(--mm-text); text-decoration: none; transition: border-color .15s, background .15s; }
+.mm__item:hover { border-color: var(--mm-gold); background: var(--mm-cream); color: var(--mm-brown); }
+
+/* الصورة الجانبية: ملاصقة للحافة، بكامل ارتفاع اللوحة */
+.mm__visual { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, var(--mm-cream), var(--mm-line)); }
+.mm__visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mm__visual > span:not(.mm__eyebrow) { font-size: 3rem; font-weight: 700; color: var(--mm-gold); opacity: .35; }
+
+/* بطاقة تعريفية داخل اللوحة الجانبية (الإعلانات، المربون، من نحن) */
+.mm__visual--feature { flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; padding: 32px; }
+.mm__eyebrow { color: var(--mm-gold); font-size: .85rem; }
+.mm__visual--feature h3 { margin: 0; font-size: 1.45rem; line-height: 1.4; color: var(--mm-text); }
+.mm__visual--feature p { margin: 0 0 12px; color: var(--mm-muted); line-height: 1.7; }
+.mm__cta { background: var(--mm-gold); color: var(--mm-gold-fg); padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+.mm__cta:hover { filter: brightness(1.06); }
+
+/* ===== الأجهزة الأصغر ===== */
+@media (max-width: 1000px) {
+  .mm__panel { grid-template-columns: 1fr; }
+  .mm__main { grid-template-columns: 200px minmax(0, 1fr); }
+  .mm__visual { display: none; }
+}
+@media (max-width: 720px) {
+  .mm__panel { max-height: 80vh; overflow-y: auto; }
+  .mm__main { grid-template-columns: 1fr; }
+  .mm__tabs { display: flex; overflow-x: auto; gap: 6px; background: none; padding: 12px 16px 0; border-inline-end: 0; }
+  .mm__content { padding: 16px; }
+  .mm__tab { padding: 8px 14px; border: 1px solid var(--mm-line); border-radius: 999px; white-space: nowrap; color: var(--mm-text); }
+  .mm__tab.is-active { background: var(--mm-brown); color: var(--mm-bg); border-color: var(--mm-brown); margin-inline-end: 0; }
+  .mm__tab-arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .mm__panel:not([hidden]) { animation: none; } .mm__chev { transition: none; } }
+
+/* ===== صفحة المعاينة فقط ===== */
+:root { --bg: #fdfbf7; box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17120e; --mm-bg: #211a14; --mm-cream: #2a2119; --mm-line: #3d3125; --mm-text: #f1e8dc; --mm-muted: #b3a493;
+    --mm-brown: #e9d3b0; --mm-gold: #d3a65c; --mm-gold-fg: #2a1d12; --mm-backdrop: rgba(0,0,0,.55); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17120e; --mm-bg: #211a14; --mm-cream: #2a2119; --mm-line: #3d3125; --mm-text: #f1e8dc; --mm-muted: #b3a493;
+  --mm-brown: #e9d3b0; --mm-gold: #d3a65c; --mm-gold-fg: #2a1d12; --mm-backdrop: rgba(0,0,0,.55); color-scheme: dark;
+}
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--mm-text); font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif; min-height: 100vh; }
+.header { position: relative; z-index: 60; background: var(--mm-bg); border-bottom: 1px solid var(--mm-line); }
+.header__bar { max-width: 1400px; margin: 0 auto; display: flex; align-items: center; gap: 28px; padding: 14px 24px; }
+.logo { font-size: 1.9rem; font-weight: 700; color: var(--mm-brown); }
+.nav { display: flex; align-items: center; gap: 22px; flex: 1; }
+.nav > a { color: var(--mm-text); text-decoration: none; }
+.header__actions { display: flex; align-items: center; gap: 10px; }
+.btn { font: inherit; padding: 10px 18px; border-radius: 10px; border: 1px solid var(--mm-line); background: var(--mm-bg); color: var(--mm-text); cursor: pointer; }
+.btn--primary { background: var(--mm-brown); color: var(--mm-bg); border-color: var(--mm-brown); font-weight: 700; }
+.page { max-width: 1400px; margin: 0 auto; padding: 48px 24px; color: var(--mm-muted); }
+.page h1 { color: var(--mm-text); font-size: 1.5rem; margin: 0 0 8px; }
+.page p { margin: 0 0 6px; }
+.theme-toggle { margin-top: 16px; }
+@media (max-width: 1100px) { .nav > a.hide-md { display: none; } }
+@media (max-width: 720px) {
+  .header__bar { gap: 12px; padding: 12px 16px; flex-wrap: wrap; }
+  .nav { gap: 14px; flex-wrap: wrap; }
+  .nav > a { display: none; }
+  .header__actions { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header__bar">
+    <div class="logo">مرباح</div>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#home">الرئيسية</a>
+      <div data-menu="categories"></div>
+      <div data-menu="ads"></div>
+      <div data-menu="breeders"></div>
+      <a href="#tools" class="hide-md">أدواتنا</a>
+      <a href="#plans" class="hide-md">باقاتنا</a>
+      <div data-menu="about"></div>
+      <a href="#contact" class="hide-md">تواصل معنا</a>
+    </nav>
+    <div class="header__actions">
+      <button class="btn" type="button">تسجيل الدخول</button>
+      <button class="btn btn--primary" type="button">+ أضف إعلانك</button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <h1>معاينة قوائم مرباح</h1>
+  <p>مرّر الماوس على: الفئات، الإعلانات، المربون، من نحن.</p>
+  <p>على الجوال اضغط على اسم القائمة.</p>
+  <button class="btn theme-toggle" id="themeBtn" type="button">تبديل الوضع الداكن</button>
+</main>
+
+<script>
+/*
+  كل القوائم بنفس نمط "الفئات": تبويبات على اليمين، روابط في الوسط، ولوحة جانبية على اليسار.
+  - tabs[].to      : رابط التبويب نفسه
+  - tabs[].image   : صورة اختيارية للوحة الجانبية (للفئات)
+  - menu.feature   : بطاقة تعريفية تظهر في اللوحة الجانبية بدل الصورة (اختيارية)
+  - menu.allPrefix : إن وُجد يظهر رابط "عرض كل ..." أعلى المحتوى
+  عدّل النصوص والروابط (to) كما تشاء.
+*/
+const MENUS = {
+  categories: {
+    id: "categories", label: "الفئات", allPrefix: "عرض كل إعلانات ",
+    tabs: [
+      { id: "sheep", name: "الأغنام", to: "/ads?cat=sheep", image: "/images/menu/sheep.jpg",
+        children: [
+          { name: "النعيمي", to: "/ads?cat=sheep&sub=naeemi" },
+          { name: "الحري", to: "/ads?cat=sheep&sub=harri" },
+          { name: "النجدي", to: "/ads?cat=sheep&sub=najdi" },
+          { name: "السواكني", to: "/ads?cat=sheep&sub=sawakni" },
+        ] },
+      { id: "goats", name: "الماعز", to: "/ads?cat=goats",
+        children: [
+          { name: "عارضي", to: "/ads?cat=goats&sub=aradi" },
+          { name: "شامي", to: "/ads?cat=goats&sub=shami" },
+          { name: "حجازي", to: "/ads?cat=goats&sub=hijazi" },
+        ] },
+      { id: "camels", name: "الإبل", to: "/ads?cat=camels",
+        children: [
+          { name: "مغاتير", to: "/ads?cat=camels&sub=maghateer" },
+          { name: "مجاهيم", to: "/ads?cat=camels&sub=majahim" },
+          { name: "حيران", to: "/ads?cat=camels&sub=hiran" },
+        ] },
+      { id: "cattle", name: "الأبقار", to: "/ads?cat=cattle",
+        children: [
+          { name: "عجول", to: "/ads?cat=cattle&sub=calves" },
+          { name: "بقر حليب", to: "/ads?cat=cattle&sub=dairy" },
+          { name: "بقر لحم", to: "/ads?cat=cattle&sub=beef" },
+        ] },
+      { id: "studs", name: "فحول الإنتاج", to: "/ads?cat=studs",
+        children: [
+          { name: "فحول صنف ونخبة", to: "/ads?cat=studs&sub=elite" },
+          { name: "جميع فحول الإنتاج", to: "/ads?cat=studs" },
+        ] },
+    ],
+  },
+
+  ads: {
+    id: "ads", label: "الإعلانات",
+    feature: { eyebrow: "السوق المباشر", title: "إعلانات المواشي", text: "تصفح الإعلانات حسب الغرض أو الموسم.", cta: "جميع الإعلانات", to: "/ads" },
+    tabs: [
+      { id: "purpose", name: "حسب الغرض", to: "/ads",
+        children: [
+          { name: "جميع الإعلانات المتاحة", to: "/ads" },
+          { name: "ذبائح وهرفي للولائم", to: "/ads?purpose=feast" },
+          { name: "مواشي للتربية والإنتاج", to: "/ads?purpose=breeding" },
+          { name: "فحول وإعلانات الصنف", to: "/ads?purpose=studs" },
+        ] },
+      { id: "seasons", name: "المناسبات والمواسم", to: "/seasons",
+        children: [
+          { name: "رمضان وعيد الأضحى", to: "/ads?season=eid" },
+          { name: "العقيقة والولادة", to: "/ads?season=aqiqah" },
+          { name: "الولائم والضيافة", to: "/ads?season=feasts" },
+          { name: "جميع المناسبات والمواسم", to: "/seasons" },
+        ] },
+      { id: "quick", name: "تصفح سريع", to: "/ads?verified=1",
+        children: [
+          { name: "إعلانات المربين الموثقين", to: "/ads?verified=1" },
+          { name: "دليل السلالات والأسعار", to: "/breeds" },
+          { name: "نشر إعلان ماشية جديد", to: "/ads/new" },
+        ] },
+    ],
+  },
+
+  breeders: {
+    id: "breeders", label: "المربون",
+    feature: { eyebrow: "المراحات السعودية", title: "المربون الموثقون", text: "تقييمات المشترين وتخصصات السلالات.", cta: "دليل المربين", to: "/breeders" },
+    tabs: [
+      { id: "directory", name: "المربون والمراحات", to: "/breeders",
+        children: [
+          { name: "دليل المربين الكامل", to: "/breeders" },
+          { name: "إعلانات المربين الموثقين", to: "/ads?verified=1" },
+          { name: "توثيق حساب المراح", to: "/breeders/verify" },
+        ] },
+      { id: "specialties", name: "تخصصات السلالات", to: "/breeders?type=sheep",
+        children: [
+          { name: "مربو النعيمي والنجدي", to: "/breeders?type=sheep" },
+          { name: "مربو الماعز العارضي", to: "/breeders?type=goats" },
+          { name: "مراحات الإبل والأبقار", to: "/breeders?type=camels-cattle" },
+        ] },
+    ],
+  },
+
+  about: {
+    id: "about", label: "من نحن",
+    feature: { eyebrow: "عن مرباح", title: "منصة مرباح السعودية", text: "آلية البيع الآمن والدعم وضوابط النشر.", cta: "عن مرباح", to: "/about" },
+    tabs: [
+      { id: "platform", name: "عن المنصة وآلية السوق", to: "/about",
+        children: [
+          { name: "عن مرباح", to: "/about" },
+          { name: "كيف يعمل السوق؟", to: "/how-it-works" },
+          { name: "تواصل معنا", to: "/contact" },
+        ] },
+      { id: "support", name: "الدعم وضوابط النشر", to: "/help",
+        children: [
+          { name: "مركز المساعدة والأسئلة", to: "/help" },
+          { name: "شروط النشر والسياسات", to: "/terms" },
+          { name: "سياسة الخصوصية", to: "/privacy" },
+        ] },
+    ],
+  },
+};
+
+(function () {
+  var CHEV = '<svg class="mm__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  var CHEV_TAB = CHEV.replace("mm__chev", "mm__tab-arrow");
+
+  function mount(host, m) {
+    var f = m.feature;
+    var tabsHtml = '<ul class="mm__tabs">' + m.tabs.map(function (t, i) {
+      return '<li><a href="#' + t.id + '" class="mm__tab' + (i === 0 ? " is-active" : "") + '" data-tab="' + t.id + '"><span>' + t.name + "</span>" + CHEV_TAB + "</a></li>";
+    }).join("") + "</ul>";
+    var content = '<div class="mm__content"><header class="mm__head"><h3></h3><a class="mm__all" href="#all"></a></header><ul class="mm__grid"></ul></div>';
+    var visual = f
+      ? '<aside class="mm__visual mm__visual--feature"><span class="mm__eyebrow">' + f.eyebrow + "</span><h3>" + f.title + "</h3><p>" + f.text + '</p><a class="mm__cta" href="#' + m.id + '">' + f.cta + "</a></aside>"
+      : '<div class="mm__visual" aria-hidden="true"><span></span></div>';
+
+    host.className = "mm";
+    host.innerHTML = '<button type="button" class="mm__trigger" aria-expanded="false" aria-controls="mm-' + m.id + '">' + m.label + CHEV + '</button><div class="mm__backdrop" aria-hidden="true" hidden></div><nav id="mm-' + m.id + '" class="mm__panel" aria-label="' + m.label + '" hidden><div class="mm__main">' + tabsHtml + content + '</div>' + visual + "</nav>";
+    var trigger = host.querySelector(".mm__trigger"), panel = host.querySelector(".mm__panel"), backdrop = host.querySelector(".mm__backdrop");
+    var timer = null;
+
+    var tabLinks = host.querySelectorAll(".mm__tab");
+    var allLink = host.querySelector(".mm__all");
+    var visualSpan = host.querySelector(".mm__visual span:not(.mm__eyebrow)");
+    function setTab(id) {
+      var t = m.tabs.filter(function (x) { return x.id === id; })[0];
+      tabLinks.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("data-tab") === id); });
+      host.querySelector(".mm__head h3").textContent = t.name;
+      allLink.hidden = !m.allPrefix;
+      if (m.allPrefix) allLink.textContent = m.allPrefix + t.name;
+      if (!f && visualSpan) visualSpan.textContent = t.name;
+      host.querySelector(".mm__grid").innerHTML = t.children.map(function (c) { return '<li><a class="mm__item" href="#' + t.id + '">' + c.name + "</a></li>"; }).join("");
+    }
+    tabLinks.forEach(function (a) {
+      a.addEventListener("mouseenter", function () { setTab(a.getAttribute("data-tab")); });
+      a.addEventListener("focus", function () { setTab(a.getAttribute("data-tab")); });
+    });
+    setTab(m.tabs[0].id);
+
+    function setOpen(v) {
+      panel.hidden = !v; backdrop.hidden = !v;
+      trigger.classList.toggle("is-open", v);
+      trigger.setAttribute("aria-expanded", String(v));
+    }
+    function openMenu() { clearTimeout(timer); setOpen(true); window.dispatchEvent(new CustomEvent("mm:open", { detail: m.id })); }
+    function closeSoon() { clearTimeout(timer); timer = setTimeout(function () { setOpen(false); }, 160); }
+
+    host.addEventListener("mouseenter", openMenu);
+    host.addEventListener("mouseleave", closeSoon);
+    trigger.addEventListener("click", function () { panel.hidden ? openMenu() : setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    document.addEventListener("pointerdown", function (e) { if (!host.contains(e.target)) setOpen(false); });
+    window.addEventListener("mm:open", function (e) { if (e.detail !== m.id) setOpen(false); });
+  }
+
+  document.querySelectorAll("[data-menu]").forEach(function (h) { mount(h, MENUS[h.getAttribute("data-menu")]); });
+
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var el = document.documentElement, cur = el.getAttribute("data-theme");
+    var dark = cur === "dark" || (!cur && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    el.setAttribute("data-theme", dark ? "light" : "dark");
+  });
+})();
+</script>
+</body>
+</html>

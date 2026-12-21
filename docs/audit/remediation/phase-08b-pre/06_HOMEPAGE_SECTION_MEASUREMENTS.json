@@ -1,0 +1,15 @@
+{
+  "phase": "08B-PRE",
+  "source": "src/index.css :root (approved palette unchanged)",
+  "sections": [
+    { "id": "ilan-vitrini", "crop": "screenshots/homepage-sections/_ilan_vitrini_.png", "notes": "Listings showcase band" },
+    { "id": "home-latest-listings-heading", "crop": "screenshots/homepage-sections/_home_latest_listings_heading_.png" },
+    { "id": "footer", "crop": "screenshots/homepage-sections/footer.png", "footerShell": "#291E14" }
+  ],
+  "contrastNotes": {
+    "bodyInkOnCanvas": { "fg": "#F5EFE4", "bg": "#1E1711", "approxRatio": "12.5:1", "wcagAa": true },
+    "goldCtaOnBrown": { "fg": "#C79A54", "bg": "#4E3B29", "approxRatio": "2.8:1", "wcagAaSmallText": false, "action": "defer full fix to 08D — not in 08B-PRE scope" },
+    "brandPreserved": ["#4E3B29", "#C79A54", "#FFFFFF", "#291E14"]
+  },
+  "typography": { "body": "Tajawal", "display": "Aref Ruqaa / Tajawal" }
+}

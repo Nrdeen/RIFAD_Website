@@ -1,0 +1,56 @@
+{
+  "baseUrl": "http://127.0.0.1:54251",
+  "port": 54251,
+  "steps": [
+    {
+      "concurrency": 10,
+      "requests": 20,
+      "durationMs": 118,
+      "ok": 20,
+      "rateLimited": 0,
+      "errors": 0,
+      "p50Ms": 80,
+      "p95Ms": 89
+    },
+    {
+      "concurrency": 25,
+      "requests": 50,
+      "durationMs": 81,
+      "ok": 50,
+      "rateLimited": 0,
+      "errors": 0,
+      "p50Ms": 38,
+      "p95Ms": 52
+    },
+    {
+      "concurrency": 50,
+      "requests": 100,
+      "durationMs": 129,
+      "ok": 100,
+      "rateLimited": 0,
+      "errors": 0,
+      "p50Ms": 62,
+      "p95Ms": 79
+    },
+    {
+      "concurrency": 100,
+      "requests": 200,
+      "durationMs": 170,
+      "ok": 200,
+      "rateLimited": 0,
+      "errors": 0,
+      "p50Ms": 78,
+      "p95Ms": 94
+    },
+    {
+      "concurrency": 250,
+      "requests": 500,
+      "durationMs": 411,
+      "ok": 500,
+      "rateLimited": 0,
+      "errors": 0,
+      "p50Ms": 176,
+      "p95Ms": 280
+    }
+  ]
+}

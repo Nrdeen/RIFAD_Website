@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-17T17:42:25.316Z",
+  "typecheck": {
+    "exitCode": 0,
+    "tail": "\n> react-example@0.0.0 lint:typecheck\n> tsc -p tsconfig.json --noEmit\n\n"
+  },
+  "eslint": {
+    "exitCode": 0,
+    "tail": "C:\\Users\\nrdan\\Desktop\\saudiproje-main\\scripts\\run-mirbah-final-verify.mjs\n  6:10  warning  'fileURLToPath' is defined but never used  no-unused-vars\n\nC:\\Users\\nrdan\\Desktop\\saudiproje-main\\scripts\\run-phase03c-rehearsal.mjs\n  9:8  warning  'os' is defined but never used  no-unused-vars\n\nC:\\Users\\nrdan\\Desktop\\saudiproje-main\\scripts\\seed-mirbah-demo-accounts.mjs\n  10:7  warning  'require' is assigned a value but never used  no-unused-vars\n\n✖ 9 problems (0 errors, 9 warnings)\n\n"
+  },
+  "build": {
+    "exitCode": 0,
+    "tail": "dist/assets/BreedsAndPricesView-BxheS0G2.js       88.33 kB │ gzip:  17.73 kB\ndist/assets/WeightsCalculatorView-DEbnirwB.js    103.76 kB │ gzip:  23.86 kB\ndist/assets/ListingDetailView-DA3w1JJO.js        118.57 kB │ gzip:  25.51 kB\ndist/assets/DashboardView-CB6xFIeT.js            177.09 kB │ gzip:  30.00 kB\ndist/assets/AiAssistantWidget-CCqp1c7u.js        224.84 kB │ gzip:  64.76 kB\ndist/assets/AdminDashboardPanel-BueDX5uE.js      233.84 kB │ gzip:  38.82 kB\ndist/assets/vendor-react-BtBMFqOY.js             400.81 kB │ gzip: 120.76 kB\ndist/assets/index-B1ZGGrDx.js                    437.55 kB │ gzip: 103.08 kB\ndist/assets/vendor-charts-B1FkALSu.js            525.26 kB │ gzip: 148.64 kB\n\n✓ built in 2.34s\n"
+  },
+  "npmTestWithoutPg": {
+    "exitCode": 0,
+    "tail": "✔ listingMatchesSearchQuery handles definite article, bilingual terms, sex aliases, and attributes (2.8161ms)\n✔ executeSiteSearch searches listings, breeders, catalog, occasions, tools & FAQs safely (13.185ms)\n✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (6.1017ms)\nℹ tests 90\nℹ suites 0\nℹ pass 90\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 12177.3866\n"
+  },
+  "npmTestWithPg": {
+    "exitCode": 0,
+    "tail": "✔ listingMatchesSearchQuery handles definite article, bilingual terms, sex aliases, and attributes (2.0811ms)\n✔ executeSiteSearch searches listings, breeders, catalog, occasions, tools & FAQs safely (7.7916ms)\n✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (8.1279ms)\nℹ tests 90\nℹ suites 0\nℹ pass 90\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 11445.6184\n"
+  },
+  "regressions": {
+    "phase03c": {
+      "exitCode": 0,
+      "tail": "  \"rootEnvTouched\": false,\n  \"mediaHashes\": {\n    \"before\": \"9BB8A70F04634B61D38ADCC106E8C561646A2668DC8744E85AB7517817D134E4\",\n    \"backup\": \"9BB8A70F04634B61D38ADCC106E8C561646A2668DC8744E85AB7517817D134E4\",\n    \"afterRestore\": \"9BB8A70F04634B61D38ADCC106E8C561646A2668DC8744E85AB7517817D134E4\",\n    \"match\": true\n  },\n  \"liveStoreSha256\": \"360772A2C98313A58012D5A542F2F25030D091C33D80494B28A44FC2025C0D3E\",\n  \"liveStoreMatches03a\": true,\n  \"finishedAt\": \"2026-12-17T17:43:30.199Z\"\n}\n"
+    },
+    "phase04a": {
+      "exitCode": 0,
+      "tail": "      \"detail\": \"status=409\"\n    },\n    {\n      \"id\": \"playwright_ui_flows\",\n      \"status\": \"PASS\",\n      \"detail\": \"desktop+mobile shots\"\n    }\n  ],\n  \"shots\": \"C:\\\\Users\\\\nrdan\\\\Desktop\\\\saudiproje-main\\\\docs\\\\audit\\\\remediation\\\\phase-04a\\\\screenshots\"\n}\n8:43:55 PM [vite] (client) hmr update /src/index.css\n"
+    },
+    "phase05": {
+      "exitCode": 0,
+      "tail": "Souq Al-Ghanam server listening on http://127.0.0.1:63512 [json / media:local]\n{\n  \"generatedAt\": \"2026-12-17T17:44:22.789Z\",\n  \"isolatedDataDir\": \"C:\\\\Users\\\\nrdan\\\\AppData\\\\Local\\\\Temp\\\\mirbah-phase05-e9ESFI\",\n  \"npmTestExitCode\": 0,\n  \"npmTestTail\": \"ℹ suites 0\\nℹ pass 90\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 10629.4557\\n\",\n  \"playwrightExitCode\": 0,\n  \"playwrightStdout\": \"{\\n  \\\"base\\\": \\\"http://127.0.0.1:63512\\\",\\n  \\\"shots\\\": [\\n    \\\"C:\\\\\\\\Users\\\\\\\\nrdan\\\\\\\\Desktop\\\\\\\\saudiproje-main\\\\\\\\docs\\\\\\\\audit\\\\\\\\remediation\\\\\\\\phase-05\\\\\\\\screenshots\\\\\\\\desktop-guest-ai-open.png\\\",\\n    \\\"C:\\\\\\\\Users\\\\\\\\nrdan\\\\\\\\Desktop\\\\\\\\saudiproje-main\\\\\\\\docs\\\\\\\\audit\\\\\\\\remediation\\\\\\\\phase-05\\\\\\\\screenshots\\\\\\\\mobile-guest-ai-open.png\\\"\\n  ],\\n  \\\"checks\\\": [\\n    {\\n      \\\"id\\\": \\\"desktop_guest_status\\\",\\n      \\\"guestAccess\\\": \\\"allowed\\\",\\n      \\\"mode\\\": \\\"fallback\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"mobile_guest_status\\\",\\n      \\\"guestAccess\\\": \\\"allowed\\\",\\n      \\\"mode\\\": \\\"fallback\\\"\\n    }\\n  ],\\n  \\\"finishedAt\\\": \\\"2026-12-17T17:44:22.769Z\\\"\\n}\\n\",\n  \"playwrightStderr\": \"\",\n  \"note\": \"Real Gemini NOT TESTED — mock provider only in harness.\"\n}\n"
+    },
+    "phase05a": {
+      "exitCode": 0,
+      "tail": "  \"withoutPg\": {\n    \"exitCode\": 0,\n    \"tail\": \"✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (6.0507ms)\\nℹ tests 90\\nℹ suites 0\\nℹ pass 90\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 10627.0134\\n\"\n  },\n  \"withPg\": {\n    \"exitCode\": 0,\n    \"envFile\": \"C:\\\\Users\\\\nrdan\\\\AppData\\\\Local\\\\Temp\\\\mirbah-pg17-5b1b4e97\\\\mirbah-pg-isolated.env\",\n    \"tail\": \"✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (8.9603ms)\\nℹ tests 90\\nℹ suites 0\\nℹ pass 90\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 11175.5129\\n\"\n  },\n  \"note\": \"Real Gemini NOT TESTED\"\n}\n"
+    },
+    "phase06": {
+      "exitCode": 0,
+      "tail": "    \"phase05a\": {\n      \"exitCode\": 0,\n      \"tail\": \"  \\\"withoutPg\\\": {\\n    \\\"exitCode\\\": 0,\\n    \\\"tail\\\": \\\"✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (8.0239ms)\\\\nℹ tests 90\\\\nℹ suites 0\\\\nℹ pass 90\\\\nℹ fail 0\\\\nℹ cancelled 0\\\\nℹ skipped 0\\\\nℹ todo 0\\\\nℹ duration_ms 10912.572\\\\n\\\"\\n  },\\n  \\\"withPg\\\": {\\n    \\\"exitCode\\\": 0,\\n    \\\"envFile\\\": \\\"C:\\\\\\\\Users\\\\\\\\nrdan\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\mirbah-pg17-5b1b4e97\\\\\\\\mirbah-pg-isolated.env\\\",\\n    \\\"tail\\\": \\\"✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (13.7629ms)\\\\nℹ tests 90\\\\nℹ suites 0\\\\nℹ pass 90\\\\nℹ fail 0\\\\nℹ cancelled 0\\\\nℹ skipped 0\\\\nℹ todo 0\\\\nℹ duration_ms 11505.4545\\\\n\\\"\\n  },\\n  \\\"note\\\": \\\"Real Gemini NOT TESTED\\\"\\n}\\n\"\n    }\n  },\n  \"playwright06\": {\n    \"exitCode\": 0,\n    \"tail\": \"Souq Al-Ghanam server listening on http://127.0.0.1:61699 [json / media:local]\\n{\\n  \\\"ok\\\": true,\\n  \\\"shots\\\": \\\"C:\\\\\\\\Users\\\\\\\\nrdan\\\\\\\\Desktop\\\\\\\\saudiproje-main\\\\\\\\docs\\\\\\\\audit\\\\\\\\remediation\\\\\\\\phase-06\\\\\\\\screenshots\\\"\\n}\\n\"\n  },\n  \"note\": \"Real Gemini NOT TESTED\"\n}\n"
+    }
+  },
+  "note": "Real Gemini NOT TESTED"
+}

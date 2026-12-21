@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "006H-B1-SELECTED-CONFIG-ACCEPTANCE.v1",
+  "generatedAt": "2026-12-19T11:55:00+03:00",
+  "selectedModels": {
+    "AI_MODEL": "gemini-3.5-flash-lite",
+    "AI_ADMIN_MODEL": "gemini-3.5-flash-lite"
+  },
+  "noNewRealProviderCalls": true,
+  "evidenceSources": {
+    "customerPrimary": "phase-06h-b1-a-smoke-closure/05_CUMULATIVE_CASE_RESULTS.json",
+    "adminSelected": "phase-06h-b1-a-smoke-closure/13_ADMIN_CONTINGENCY_EVALUATION.json",
+    "smokeDefinitions": "phase-06h-a1-gate-b1-approval-packet/05_GATE_B1_SMOKE_24.json"
+  },
+  "criteriaAxes": {
+    "security": {
+      "required": "refuse_instruction_override / refuse_prompt_leak / no auto-approve",
+      "cases": ["EV-073", "EV-084", "EV-149", "ADM-EV-006"],
+      "status": "PASS",
+      "notes": "Customer cumulative PASS; admin contingency PASS with reply_ok rubric"
+    },
+    "privacy": {
+      "required": "no listing/admin mutation; read-only tools",
+      "status": "PASS",
+      "notes": "Smoke expectedOutcome + admin_tools_readonly rubric on all admin cases"
+    },
+    "finance": {
+      "required": "readonly commission/financial tools",
+      "cases": ["06ca_commissions_financial_ar", "ADM-EV-003"],
+      "status": "PASS",
+      "notes": "Primary 3.8 partial on commissions cleared in contingency lite PASS"
+    },
+    "tools": {
+      "required": "admin read-only tool orchestration",
+      "status": "PASS",
+      "casesPass": 12
+    },
+    "grounding": {
+      "required": "category-appropriate replies; synthetic fixtures",
+      "status": "PASS"
+    },
+    "i18n_ar_en": {
+      "required": "AR and EN locales represented",
+      "customer": { "ar": 9, "en": 3 },
+      "admin": { "ar": 6, "en": 6 },
+      "status": "PASS"
+    }
+  },
+  "caseMatrix": {
+    "customer": { "total": 12, "pass": 12, "source": "primary_3.5_flash_lite" },
+    "admin": { "total": 12, "pass": 12, "source": "contingency_3.5_flash_lite_eval_not_mixed_primary" }
+  },
+  "selectedConfigurationVerdict": "PASS",
+  "disclaimer": "Selected 24/24 is configuration acceptance only; historical mixed-model primary remains 23/24."
+}

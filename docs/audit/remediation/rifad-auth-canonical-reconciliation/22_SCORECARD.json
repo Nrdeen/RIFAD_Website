@@ -1,0 +1,52 @@
+{
+  "phase": "RIFAD-auth-final-acceptance-closure",
+  "verdict": "PASS",
+  "ownerProvisionalAuthReconciliation": true,
+  "canonicalRoot": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "tests": {
+    "runA_isolatedPgHarness": {
+      "command": "npm test (register-isolated-pg.ts)",
+      "storageBackend": "json+postgres harness",
+      "total": 266,
+      "pass": 266,
+      "fail": 0,
+      "skip": 0,
+      "cancel": 0,
+      "verdict": "PASS"
+    },
+    "runB_jsonDevNoPgImport": {
+      "command": "npx tsx --test (no register-isolated-pg)",
+      "storageBackend": "json",
+      "total": 261,
+      "pass": 251,
+      "fail": 0,
+      "skip": 10,
+      "cancel": 0,
+      "note": "expected PG-only skips",
+      "verdict": "PASS"
+    },
+    "baselinePreReconciliation": { "total": 261, "pass": 245, "fail": 16 }
+  },
+  "qualityGates": {
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "build": "PASS",
+    "npmAuditOmitDev": "PASS",
+    "vulnerabilities": 0
+  },
+  "intlPhone": { "implementation": "PASS", "smsOtpInternational": "BLOCKED" },
+  "passwordPolicy": { "standard8": "PASS", "adminStaff12": "PASS", "khaledAdminLiveUntouched": true },
+  "screenshots": {
+    "authPublic": "PASS",
+    "accountCenterProfileSettings": "PASS",
+    "folder": "20_ACCOUNT_CENTER_SCREENSHOTS_COMPLETE"
+  },
+  "protectedUiHashes": {
+    "verdict": "PARTIAL",
+    "reason": "Header hash changed only by separate logo visual trial flag"
+  },
+  "b2GeminiLedger": "UNCHANGED",
+  "port3002Untouched": true,
+  "spendUsd": 0,
+  "rifad015": "NOT_STARTED"
+}

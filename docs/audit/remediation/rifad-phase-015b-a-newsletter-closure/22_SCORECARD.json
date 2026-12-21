@@ -1,0 +1,12 @@
+{
+  "phase": "RIFAD-015B-A",
+  "verdict": "PARTIAL",
+  "tests": { "pass": 272, "fail": 0, "baseline": 269, "delta": 3 },
+  "workerQueue": { "verdict": "PASS", "defaultEnabled": false },
+  "scheduling": { "verdict": "PASS", "tz": "Asia/Riyadh" },
+  "admin": { "verdict": "PARTIAL", "note": "functional API; UI still compact" },
+  "provider": { "mock": "PASS", "realEsp": "BLOCKED" },
+  "screenshots": { "verdict": "PARTIAL", "note": "plan in 08_; no full 594-style rerun" },
+  "blockers": ["real external ESP/SMTP"],
+  "spendUsd": 0
+}

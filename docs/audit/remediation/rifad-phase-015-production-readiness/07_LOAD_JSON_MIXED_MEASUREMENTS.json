@@ -1,0 +1,151 @@
+{
+  "phase": "RIFAD-015",
+  "scannedAt": "2026-12-19T16:28:31.364Z",
+  "backend": "json-dev-fallback",
+  "pgEnvFile": null,
+  "host": {
+    "cpus": 8,
+    "memMb": 16124
+  },
+  "tiers": [
+    {
+      "id": "tier1",
+      "syntheticListings": 1000,
+      "syntheticUsers": 1000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 111,
+          "throughputRps": 94.13,
+          "p50Ms": 14,
+          "p95Ms": 380,
+          "p99Ms": 1230
+        },
+        {
+          "concurrency": 75,
+          "requests": 1875,
+          "errors": 896,
+          "throughputRps": 904.49,
+          "p50Ms": 26,
+          "p95Ms": 422,
+          "p99Ms": 697
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1713,
+          "throughputRps": 3119.8,
+          "p50Ms": 43,
+          "p95Ms": 83,
+          "p99Ms": 105
+        }
+      ]
+    },
+    {
+      "id": "tier2",
+      "syntheticListings": 5000,
+      "syntheticUsers": 5000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 124,
+          "throughputRps": 85.18,
+          "p50Ms": 46,
+          "p95Ms": 408,
+          "p99Ms": 510
+        },
+        {
+          "concurrency": 100,
+          "requests": 2500,
+          "errors": 1199,
+          "throughputRps": 335.75,
+          "p50Ms": 120,
+          "p95Ms": 1364,
+          "p99Ms": 2649
+        },
+        {
+          "concurrency": 200,
+          "requests": 5000,
+          "errors": 2365,
+          "throughputRps": 802.44,
+          "p50Ms": 195,
+          "p95Ms": 339,
+          "p99Ms": 1437
+        }
+      ]
+    },
+    {
+      "id": "tier3",
+      "syntheticListings": 10000,
+      "syntheticUsers": 5000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 118,
+          "throughputRps": 100.24,
+          "p50Ms": 39,
+          "p95Ms": 429,
+          "p99Ms": 562
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1756,
+          "throughputRps": 390.75,
+          "p50Ms": 202,
+          "p95Ms": 1541,
+          "p99Ms": 3508
+        },
+        {
+          "concurrency": 250,
+          "requests": 6250,
+          "errors": 2926,
+          "throughputRps": 678.46,
+          "p50Ms": 318,
+          "p95Ms": 470,
+          "p99Ms": 1291
+        }
+      ]
+    },
+    {
+      "id": "tier4",
+      "syntheticListings": 50000,
+      "syntheticUsers": 5000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 114,
+          "throughputRps": 77.98,
+          "p50Ms": 60,
+          "p95Ms": 507,
+          "p99Ms": 527
+        },
+        {
+          "concurrency": 100,
+          "requests": 2500,
+          "errors": 1194,
+          "throughputRps": 165.37,
+          "p50Ms": 415,
+          "p95Ms": 1771,
+          "p99Ms": 3725
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1768,
+          "throughputRps": 242.08,
+          "p50Ms": 563,
+          "p95Ms": 754,
+          "p99Ms": 1681
+        }
+      ]
+    }
+  ],
+  "workloadMix": "listings browse, breeds, categories, listing detail, live — no AI",
+  "aiCalls": false,
+  "heapDeltaMb": 31
+}

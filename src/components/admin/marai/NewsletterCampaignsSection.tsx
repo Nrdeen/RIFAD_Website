@@ -1,0 +1,1 @@
+export { NewsletterAdminSection as NewsletterCampaignsSection } from './newsletter/NewsletterAdminSection';

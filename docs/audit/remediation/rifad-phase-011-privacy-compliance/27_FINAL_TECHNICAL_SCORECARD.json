@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "rifad-011-scorecard.v1",
+  "technical": {
+    "rifad010_closure": { "verdict": "PASS" },
+    "data_inventory": { "verdict": "PASS" },
+    "minimization_fixes": { "verdict": "PASS" },
+    "export_mvp": { "verdict": "PASS" },
+    "deletion_worker": { "verdict": "PASS", "note": "disabled by default" },
+    "crawler_privacy": { "verdict": "PASS" },
+    "incident_playbook": { "verdict": "PASS", "note": "tabletop only" },
+    "regression": { "verdict": "PASS", "tests": "217 total, 0 fail" },
+    "m_l_datasets_deferred": { "verdict": "DEFERRED" },
+    "full_mixed_load_deferred": { "verdict": "DEFERRED" }
+  },
+  "legal_owner": {
+    "pdpl_certification": { "verdict": "NOT_CLAIMED" },
+    "policy_publish": { "verdict": "BLOCKED_OWNER_REVIEW" },
+    "dpo_identity": { "verdict": "PENDING_OWNER" }
+  },
+  "overall_rifad_011": { "verdict": "PASS", "split": "technical PASS; legal publication pending owner" }
+}

@@ -1,0 +1,14 @@
+{
+  "phase": "RIFAD-016B-MOBILE",
+  "generatedAt": "2026-12-20T12:45:00+03:00",
+  "verdict": "CONDITIONAL_PASS",
+  "tests": { "total": 285, "passed": 285, "floor": 275, "new016B": 10 },
+  "build": "PASS",
+  "typecheck": "PASS",
+  "pwa": { "manifest": true, "serviceWorker": true, "authCacheExcluded": true },
+  "p1IntlPhone": "COMPLETE",
+  "p2to16FullPolish": "PARTIAL",
+  "physicalDeviceLab": false,
+  "axeCi": false,
+  "ownerApprovalBeforeDeploy": true
+}

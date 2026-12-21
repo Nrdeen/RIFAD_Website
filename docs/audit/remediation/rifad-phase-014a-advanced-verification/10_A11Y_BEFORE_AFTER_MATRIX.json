@@ -1,0 +1,532 @@
+{
+  "phase": "RIFAD-014A",
+  "scannedAt": "2026-12-19T13:23:44.367Z",
+  "baselineTotalViolations": 43,
+  "totalViolations": 48,
+  "deltaFromBaseline": 5,
+  "findings": [
+    {
+      "id": "ar-desktop-_",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_listings",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_login",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_breeders",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_pricing",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_listings",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_login",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_breeders",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_pricing",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_",
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_listings",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_login",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_breeders",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_pricing",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_",
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_listings",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_login",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_breeders",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 6,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_pricing",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "nodes": 1,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "nodes": 8,
+          "wcag": "see axe rule",
+          "fixClass": "semantic-html-non-visual"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2,
+          "wcag": "1.3.1 Info and Relationships",
+          "fixClass": "semantic-html-non-visual"
+        }
+      ]
+    }
+  ],
+  "ruleInventory": {
+    "color-contrast": 42,
+    "region": 40,
+    "landmark-unique": 4,
+    "definition-list": 8,
+    "dlitem": 56
+  }
+}

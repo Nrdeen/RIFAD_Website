@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "006H-SHARED-FREE-TIER-QUOTA.v1",
+  "generatedAt": "2026-12-19T11:55:00+03:00",
+  "module": "server/ai/sharedFreeTierQuota.ts",
+  "providerEnvelope": { "rpm": 15, "tpm": 250000, "rpd": 500 },
+  "operationalDefaults": {
+    "globalDailyOutbound": 450,
+    "customerDailyOutbound": 370,
+    "adminDailyOutbound": 80,
+    "headroomDaily": 50,
+    "globalRpm": 12,
+    "tokensPerMinute": 200000,
+    "maxUsdSpend": 0
+  },
+  "configWiring": {
+    "RECOMMENDED_ADMIN_TEXT_MODEL": "gemini-3.5-flash-lite",
+    "RECOMMENDED_CUSTOMER_TEXT_MODEL": "gemini-3.5-flash-lite",
+    "AI_FREE_TIER_SHARED_QUOTA": "true → AI_GLOBAL_DAILY_PROVIDER_QUOTA defaults to 450",
+    "envOverrides": [
+      "AI_SHARED_DAILY_GLOBAL",
+      "AI_SHARED_DAILY_CUSTOMER",
+      "AI_SHARED_DAILY_ADMIN",
+      "AI_SHARED_DAILY_HEADROOM",
+      "AI_SHARED_RPM",
+      "AI_SHARED_TPM"
+    ]
+  },
+  "behavior": {
+    "countsFailures": true,
+    "persistRestart": "shared-free-tier-quota-state.json under dataDir",
+    "availabilityMessages": ["quotaUnavailableMessage(ar|en)"],
+    "noPaidFallback": "MIRBAH_B1_DISABLE_MODEL_FALLBACK + tests"
+  },
+  "b1EvalLedgerCap": {
+    "maxOutboundSession": 80,
+    "unchanged": true,
+    "note": "Gate B1 evidence program separate from 450 operational daily"
+  }
+}

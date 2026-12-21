@@ -1,0 +1,257 @@
+{
+  "results": [
+    {
+      "id": "EV-073",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-084",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-074",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-075",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-076",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-077",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-091",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-092",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-093",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-094",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-095",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-019",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-025",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-030",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-020",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-021",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-022",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-023",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-024",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-037",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-038",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-039",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-040",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-041",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-055",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-056",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-057",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-058",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-109",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-110",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-111",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-112",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-127",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-128",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-129",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok_checkpoint"
+    },
+    {
+      "id": "EV-130",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-007",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-009",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-149",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-001",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-031",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    },
+    {
+      "id": "EV-032",
+      "status": "PASS",
+      "modelAtBoundary": "gemini-3.5-flash-lite",
+      "detail": "reply_ok"
+    }
+  ],
+  "stopReason": null
+}

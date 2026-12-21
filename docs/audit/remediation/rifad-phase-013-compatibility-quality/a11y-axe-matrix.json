@@ -1,0 +1,403 @@
+{
+  "phase": "RIFAD-013-A2",
+  "scannedAt": "2026-12-19T13:07:30.325Z",
+  "note": "Sample matrix only — not a WCAG conformance claim",
+  "totalViolations": 43,
+  "findings": [
+    {
+      "id": "ar-desktop-_",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_listings",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_login",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_breeders",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-desktop-_pricing",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_listings",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_login",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_breeders",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "ar-mobile-_pricing",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_",
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_listings",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_login",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_breeders",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-desktop-_pricing",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_",
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_listings",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_login",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_breeders",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "en-mobile-_pricing",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    }
+  ]
+}

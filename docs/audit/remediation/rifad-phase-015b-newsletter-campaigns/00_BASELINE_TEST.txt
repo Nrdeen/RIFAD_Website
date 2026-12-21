@@ -1,0 +1,8 @@
+? tests 269
+? suites 42
+? pass 269
+? fail 0
+? cancelled 0
+? skipped 0
+? todo 0
+? duration_ms 51822.5061

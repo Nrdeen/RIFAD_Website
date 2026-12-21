@@ -1,0 +1,76 @@
+{
+  "capturedAt": "2026-12-19T10:29:53.716Z",
+  "baseUrl": "http://127.0.0.1:61781",
+  "port": 61781,
+  "note": "009 desktop ~5.1s used networkidle + first isolated run (dev-style assets). 009A uses domcontentloaded + median of 5 runs.",
+  "desktop": {
+    "label": "desktop-1440",
+    "cold": true,
+    "waitUntil": "domcontentloaded",
+    "runs": 5,
+    "medianFcpMs": 720,
+    "p95FcpMs": 2256,
+    "samples": [
+      {
+        "fcpMs": 2256,
+        "dclMs": 2215.199999988079,
+        "loadMs": 2218.3999999910593
+      },
+      {
+        "fcpMs": 584,
+        "dclMs": 540.3999999910593,
+        "loadMs": 543.7000000029802
+      },
+      {
+        "fcpMs": 720,
+        "dclMs": 657.7000000029802,
+        "loadMs": 662
+      },
+      {
+        "fcpMs": 872,
+        "dclMs": 832.2000000029802,
+        "loadMs": 835.7999999970198
+      },
+      {
+        "fcpMs": 576,
+        "dclMs": 534,
+        "loadMs": 538.9000000059605
+      }
+    ]
+  },
+  "mobile": {
+    "label": "mobile-iPhone13-throttled",
+    "cold": true,
+    "waitUntil": "domcontentloaded",
+    "runs": 5,
+    "medianFcpMs": 560,
+    "p95FcpMs": 616,
+    "samples": [
+      {
+        "fcpMs": 600,
+        "dclMs": 553.4000000059605,
+        "loadMs": 556.5999999940395
+      },
+      {
+        "fcpMs": 560,
+        "dclMs": 522.1000000089407,
+        "loadMs": 524.5
+      },
+      {
+        "fcpMs": 560,
+        "dclMs": 509.5,
+        "loadMs": 512.8999999910593
+      },
+      {
+        "fcpMs": 560,
+        "dclMs": 523.1000000089407,
+        "loadMs": 525.8000000119209
+      },
+      {
+        "fcpMs": 616,
+        "dclMs": 574,
+        "loadMs": 576.9000000059605
+      }
+    ]
+  }
+}

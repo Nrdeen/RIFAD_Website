@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "006H-GATE-A.v1",
+  "executed": false,
+  "sourceArtifact": "docs/audit/remediation/phase-06b-a-ai-completion/08_AI_EVALUATION_CASE_RESULTS.json",
+  "sourceDataset": "docs/audit/remediation/phase-06b-ai-advanced/08_AI_EVALUATION_DATASET.json",
+  "caseCount": 150,
+  "reusePolicy": "Gate B re-runs all 150 against live Gemini with rubrics in 11_RUBRICS_AND_SCORING.md",
+  "gateAAction": "Manifest + lineage only; no provider calls"
+}

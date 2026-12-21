@@ -1,0 +1,60 @@
+{
+  "phase": "06H-A1-PROVIDER-READINESS",
+  "generatedAt": "2026-12-18T17:52:55.515Z",
+  "realGeminiExecuted": false,
+  "gateBAuthorized": false,
+  "npmTestCountNote": "175 pass (170 baseline + 5 H-A1 integration cases)",
+  "prodAuditExitCode": 0,
+  "devAuditExitCode": 1,
+  "gates": [
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": "(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "npm audit --omit=dev",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "npm audit",
+      "exitCode": 1,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "node scripts/gate-a1-eval-runner.mjs",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    },
+    {
+      "command": "node scripts/gate-a-real-ai-acceptance-harness.mjs",
+      "exitCode": 0,
+      "signal": null,
+      "stderrTail": ""
+    }
+  ],
+  "ok": true
+}

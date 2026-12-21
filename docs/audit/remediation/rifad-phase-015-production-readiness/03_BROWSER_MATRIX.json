@@ -1,0 +1,81 @@
+{
+  "scannedAt": "2026-12-19T16:33:47.555Z",
+  "safariIos": "SKIPPED_EMULATED_ONLY",
+  "rows": [
+    {
+      "engine": "chromium",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "engine": "chromium",
+      "route": "/listings",
+      "status": 200
+    },
+    {
+      "engine": "chromium",
+      "route": "/login",
+      "status": 200
+    },
+    {
+      "engine": "chromium",
+      "route": "/breeders",
+      "status": 200
+    },
+    {
+      "engine": "chromium",
+      "route": "/pricing",
+      "status": 200
+    },
+    {
+      "engine": "firefox",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "engine": "firefox",
+      "route": "/listings",
+      "status": 200
+    },
+    {
+      "engine": "firefox",
+      "route": "/login",
+      "status": 200
+    },
+    {
+      "engine": "firefox",
+      "route": "/breeders",
+      "status": 200
+    },
+    {
+      "engine": "firefox",
+      "route": "/pricing",
+      "status": 200
+    },
+    {
+      "engine": "webkit",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "engine": "webkit",
+      "route": "/listings",
+      "status": 200
+    },
+    {
+      "engine": "webkit",
+      "route": "/login",
+      "status": 200
+    },
+    {
+      "engine": "webkit",
+      "route": "/breeders",
+      "status": 200
+    },
+    {
+      "engine": "webkit",
+      "route": "/pricing",
+      "status": 200
+    }
+  ]
+}

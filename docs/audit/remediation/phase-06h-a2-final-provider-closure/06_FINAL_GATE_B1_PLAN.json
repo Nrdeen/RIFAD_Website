@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "006H-A2-GATE-B1-PLAN.v1",
+  "linkedIssue": "SAU-42",
+  "executed": false,
+  "realGeminiAuthorized": false,
+  "recommendedEnv": {
+    "AI_MODEL": "gemini-3.5-flash-lite",
+    "AI_ADMIN_MODEL": "gemini-3.8-flash",
+    "note": "Set only in isolated Gate B1 harness — do not edit production .env in A2"
+  },
+  "modelVerificationDocs": [
+    "https://ai.google.dev/gemini-api/docs/models/gemini",
+    "https://aistudio.google.com/docs/models"
+  ],
+  "smokeSource": "../phase-06h-a1-gate-b1-approval-packet/05_GATE_B1_SMOKE_24.json",
+  "smokeCounts": { "customer": 12, "admin": 12, "total": 24 },
+  "operationalLimits": {
+    "maxOutboundCalls": 80,
+    "concurrency": 1,
+    "localUsdCeiling": 1,
+    "MIRBAH_GATE_B_EVAL_MAX_OUTBOUND": 80,
+    "MIRBAH_GATE_B_EVAL_BUDGET_ENABLED": "true"
+  },
+  "pricingVerifiedAsOf": "2026-12-18",
+  "pricingSource": "Google AI Gemini API list pricing (Flash-Lite class) — coordinator re-check before spend",
+  "pricePerMillionTokensUsd": {
+    "gemini-3.5-flash-lite": { "input": 0.1, "output": 0.4, "citation": "AI Studio models page (Flash-Lite tier)" },
+    "gemini-3.8-flash": { "input": 0.3, "output": 2.5, "citation": "AI Studio models page (Flash tier); confirm admin SKU" }
+  },
+  "reservationEstimate": {
+    "assumedOutboundCalls": 72,
+    "assumedInputTokens": 90000,
+    "assumedOutputTokens": 45000,
+    "estimatedUsdTotal": 0.42,
+    "ceilingUsd": 1,
+    "notes": "24 cases × ~3 round-trips; admin tool paths weighted higher; hard stop via MIRBAH_GATE_B_EVAL_MAX_OUTBOUND"
+  }
+}

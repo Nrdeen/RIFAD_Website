@@ -1,0 +1,114 @@
+{
+  "scannedAt": "2026-12-19T13:39:35.255Z",
+  "backend": "json-dev-fallback",
+  "host": {
+    "cpus": 8,
+    "memMb": 16124
+  },
+  "tiers": [
+    {
+      "id": "tier1",
+      "syntheticListings": 1000,
+      "syntheticUsers": 500,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 83,
+          "throughputRps": 124.88,
+          "p50Ms": 17,
+          "p95Ms": 215,
+          "p99Ms": 308
+        },
+        {
+          "concurrency": 75,
+          "requests": 1875,
+          "errors": 752,
+          "throughputRps": 377.42,
+          "p50Ms": 8,
+          "p95Ms": 906,
+          "p99Ms": 930
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1534,
+          "throughputRps": 371.21,
+          "p50Ms": 3,
+          "p95Ms": 1875,
+          "p99Ms": 1911
+        }
+      ]
+    },
+    {
+      "id": "tier2",
+      "syntheticListings": 5000,
+      "syntheticUsers": 2500,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 100,
+          "throughputRps": 93.95,
+          "p50Ms": 51,
+          "p95Ms": 381,
+          "p99Ms": 648
+        },
+        {
+          "concurrency": 100,
+          "requests": 2500,
+          "errors": 1001,
+          "throughputRps": 218.05,
+          "p50Ms": 339,
+          "p95Ms": 930,
+          "p99Ms": 1165
+        },
+        {
+          "concurrency": 200,
+          "requests": 5000,
+          "errors": 2013,
+          "throughputRps": 239.75,
+          "p50Ms": 636,
+          "p95Ms": 1639,
+          "p99Ms": 2021
+        }
+      ]
+    },
+    {
+      "id": "tier3",
+      "syntheticListings": 10000,
+      "syntheticUsers": 5000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 250,
+          "errors": 100,
+          "throughputRps": 62.33,
+          "p50Ms": 49,
+          "p95Ms": 497,
+          "p99Ms": 1110
+        },
+        {
+          "concurrency": 150,
+          "requests": 3750,
+          "errors": 1435,
+          "throughputRps": 119.6,
+          "p50Ms": 1035,
+          "p95Ms": 2417,
+          "p99Ms": 2739
+        },
+        {
+          "concurrency": 250,
+          "requests": 6250,
+          "errors": 2485,
+          "throughputRps": 132.24,
+          "p50Ms": 1585,
+          "p95Ms": 3694,
+          "p99Ms": 4102
+        }
+      ]
+    }
+  ],
+  "workloadMix": "listings browse, breeds, live, login sample, listing detail",
+  "heapDeltaMb": 13
+}

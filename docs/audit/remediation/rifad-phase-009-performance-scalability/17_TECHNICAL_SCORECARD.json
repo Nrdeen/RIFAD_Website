@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "rifad-009-scorecard.v1",
+  "generatedAt": "2026-12-19T13:07:00+03:00",
+  "verdicts": {
+    "visual_freeze": { "verdict": "PASS", "note": "No UI/CSS changes" },
+    "009A_discovery": { "verdict": "PASS", "findings": 5 },
+    "frontend_bundle": { "verdict": "PARTIAL", "note": "Charts vendor chunk 486KB raw; lazy routes OK" },
+    "core_web_vitals_lab": { "verdict": "PARTIAL", "note": "Lab FCP desktop ~5.1s cold isolated; mobile ~768ms — not field CrUX" },
+    "backend_api_load": { "verdict": "PASS", "maxTestedConcurrency": 250, "p95MsAt250": 280, "endpoint": "/api/v1/listings" },
+    "database_pg": { "verdict": "PASS", "explain": "index scan on isolated empty-small DB" },
+    "synthetic_data": { "verdict": "PARTIAL", "tierS": "measured", "tierM_L": "documented not fully generated" },
+    "reliability": { "verdict": "PASS", "harnessCleanShutdown": true },
+    "regression": { "verdict": "PASS", "tests": "199/199" },
+    "security_audit": { "verdict": "PASS", "npmAuditProd": 0 },
+    "b2_integrity": { "verdict": "PASS" },
+    "overall_rifad_009": { "verdict": "PARTIAL", "reason": "Lab CWV + L-tier data generation deferred; targeted optimizations shipped" }
+  }
+}

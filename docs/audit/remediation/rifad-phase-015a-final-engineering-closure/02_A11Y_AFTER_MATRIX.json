@@ -1,0 +1,263 @@
+{
+  "phase": "RIFAD-014C",
+  "scannedAt": "2026-12-19T17:14:53.295Z",
+  "methodology": "networkidle + #main-content (014A/014B parity)",
+  "baseline014bTotal": 60,
+  "totalViolations": 0,
+  "deltaFrom014b": -60,
+  "findings": [
+    {
+      "id": "public-ar-mobile-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-mobile-_how-it-works",
+      "surface": "public",
+      "route": "/how-it-works",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-ar-desktop-_how-it-works",
+      "surface": "public",
+      "route": "/how-it-works",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-mobile-_how-it-works",
+      "surface": "public",
+      "route": "/how-it-works",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "id": "public-en-desktop-_how-it-works",
+      "surface": "public",
+      "route": "/how-it-works",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 0,
+      "violations": []
+    }
+  ],
+  "contrastSampleCount": 0
+}

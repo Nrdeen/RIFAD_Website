@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-18T17:24:24.541Z",
+  "cases": [
+    {
+      "id": "ar_360_decision-intelligence",
+      "locale": "ar",
+      "viewport": "360x800",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_360_monitoring-risk",
+      "locale": "ar",
+      "viewport": "360x800",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_decision-intelligence",
+      "locale": "ar",
+      "viewport": "1280x900",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1280_monitoring-risk",
+      "locale": "ar",
+      "viewport": "1280x900",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_decision-intelligence",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "ar_1920_monitoring-risk",
+      "locale": "ar",
+      "viewport": "1920x1080",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_decision-intelligence",
+      "locale": "en",
+      "viewport": "360x800",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_360_monitoring-risk",
+      "locale": "en",
+      "viewport": "360x800",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_decision-intelligence",
+      "locale": "en",
+      "viewport": "1280x900",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1280_monitoring-risk",
+      "locale": "en",
+      "viewport": "1280x900",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_decision-intelligence",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "section": "decision-intelligence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "en_1920_monitoring-risk",
+      "locale": "en",
+      "viewport": "1920x1080",
+      "section": "monitoring-risk",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "ok": true
+}

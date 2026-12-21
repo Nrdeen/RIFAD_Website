@@ -1,0 +1,287 @@
+/* ==========================================================================
+   MIRBAH Enterprise Admin Design System (Strictly Scoped to Admin Dashboard)
+   Clean neutral enterprise palette: Stripe x Linear x MIRBAH identity
+   ========================================================================== */
+
+[data-mirbah-admin] {
+  /* Core Neutral Surfaces — bright, clean, zero beige/yellow cast */
+  --color-canvas: #F7F8F6;
+  --color-surface: #FFFFFF;
+  --color-surface-warm: #F1F4F2;
+  --color-cream: #F1F4F2;
+  --color-cream-hover: #E7ECE9;
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-active: #EDF5F2;
+  --color-sidebar-border: #E3E8E4;
+
+  /* TASK 3 — interactive brown/gold accents (surfaces unchanged below) */
+  --color-brand-brown: #4E3B29;
+  --color-brand-brown-hover: #3D2E1F;
+  --color-brand-gold: #C79A54;
+  --color-brand-gold-mid: #96734B;
+  --color-brand-gold-soft: #F1E9DE;
+
+  /* Primary interactive (legacy token names → brown, not semantic success) */
+  --color-green: #4E3B29;
+  --color-green-hover: #3D2E1F;
+  --color-green-ink: #96734B;
+  --color-green-soft: #EDF5F2;
+
+  /* Secondary accent */
+  --color-accent: #96734B;
+  --color-accent-dark: #4E3B29;
+  --color-gold: #C4A16B;
+  --color-gold-hover: #B08E59;
+  --color-gold-ink: #8C6D3D;
+  --color-gold-soft: #F9F5EE;
+
+  /* Clean Neutral Typography Inks & Borders (WCAG AA secondary contrast) */
+  --color-ink: #192B26;
+  --color-muted: #4E5B55;
+  --color-subtle: #697570;
+  --color-border: #E3E8E4;
+  --color-border-strong: #CFD7D1;
+
+  /* Semantic Status Tokens */
+  --admin-pos: #176B53;
+  --admin-pos-bg: #ECF5F1;
+  --admin-warn: #A8722B;
+  --admin-warn-bg: #FBF5EB;
+  --admin-neg: #B23A32;
+  --admin-neg-bg: #FBEFEE;
+  --admin-neutral: #64716B;
+  --admin-neutral-bg: #F2F4F2;
+
+  /* Charts */
+  --color-chart-grid: #EAEEEB;
+  --color-chart-tick: #697570;
+  --color-chart-area: #96734B;
+  --color-chart-bar: #4E3B29;
+  --color-chart-bar-top: #3D2E1F;
+  --color-chart-gold: #C4A16B;
+
+  /* Typography — Tajawal (AR) + Inter (EN) + JetBrains Mono */
+  --font-admin-sans: "Tajawal", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-admin-latin: "Inter", "Tajawal", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-admin-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  font-family: var(--font-admin-sans);
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+  font-feature-settings: "tnum" on, "lnum" on;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-mirbah-admin][dir="ltr"] {
+  font-family: var(--font-admin-latin);
+}
+
+.dark [data-mirbah-admin] {
+  --color-canvas: #0E1513;
+  --color-surface: #141E1B;
+  --color-surface-warm: #1A2724;
+  --color-cream: #1A2724;
+  --color-cream-hover: #22322E;
+  --color-sidebar: #111917;
+  --color-sidebar-active: #182924;
+  --color-sidebar-border: #23312D;
+  --color-brand-brown: #C79A54;
+  --color-brand-brown-hover: #D4B584;
+  --color-brand-gold: #C79A54;
+  --color-brand-gold-mid: #96734B;
+  --color-brand-gold-soft: #2A2318;
+  --color-green: #C79A54;
+  --color-green-hover: #D4B584;
+  --color-green-ink: #DEC08F;
+  --color-green-soft: #162923;
+  --color-accent: #96734B;
+  --color-accent-dark: #C79A54;
+  --color-gold: #C4A16B;
+  --color-gold-hover: #D4B584;
+  --color-gold-ink: #DEC08F;
+  --color-gold-soft: #262118;
+  --color-ink: #ECF2F0;
+  --color-muted: #9BA8A3;
+  --color-subtle: #788680;
+  --color-border: #24322E;
+  --color-border-strong: #32443F;
+  --admin-pos: #5EC2A3;
+  --admin-pos-bg: #132A23;
+  --admin-warn: #DCA860;
+  --admin-warn-bg: #292014;
+  --admin-neg: #E07A72;
+  --admin-neg-bg: #2C1816;
+  --admin-neutral: #9BA8A3;
+  --admin-neutral-bg: #1D2926;
+  --color-chart-grid: #1F2D29;
+  --color-chart-tick: #82918B;
+}
+
+[data-mirbah-admin] .font-display {
+  font-family: inherit;
+  letter-spacing: -0.015em;
+}
+
+[data-mirbah-admin] .font-mono {
+  font-family: var(--font-admin-mono);
+}
+
+[data-mirbah-admin] .tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Single-elevation crisp enterprise card (subtle hairline, zero heavy shadow) */
+[data-mirbah-admin] .mirbah-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-mirbah-admin] .mirbah-card:hover {
+    border-color: #C79A54;
+    box-shadow: 0 8px 20px -14px rgba(78, 59, 41, 0.16);
+  }
+
+  .dark [data-mirbah-admin] .mirbah-card:hover {
+    border-color: #C79A54;
+    box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.44);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  [data-mirbah-admin] .mirbah-card:active {
+    border-color: #C79A54;
+  }
+}
+
+/* Subtle refined interactive transitions */
+[data-mirbah-admin] button,
+[data-mirbah-admin] a,
+[data-mirbah-admin] input,
+[data-mirbah-admin] select,
+[data-mirbah-admin] textarea {
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    width 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-mirbah-admin] :is(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid #C79A54;
+  outline-offset: 1px;
+}
+
+[data-mirbah-admin] :is(input:not([type="checkbox"]):not([type="radio"]):not([type="color"]), select, textarea) {
+  border-color: var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+[data-mirbah-admin] :is(input:not([type="checkbox"]):not([type="radio"]):not([type="color"]), select, textarea):focus {
+  border-color: #C79A54;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(199, 154, 84, 0.16);
+}
+
+/* Discreet ultra-thin enterprise scrollbars */
+[data-mirbah-admin] .souq-thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(169, 180, 174, 0.55) transparent;
+}
+
+[data-mirbah-admin] .souq-thin-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+[data-mirbah-admin] .souq-thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-mirbah-admin] .souq-thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(169, 180, 174, 0.5);
+  border-radius: 9999px;
+}
+
+[data-mirbah-admin] .souq-thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(130, 145, 138, 0.78);
+}
+
+[data-mirbah-admin] .no-scrollbar {
+  scrollbar-width: none;
+}
+
+[data-mirbah-admin] .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Standardized moderate radii & flat elevation for Catalog & Design Studio */
+[data-mirbah-admin] .admin-surface-scope :is(.rounded-2xl, .rounded-xl) {
+  border-radius: 8px;
+}
+
+[data-mirbah-admin] .admin-surface-scope :is(.shadow-sm, .shadow, .shadow-md, .shadow-lg) {
+  box-shadow: none;
+}
+
+/* High-density enterprise table */
+[data-mirbah-admin] .admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.78125rem;
+}
+
+[data-mirbah-admin] .admin-table thead th {
+  font-size: 0.675rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--color-subtle);
+  background-color: #FAFBF9;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.dark [data-mirbah-admin] .admin-table thead th {
+  background-color: #121B19;
+}
+
+[data-mirbah-admin] .admin-table tbody td {
+  padding: 0.575rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+[data-mirbah-admin] .admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+[data-mirbah-admin] .admin-table tbody tr:hover td {
+  background-color: var(--color-canvas);
+}
+
+/* Subtle status pill helper (minimal, calm, zero noisy badges) */
+[data-mirbah-admin] .admin-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-mirbah-admin] * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

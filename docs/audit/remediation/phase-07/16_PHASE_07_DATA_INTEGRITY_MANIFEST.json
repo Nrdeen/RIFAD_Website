@@ -1,0 +1,22 @@
+{
+  "phase": "07",
+  "generatedAt": "2026-12-17T18:20:00+03:00",
+  "liveDataTouched": false,
+  "envFilesTouched": false,
+  "rollbackBundle": "docs/audit/remediation/phase-07/rollback-pre-edit/",
+  "sourceEdits": [
+    "src/components/BreedersAndGuidesView.tsx",
+    "tests/helpers/isolatedMirbahHarness.ts"
+  ],
+  "scriptsAdded": [
+    "scripts/run-phase07-playwright.mjs",
+    "scripts/playwright-phase07-matrix.mjs",
+    "scripts/run-phase07-verification.mjs",
+    "scripts/run-phase07-parity.mjs",
+    "scripts/generate-phase07-route-inventory.mjs"
+  ],
+  "testsAdded": [
+    "tests/integration/phase07-workflow-parity.test.ts",
+    "tests/integration/phase07-breeders-bootstrap.test.ts"
+  ]
+}

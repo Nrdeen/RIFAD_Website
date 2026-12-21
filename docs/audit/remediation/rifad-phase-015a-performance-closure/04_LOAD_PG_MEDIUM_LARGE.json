@@ -1,0 +1,930 @@
+{
+  "phase": "RIFAD-015A-performance-closure",
+  "scannedAt": "2026-12-19T18:30:50.860Z",
+  "backend": "postgres-disposable",
+  "pgEnvFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\mirbah-pg-isolated.env",
+  "investigation": {
+    "priorRunRootCause": "Legacy harness used wrong cookie name (mirbah.sid vs sid), single blended cookie, and probed /api/v1/admin/monitoring without guaranteed admin RBAC — counted 401/403 as errors (~52%).",
+    "closureHarness": "Role-separated workloads (anonymous/seller/admin), sid cookie + CSRF from login, per-worker X-Forwarded-For under TRUST_PROXY=1, status taxonomy."
+  },
+  "host": {
+    "cpus": 8,
+    "memMb": 16124,
+    "loadavg": [
+      0,
+      0,
+      0
+    ]
+  },
+  "tiers": [
+    {
+      "id": "medium",
+      "syntheticUsers": 5000,
+      "syntheticListings": 25000,
+      "pgBulkInserted": 25000,
+      "logins": {
+        "seller": true,
+        "admin": true
+      },
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 200,
+          "attempted": 200,
+          "success": 189,
+          "successRate": 94.5,
+          "expectedSecurityOrLimit": 11,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.5,
+          "byStatus": {
+            "200": 189,
+            "403": 11
+          },
+          "byClass": {
+            "success": 189,
+            "expected_auth": 11
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 12,
+              "success": 12
+            },
+            "activity": {
+              "total": 9,
+              "success": 9
+            },
+            "admin_commissions": {
+              "total": 11,
+              "success": 0
+            },
+            "conversations": {
+              "total": 12,
+              "success": 12
+            },
+            "listing_detail": {
+              "total": 19,
+              "success": 19
+            },
+            "admin_listings_query": {
+              "total": 13,
+              "success": 13
+            },
+            "search": {
+              "total": 18,
+              "success": 18
+            },
+            "admin_audit": {
+              "total": 12,
+              "success": 12
+            },
+            "admin_reports": {
+              "total": 10,
+              "success": 10
+            },
+            "admin_overview": {
+              "total": 21,
+              "success": 21
+            },
+            "listings": {
+              "total": 48,
+              "success": 48
+            },
+            "bootstrap": {
+              "total": 15,
+              "success": 15
+            }
+          },
+          "throughputRps": 129.95,
+          "p50Ms": 47,
+          "p95Ms": 186,
+          "p99Ms": 292,
+          "durationSec": 1.54
+        },
+        {
+          "concurrency": 25,
+          "requests": 500,
+          "attempted": 500,
+          "success": 472,
+          "successRate": 94.4,
+          "expectedSecurityOrLimit": 28,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.6,
+          "byStatus": {
+            "200": 472,
+            "403": 28
+          },
+          "byClass": {
+            "success": 472,
+            "expected_auth": 28
+          },
+          "byEndpoint": {
+            "search": {
+              "total": 60,
+              "success": 60
+            },
+            "bootstrap": {
+              "total": 39,
+              "success": 39
+            },
+            "admin_commissions": {
+              "total": 28,
+              "success": 0
+            },
+            "live": {
+              "total": 27,
+              "success": 27
+            },
+            "conversations": {
+              "total": 27,
+              "success": 27
+            },
+            "listing_detail": {
+              "total": 43,
+              "success": 43
+            },
+            "admin_overview": {
+              "total": 39,
+              "success": 39
+            },
+            "listings": {
+              "total": 111,
+              "success": 111
+            },
+            "admin_listings_query": {
+              "total": 36,
+              "success": 36
+            },
+            "activity": {
+              "total": 26,
+              "success": 26
+            },
+            "admin_reports": {
+              "total": 39,
+              "success": 39
+            },
+            "admin_audit": {
+              "total": 25,
+              "success": 25
+            }
+          },
+          "throughputRps": 149.16,
+          "p50Ms": 150,
+          "p95Ms": 314,
+          "p99Ms": 376,
+          "durationSec": 3.35
+        },
+        {
+          "concurrency": 50,
+          "requests": 1000,
+          "attempted": 1000,
+          "success": 946,
+          "successRate": 94.6,
+          "expectedSecurityOrLimit": 54,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.4,
+          "byStatus": {
+            "200": 946,
+            "403": 54
+          },
+          "byClass": {
+            "success": 946,
+            "expected_auth": 54
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 49,
+              "success": 49
+            },
+            "bootstrap": {
+              "total": 84,
+              "success": 84
+            },
+            "activity": {
+              "total": 46,
+              "success": 46
+            },
+            "search": {
+              "total": 98,
+              "success": 98
+            },
+            "admin_commissions": {
+              "total": 54,
+              "success": 0
+            },
+            "listing_detail": {
+              "total": 106,
+              "success": 106
+            },
+            "admin_overview": {
+              "total": 97,
+              "success": 97
+            },
+            "admin_reports": {
+              "total": 72,
+              "success": 72
+            },
+            "listings": {
+              "total": 229,
+              "success": 229
+            },
+            "admin_listings_query": {
+              "total": 68,
+              "success": 68
+            },
+            "conversations": {
+              "total": 55,
+              "success": 55
+            },
+            "admin_audit": {
+              "total": 42,
+              "success": 42
+            }
+          },
+          "throughputRps": 161.97,
+          "p50Ms": 299,
+          "p95Ms": 514,
+          "p99Ms": 612,
+          "durationSec": 6.17
+        },
+        {
+          "concurrency": 100,
+          "requests": 2000,
+          "attempted": 2000,
+          "success": 1903,
+          "successRate": 95.15,
+          "expectedSecurityOrLimit": 97,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 4.85,
+          "byStatus": {
+            "200": 1903,
+            "403": 97
+          },
+          "byClass": {
+            "success": 1903,
+            "expected_auth": 97
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 116,
+              "success": 116
+            },
+            "bootstrap": {
+              "total": 193,
+              "success": 193
+            },
+            "search": {
+              "total": 195,
+              "success": 195
+            },
+            "admin_commissions": {
+              "total": 97,
+              "success": 0
+            },
+            "activity": {
+              "total": 109,
+              "success": 109
+            },
+            "listing_detail": {
+              "total": 195,
+              "success": 195
+            },
+            "conversations": {
+              "total": 114,
+              "success": 114
+            },
+            "admin_reports": {
+              "total": 150,
+              "success": 150
+            },
+            "listings": {
+              "total": 411,
+              "success": 411
+            },
+            "admin_overview": {
+              "total": 201,
+              "success": 201
+            },
+            "admin_audit": {
+              "total": 105,
+              "success": 105
+            },
+            "admin_listings_query": {
+              "total": 114,
+              "success": 114
+            }
+          },
+          "throughputRps": 178.33,
+          "p50Ms": 570,
+          "p95Ms": 894,
+          "p99Ms": 961,
+          "durationSec": 11.22
+        },
+        {
+          "concurrency": 150,
+          "requests": 3000,
+          "attempted": 3000,
+          "success": 2863,
+          "successRate": 95.43,
+          "expectedSecurityOrLimit": 137,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 4.57,
+          "byStatus": {
+            "200": 2863,
+            "403": 137
+          },
+          "byClass": {
+            "success": 2863,
+            "expected_auth": 137
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 189,
+              "success": 189
+            },
+            "search": {
+              "total": 297,
+              "success": 297
+            },
+            "bootstrap": {
+              "total": 250,
+              "success": 250
+            },
+            "admin_commissions": {
+              "total": 137,
+              "success": 0
+            },
+            "activity": {
+              "total": 164,
+              "success": 164
+            },
+            "listing_detail": {
+              "total": 309,
+              "success": 309
+            },
+            "conversations": {
+              "total": 172,
+              "success": 172
+            },
+            "listings": {
+              "total": 619,
+              "success": 619
+            },
+            "admin_reports": {
+              "total": 196,
+              "success": 196
+            },
+            "admin_overview": {
+              "total": 318,
+              "success": 318
+            },
+            "admin_audit": {
+              "total": 145,
+              "success": 145
+            },
+            "admin_listings_query": {
+              "total": 204,
+              "success": 204
+            }
+          },
+          "throughputRps": 170.63,
+          "p50Ms": 885,
+          "p95Ms": 1395,
+          "p99Ms": 1477,
+          "durationSec": 17.58
+        },
+        {
+          "concurrency": 250,
+          "requests": 5000,
+          "attempted": 5000,
+          "success": 4739,
+          "successRate": 94.78,
+          "expectedSecurityOrLimit": 261,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.22,
+          "byStatus": {
+            "200": 4739,
+            "403": 261
+          },
+          "byClass": {
+            "success": 4739,
+            "expected_auth": 261
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 302,
+              "success": 302
+            },
+            "search": {
+              "total": 525,
+              "success": 525
+            },
+            "bootstrap": {
+              "total": 388,
+              "success": 388
+            },
+            "activity": {
+              "total": 253,
+              "success": 253
+            },
+            "listing_detail": {
+              "total": 502,
+              "success": 502
+            },
+            "conversations": {
+              "total": 259,
+              "success": 259
+            },
+            "admin_commissions": {
+              "total": 261,
+              "success": 0
+            },
+            "listings": {
+              "total": 1104,
+              "success": 1104
+            },
+            "admin_audit": {
+              "total": 224,
+              "success": 224
+            },
+            "admin_overview": {
+              "total": 489,
+              "success": 489
+            },
+            "admin_reports": {
+              "total": 330,
+              "success": 330
+            },
+            "admin_listings_query": {
+              "total": 363,
+              "success": 363
+            }
+          },
+          "throughputRps": 159.74,
+          "p50Ms": 1577,
+          "p95Ms": 2468,
+          "p99Ms": 2660,
+          "durationSec": 31.3
+        }
+      ],
+      "pgPool": {
+        "activeConnections": 11,
+        "maxConnections": "100"
+      }
+    },
+    {
+      "id": "large",
+      "syntheticUsers": 10000,
+      "syntheticListings": 50000,
+      "pgBulkInserted": 50000,
+      "logins": {
+        "seller": true,
+        "admin": true
+      },
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 200,
+          "attempted": 200,
+          "success": 190,
+          "successRate": 95,
+          "expectedSecurityOrLimit": 10,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5,
+          "byStatus": {
+            "200": 190,
+            "403": 10
+          },
+          "byClass": {
+            "expected_auth": 10,
+            "success": 190
+          },
+          "byEndpoint": {
+            "admin_commissions": {
+              "total": 10,
+              "success": 0
+            },
+            "activity": {
+              "total": 9,
+              "success": 9
+            },
+            "listing_detail": {
+              "total": 20,
+              "success": 20
+            },
+            "admin_audit": {
+              "total": 7,
+              "success": 7
+            },
+            "admin_overview": {
+              "total": 23,
+              "success": 23
+            },
+            "bootstrap": {
+              "total": 19,
+              "success": 19
+            },
+            "search": {
+              "total": 17,
+              "success": 17
+            },
+            "live": {
+              "total": 11,
+              "success": 11
+            },
+            "admin_reports": {
+              "total": 9,
+              "success": 9
+            },
+            "admin_listings_query": {
+              "total": 18,
+              "success": 18
+            },
+            "listings": {
+              "total": 45,
+              "success": 45
+            },
+            "conversations": {
+              "total": 12,
+              "success": 12
+            }
+          },
+          "throughputRps": 62.4,
+          "p50Ms": 58,
+          "p95Ms": 535,
+          "p99Ms": 663,
+          "durationSec": 3.21
+        },
+        {
+          "concurrency": 25,
+          "requests": 500,
+          "attempted": 500,
+          "success": 472,
+          "successRate": 94.4,
+          "expectedSecurityOrLimit": 28,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.6,
+          "byStatus": {
+            "200": 472,
+            "403": 28
+          },
+          "byClass": {
+            "success": 472,
+            "expected_auth": 28
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 26,
+              "success": 26
+            },
+            "bootstrap": {
+              "total": 34,
+              "success": 34
+            },
+            "search": {
+              "total": 56,
+              "success": 56
+            },
+            "admin_commissions": {
+              "total": 28,
+              "success": 0
+            },
+            "conversations": {
+              "total": 27,
+              "success": 27
+            },
+            "activity": {
+              "total": 31,
+              "success": 31
+            },
+            "admin_reports": {
+              "total": 35,
+              "success": 35
+            },
+            "listing_detail": {
+              "total": 51,
+              "success": 51
+            },
+            "admin_overview": {
+              "total": 54,
+              "success": 54
+            },
+            "admin_listings_query": {
+              "total": 21,
+              "success": 21
+            },
+            "listings": {
+              "total": 108,
+              "success": 108
+            },
+            "admin_audit": {
+              "total": 29,
+              "success": 29
+            }
+          },
+          "throughputRps": 72.72,
+          "p50Ms": 258,
+          "p95Ms": 815,
+          "p99Ms": 979,
+          "durationSec": 6.88
+        },
+        {
+          "concurrency": 50,
+          "requests": 1000,
+          "attempted": 1000,
+          "success": 946,
+          "successRate": 94.6,
+          "expectedSecurityOrLimit": 54,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.4,
+          "byStatus": {
+            "200": 946,
+            "403": 54
+          },
+          "byClass": {
+            "success": 946,
+            "expected_auth": 54
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 64,
+              "success": 64
+            },
+            "bootstrap": {
+              "total": 90,
+              "success": 90
+            },
+            "search": {
+              "total": 105,
+              "success": 105
+            },
+            "listing_detail": {
+              "total": 94,
+              "success": 94
+            },
+            "admin_commissions": {
+              "total": 54,
+              "success": 0
+            },
+            "activity": {
+              "total": 61,
+              "success": 61
+            },
+            "conversations": {
+              "total": 45,
+              "success": 45
+            },
+            "admin_overview": {
+              "total": 94,
+              "success": 94
+            },
+            "admin_reports": {
+              "total": 69,
+              "success": 69
+            },
+            "listings": {
+              "total": 208,
+              "success": 208
+            },
+            "admin_listings_query": {
+              "total": 64,
+              "success": 64
+            },
+            "admin_audit": {
+              "total": 52,
+              "success": 52
+            }
+          },
+          "throughputRps": 69.58,
+          "p50Ms": 680,
+          "p95Ms": 1342,
+          "p99Ms": 1512,
+          "durationSec": 14.37
+        },
+        {
+          "concurrency": 100,
+          "requests": 2000,
+          "attempted": 2000,
+          "success": 1903,
+          "successRate": 95.15,
+          "expectedSecurityOrLimit": 97,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 4.85,
+          "byStatus": {
+            "200": 1903,
+            "403": 97
+          },
+          "byClass": {
+            "success": 1903,
+            "expected_auth": 97
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 120,
+              "success": 120
+            },
+            "bootstrap": {
+              "total": 168,
+              "success": 168
+            },
+            "search": {
+              "total": 216,
+              "success": 216
+            },
+            "listing_detail": {
+              "total": 188,
+              "success": 188
+            },
+            "conversations": {
+              "total": 104,
+              "success": 104
+            },
+            "admin_commissions": {
+              "total": 97,
+              "success": 0
+            },
+            "activity": {
+              "total": 110,
+              "success": 110
+            },
+            "admin_audit": {
+              "total": 105,
+              "success": 105
+            },
+            "admin_reports": {
+              "total": 115,
+              "success": 115
+            },
+            "admin_overview": {
+              "total": 187,
+              "success": 187
+            },
+            "listings": {
+              "total": 427,
+              "success": 427
+            },
+            "admin_listings_query": {
+              "total": 163,
+              "success": 163
+            }
+          },
+          "throughputRps": 63.29,
+          "p50Ms": 1588,
+          "p95Ms": 2558,
+          "p99Ms": 2824,
+          "durationSec": 31.6
+        },
+        {
+          "concurrency": 150,
+          "requests": 3000,
+          "attempted": 3000,
+          "success": 2846,
+          "successRate": 94.87,
+          "expectedSecurityOrLimit": 154,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.13,
+          "byStatus": {
+            "200": 2846,
+            "403": 154
+          },
+          "byClass": {
+            "success": 2846,
+            "expected_auth": 154
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 159,
+              "success": 159
+            },
+            "bootstrap": {
+              "total": 253,
+              "success": 253
+            },
+            "search": {
+              "total": 321,
+              "success": 321
+            },
+            "activity": {
+              "total": 150,
+              "success": 150
+            },
+            "admin_commissions": {
+              "total": 154,
+              "success": 0
+            },
+            "listing_detail": {
+              "total": 325,
+              "success": 325
+            },
+            "conversations": {
+              "total": 157,
+              "success": 157
+            },
+            "listings": {
+              "total": 635,
+              "success": 635
+            },
+            "admin_audit": {
+              "total": 139,
+              "success": 139
+            },
+            "admin_overview": {
+              "total": 320,
+              "success": 320
+            },
+            "admin_reports": {
+              "total": 188,
+              "success": 188
+            },
+            "admin_listings_query": {
+              "total": 199,
+              "success": 199
+            }
+          },
+          "throughputRps": 60.82,
+          "p50Ms": 2471,
+          "p95Ms": 3877,
+          "p99Ms": 4296,
+          "durationSec": 49.33
+        },
+        {
+          "concurrency": 250,
+          "requests": 5000,
+          "attempted": 5000,
+          "success": 4747,
+          "successRate": 94.94,
+          "expectedSecurityOrLimit": 253,
+          "unexpectedErrors": 0,
+          "legacyErrorRate": 5.06,
+          "byStatus": {
+            "200": 4747,
+            "403": 253
+          },
+          "byClass": {
+            "success": 4747,
+            "expected_auth": 253
+          },
+          "byEndpoint": {
+            "live": {
+              "total": 278,
+              "success": 278
+            },
+            "bootstrap": {
+              "total": 438,
+              "success": 438
+            },
+            "search": {
+              "total": 538,
+              "success": 538
+            },
+            "conversations": {
+              "total": 266,
+              "success": 266
+            },
+            "listing_detail": {
+              "total": 479,
+              "success": 479
+            },
+            "activity": {
+              "total": 270,
+              "success": 270
+            },
+            "admin_reports": {
+              "total": 331,
+              "success": 331
+            },
+            "admin_commissions": {
+              "total": 253,
+              "success": 0
+            },
+            "listings": {
+              "total": 1064,
+              "success": 1064
+            },
+            "admin_overview": {
+              "total": 475,
+              "success": 475
+            },
+            "admin_audit": {
+              "total": 243,
+              "success": 243
+            },
+            "admin_listings_query": {
+              "total": 365,
+              "success": 365
+            }
+          },
+          "throughputRps": 66.3,
+          "p50Ms": 3630,
+          "p95Ms": 6924,
+          "p99Ms": 7491,
+          "durationSec": 75.42
+        }
+      ],
+      "pgPool": {
+        "activeConnections": 11,
+        "maxConnections": "100"
+      }
+    }
+  ],
+  "heapDeltaMb": 19
+}

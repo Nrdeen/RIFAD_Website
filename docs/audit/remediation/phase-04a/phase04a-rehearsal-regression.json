@@ -1,0 +1,8 @@
+{
+  "ticket": "MIRBAH-005A",
+  "source": "node scripts/run-phase03c-rehearsal.mjs",
+  "finishedAt": "2026-12-17T16:14:51.779Z",
+  "phaseVerdict": "PASS",
+  "liveStoreMatches03a": true,
+  "npm_test_exitCode": 0
+}

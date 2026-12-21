@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "006G.v1",
+  "rules": [
+    {
+      "id": "fact_open_reports",
+      "version": 1,
+      "kind": "fact",
+      "metricId": "reports_open",
+      "comparator": "gt",
+      "threshold": 0,
+      "titleAr": "هناك بلاغات مفتوحة",
+      "titleEn": "There are open reports",
+      "priorityWeight": 30
+    },
+    {
+      "id": "trend_pending_elevated",
+      "version": 1,
+      "kind": "trend",
+      "metricId": "listings_pending",
+      "comparator": "gt",
+      "threshold": 5,
+      "titleAr": "طابور مراجعة مرتفع",
+      "titleEn": "Elevated pending listings",
+      "recommendationAr": "خطط لزيادة طاقة المراجعة — إشارة فقط.",
+      "recommendationEn": "Plan extra review capacity — signal only.",
+      "priorityWeight": 40
+    },
+    {
+      "id": "anomaly_zero_published",
+      "version": 1,
+      "kind": "anomaly",
+      "metricId": "listings_published",
+      "comparator": "eq",
+      "threshold": 0,
+      "titleAr": "لا إعلانات منشورة",
+      "titleEn": "Zero published listings",
+      "hypothesisAr": "قد يشير إلى مشكلة نشر أو بيانات.",
+      "hypothesisEn": "May indicate publishing or data issue.",
+      "priorityWeight": 70
+    },
+    {
+      "id": "monitoring_alert_echo",
+      "version": 1,
+      "kind": "anomaly",
+      "source": "monitoring_open_alerts",
+      "comparator": "gt",
+      "threshold": 0,
+      "titleAr": "تنبيهات مراقبة مفتوحة",
+      "titleEn": "Open monitoring alerts",
+      "recommendationAr": "راجع مركز المراقبة — لا إجراء تلقائي.",
+      "recommendationEn": "Review monitoring center — no auto action.",
+      "priorityWeight": 50
+    }
+  ]
+}

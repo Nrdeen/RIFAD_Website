@@ -1,0 +1,31 @@
+{
+  "phase": "08B-PRE",
+  "generatedAt": "2025-12-17T22:10:00+03:00",
+  "typecheck": { "command": "npm run typecheck", "exitCode": 0 },
+  "eslint": { "command": "npm run lint:eslint", "exitCode": 0, "errors": 0 },
+  "build": { "command": "npm run build", "exitCode": 0 },
+  "npmTestWithoutPg": {
+    "command": "npm test",
+    "tests": 101,
+    "pass": 95,
+    "skipped": 6,
+    "fail": 0,
+    "log": "artifacts/05_NPM_TEST_WITHOUT_PG_RAW.txt"
+  },
+  "npmTestWithFreshPg17": {
+    "command": "npm test",
+    "storageBackend": "postgres",
+    "harnessManifest": "harness-manifest.json",
+    "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-659f36a0\\mirbah-pg-isolated.env",
+    "tests": 102,
+    "pass": 102,
+    "skipped": 0,
+    "fail": 0,
+    "log": "artifacts/05_NPM_TEST_WITH_PG17_RAW.txt"
+  },
+  "newTests": [
+    "tests/unit/seller-rating-display.test.ts",
+    "tests/integration/phase08b-pre-breeders-unrated.test.ts"
+  ],
+  "phase07aRegressions": "PASS (07/07A breeder suites green)"
+}

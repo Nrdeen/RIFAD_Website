@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "id": "B2-CHAIN-001",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-002",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-003",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-004",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-005",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-006",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-007",
+      "status": "PASS",
+      "turns": 3
+    },
+    {
+      "id": "B2-CHAIN-008",
+      "status": "PASS",
+      "turns": 3
+    }
+  ],
+  "stopReason": null
+}

@@ -1,0 +1,97 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794755121800,
+      "tag": "0000_boring_karma",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794755123453,
+      "tag": "0001_arabic_search_trgm",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794755200000,
+      "tag": "0002_google_auth_identities",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1794755300000,
+      "tag": "0003_commission_system",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794755400000,
+      "tag": "0004_facebook_auth_provider",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794755500000,
+      "tag": "0005_listing_views_count",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1794755600000,
+      "tag": "0006_commission_receipts_and_partial_sales",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1794755700000,
+      "tag": "0007_split_data_and_rate_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1794755800000,
+      "tag": "0008_admin_ai_conversation_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794755900000,
+      "tag": "0009_admin_report_job_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1794756000000,
+      "tag": "0010_admin_report_schedule_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1794756100000,
+      "tag": "0011_admin_monitoring_alert_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1794756200000,
+      "tag": "0012_admin_decision_scenario_records",
+      "breakpoints": true
+    }
+  ]
+}

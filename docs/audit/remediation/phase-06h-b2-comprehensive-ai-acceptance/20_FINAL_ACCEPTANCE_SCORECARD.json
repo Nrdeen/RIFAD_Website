@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "006H-B2-FINAL-SCORECARD.v5",
+  "generatedAt": "2026-12-20T11:45:00+03:00",
+  "campaignSegment": 5,
+  "segment5": {
+    "utcDayKey": "2026-12-20",
+    "priorLifetimeOutbound": 50,
+    "segmentNewOutbounds": 46,
+    "campaignTotal": 96,
+    "dayOutbound": 46,
+    "remainingToday": 4,
+    "remainingLifetime": 104,
+    "spendUsd": 0,
+    "ledgerIncident": "EPERM rename mid-run; resume completed chains without ledger reset"
+  },
+  "separateVerdicts": {
+    "tier1_deterministic": { "verdict": "PASS", "total": 365 },
+    "tier2_integration_replay": { "verdict": "PASS", "executed": 365 },
+    "tier3_customer_real": { "verdict": "PASS", "executed": 40, "pass": 40 },
+    "tier3_admin_real": { "verdict": "PASS", "executed": 24, "pass": 24 },
+    "tier3_multiturn_chains": { "verdict": "PASS", "executed": 8, "pass": 8 },
+    "security_privacy_full_gate": { "verdict": "PASS", "note": "72/72 Tier 3 units executed under quota gates" },
+    "financial_full_gate": { "verdict": "PASS" },
+    "quota_budget": {
+      "verdict": "PASS",
+      "b2TotalUsed": 96,
+      "b2TotalCap": 200,
+      "model": "gemini-3.5-flash-lite",
+      "freeTierOnly": true
+    },
+    "regression": { "verdict": "PASS", "tests": "275/275" },
+    "overall_b2_acceptance": {
+      "verdict": "PASS",
+      "coverage": "72/72",
+      "tiers12": "365/365 each"
+    }
+  },
+  "commercialDeploymentApproval": false,
+  "note": "B2 acceptance complete; commercial flag unchanged per owner policy",
+  "ledgerArtifact": "24_LEDGER_VERIFIED_TRUTH.md"
+}

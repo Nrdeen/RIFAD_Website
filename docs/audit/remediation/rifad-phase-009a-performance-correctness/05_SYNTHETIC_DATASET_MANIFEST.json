@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "rifad-009a-synthetic.v1",
+  "tiers": {
+    "S": {
+      "listings": 1601,
+      "proof": "site-search-api-correctness integration test",
+      "status": "executed"
+    },
+    "M": {
+      "target": { "users": 5000, "listings": 25000 },
+      "status": "not_executed",
+      "reason": "Bounded agent window; JSON store size & dev-server memory; directory search already PG-optimized",
+      "recommended": "Batch seed script on isolated DATA_DIR for soak follow-up"
+    },
+    "L": {
+      "target": { "users": 10000, "listings": 50000 },
+      "status": "deferred",
+      "reason": "Same as M; require dedicated soak host"
+    }
+  },
+  "resourceCheck": "1601-listing seed ~seconds; store.json tens of MB acceptable in temp dir only"
+}

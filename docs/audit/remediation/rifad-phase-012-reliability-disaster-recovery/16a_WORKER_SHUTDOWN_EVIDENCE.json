@@ -1,0 +1,11 @@
+{
+  "phase": "RIFAD-012A",
+  "ok": true,
+  "port": 56825,
+  "liveReadyMs": 2435,
+  "exit": {
+    "code": null,
+    "signal": "SIGTERM"
+  },
+  "logContainsShutdown": false
+}

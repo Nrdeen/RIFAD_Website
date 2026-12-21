@@ -1,0 +1,31 @@
+{
+  "phase": "06G-DECISION-INTELLIGENCE",
+  "generatedAt": "2026-12-18T21:55:00+03:00",
+  "repository": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "verdict": "PASS",
+  "baselinePreserved": {
+    "priorPass": 161,
+    "afterPass": 170,
+    "addedSuite": "phase06g-decision-intelligence.test.ts",
+    "addedTests": 9,
+    "adjustedSuite": "phase06c-admin-ai.test.ts",
+    "adjustedReason": "executive brief sectionsV2 +1 (decision_intelligence)"
+  },
+  "phase06fPlaywrightBackfill": {
+    "script": "scripts/run-phase06f-playwright-matrix.mjs",
+    "cases": 12,
+    "ok": true
+  },
+  "phase06gPlaywright": {
+    "script": "scripts/run-phase06g-playwright-matrix.mjs",
+    "cases": 12,
+    "ok": true
+  },
+  "lintTypecheck": { "exitCode": 0 },
+  "build": { "exitCode": 0 },
+  "npmTestPg17": { "pass": 170, "fail": 0, "migration0012Applied": true },
+  "productionAuditOmitDev": { "total": 0 },
+  "migration": "0012_admin_decision_scenario_records",
+  "phase006HGate": "STOP_AFTER_006G",
+  "realGeminiTested": false
+}

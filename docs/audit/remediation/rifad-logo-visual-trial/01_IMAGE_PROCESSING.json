@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "source": {
+    "width": 1024,
+    "height": 1024
+  },
+  "trimmed": {
+    "width": 878,
+    "height": 901
+  },
+  "outputs": [
+    "rifad-logo-trial-128.png",
+    "rifad-logo-trial-256.png",
+    "rifad-logo-trial-512.png",
+    "rifad-logo-trial-master-trimmed.png",
+    "rifad-logo-trial-source.png"
+  ]
+}

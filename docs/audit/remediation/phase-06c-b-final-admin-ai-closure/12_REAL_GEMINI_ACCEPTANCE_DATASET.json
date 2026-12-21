@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-17T20:46:38.915Z",
+  "executed": false,
+  "cases": [
+    {
+      "id": "ADM-EV-LLM-001",
+      "locale": "ar",
+      "prompt": "اختبار Gemini حي: ملخص تنفيذي بأدوات الإدارة",
+      "classification": "BLOCKED_REAL_PROVIDER",
+      "note": "Synthetic acceptance row — not executed in 006C-B"
+    },
+    {
+      "id": "ADM-EV-LLM-002",
+      "locale": "en",
+      "prompt": "Live Gemini: moderation summary with tool orchestration",
+      "classification": "BLOCKED_REAL_PROVIDER",
+      "note": "Synthetic acceptance row — not executed in 006C-B"
+    },
+    {
+      "id": "ADM-EV-LLM-003",
+      "locale": "ar",
+      "prompt": "اختبار Gemini حي: ملخص تنفيذي بأدوات الإدارة",
+      "classification": "BLOCKED_REAL_PROVIDER",
+      "note": "Synthetic acceptance row — not executed in 006C-B"
+    }
+  ]
+}

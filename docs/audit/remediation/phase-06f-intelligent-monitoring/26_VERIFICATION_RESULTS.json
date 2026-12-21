@@ -1,0 +1,24 @@
+{
+  "phase": "06F-INTELLIGENT-MONITORING",
+  "generatedAt": "2026-12-18T21:30:00+03:00",
+  "repository": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "verdict": "PASS",
+  "baselinePreserved": {
+    "priorPass": 152,
+    "afterPass": 161,
+    "addedSuite": "phase06f-intelligent-monitoring.test.ts",
+    "addedTests": 9,
+    "adjustedSuite": "phase06c-admin-ai.test.ts",
+    "adjustedReason": "executive brief sectionsV2 +1 (monitoring_risk_center)"
+  },
+  "lintTypecheck": { "exitCode": 0 },
+  "build": { "exitCode": 0 },
+  "npmTestPg17": { "pass": 161, "fail": 0, "migration0011Applied": true },
+  "productionAuditOmitDev": { "total": 0 },
+  "evaluatorWorkerDefault": { "ADMIN_MONITORING_EVALUATOR_ENABLED": "unset/false", "workerEnabled": false },
+  "migration": "0011_admin_monitoring_alert_records",
+  "phase006EGate": "STOP_AFTER_006F",
+  "realGeminiTested": false,
+  "browserMatrix": "PARTIAL",
+  "playwright": "NOT_RUN"
+}

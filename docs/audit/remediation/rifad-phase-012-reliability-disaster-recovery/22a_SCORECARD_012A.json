@@ -1,0 +1,26 @@
+{
+  "phase": "RIFAD-012A",
+  "verdict": "PASS",
+  "closes012Partial": true,
+  "technical": {
+    "isolatedPgFullRestore": "PASS",
+    "adminDisposableDbProvision": "PASS",
+    "appRoleCreatedbGranted": false,
+    "jsonMediaRecoveryRehearsal": "PASS",
+    "workerSigtermShutdown": "PASS",
+    "prior012BaselinePreserved": true
+  },
+  "evidence": [
+    "14a_PG_FULL_RESTORE_EVIDENCE.json",
+    "15a_JSON_MEDIA_RECOVERY_EVIDENCE.json",
+    "16a_WORKER_SHUTDOWN_EVIDENCE.json",
+    "scripts/rifad-012a-pg-full-restore-rehearsal.mjs"
+  ],
+  "restoreTimingsMs": {
+    "pgDump": 657,
+    "createdb": 956,
+    "pgRestore": 1481,
+    "dropdb": 348
+  },
+  "notes": "Full restore executed via postgres superuser on disposable DB; app role unchanged (no CREATEDB)."
+}

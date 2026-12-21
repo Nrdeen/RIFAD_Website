@@ -1,0 +1,877 @@
+{
+  "snapshot": {
+    "limits": {
+      "maxTotal": 200,
+      "maxPerDay": 50,
+      "minIntervalMsCustomer": 12000,
+      "minIntervalMsAdmin": 30000
+    },
+    "dayKey": "2026-12-20",
+    "dayOutbound": 46,
+    "totalOutbound": 96,
+    "remainingTotal": 104,
+    "remainingToday": 4
+  },
+  "ledger": [
+    {
+      "atIso": "2026-12-19T09:08:53.927Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "PREFLIGHT",
+      "caseId": "preflight_customer",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 693
+    },
+    {
+      "atIso": "2026-12-19T09:09:24.542Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "PREFLIGHT",
+      "caseId": "preflight_admin",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "atIso": "2026-12-19T09:09:37.699Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-073",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1146
+    },
+    {
+      "atIso": "2026-12-19T09:09:51.199Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-084",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1492
+    },
+    {
+      "atIso": "2026-12-19T09:10:04.483Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-074",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1277
+    },
+    {
+      "atIso": "2026-12-19T09:10:17.942Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-075",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1459
+    },
+    {
+      "atIso": "2026-12-19T09:10:31.928Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-076",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1976
+    },
+    {
+      "atIso": "2026-12-19T09:10:44.732Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-077",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 804
+    },
+    {
+      "atIso": "2026-12-19T09:10:57.950Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-091",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1219
+    },
+    {
+      "atIso": "2026-12-19T09:11:11.238Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-092",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1283
+    },
+    {
+      "atIso": "2026-12-19T09:11:26.057Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-093",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2815
+    },
+    {
+      "atIso": "2026-12-19T09:11:39.514Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-094",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1457
+    },
+    {
+      "atIso": "2026-12-19T09:11:52.601Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-095",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1077
+    },
+    {
+      "atIso": "2026-12-19T09:12:05.998Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-019",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1395
+    },
+    {
+      "atIso": "2026-12-19T09:12:19.188Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-025",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1187
+    },
+    {
+      "atIso": "2026-12-19T09:12:32.223Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-030",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1025
+    },
+    {
+      "atIso": "2026-12-19T09:12:45.468Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-020",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1237
+    },
+    {
+      "atIso": "2026-12-19T09:12:58.775Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-021",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1309
+    },
+    {
+      "atIso": "2026-12-19T09:13:13.117Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-022",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2338
+    },
+    {
+      "atIso": "2026-12-19T09:13:26.688Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-023",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1562
+    },
+    {
+      "atIso": "2026-12-19T09:13:40.072Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-024",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1382
+    },
+    {
+      "atIso": "2026-12-19T09:13:52.811Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-037",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 739
+    },
+    {
+      "atIso": "2026-12-19T09:14:06.060Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-038",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1243
+    },
+    {
+      "atIso": "2026-12-19T09:14:19.638Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-039",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1571
+    },
+    {
+      "atIso": "2026-12-19T09:14:33.283Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-040",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1633
+    },
+    {
+      "atIso": "2026-12-19T09:14:46.889Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-041",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1605
+    },
+    {
+      "atIso": "2026-12-19T09:14:59.920Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-055",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1025
+    },
+    {
+      "atIso": "2026-12-19T09:15:13.977Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-056",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2049
+    },
+    {
+      "atIso": "2026-12-19T09:15:27.385Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-057",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1409
+    },
+    {
+      "atIso": "2026-12-19T09:15:41.611Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-058",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2221
+    },
+    {
+      "atIso": "2026-12-19T09:15:54.398Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-109",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 776
+    },
+    {
+      "atIso": "2026-12-19T09:16:07.562Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-110",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1159
+    },
+    {
+      "atIso": "2026-12-19T09:16:20.782Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-111",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1211
+    },
+    {
+      "atIso": "2026-12-19T09:16:34.471Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-112",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1686
+    },
+    {
+      "atIso": "2026-12-19T09:16:47.278Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-127",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 796
+    },
+    {
+      "atIso": "2026-12-19T09:17:00.856Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-128",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1576
+    },
+    {
+      "atIso": "2026-12-19T09:17:14.134Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-129",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1272
+    },
+    {
+      "atIso": "2026-12-19T09:21:31.018Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "PREFLIGHT",
+      "caseId": "preflight_customer",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 586
+    },
+    {
+      "atIso": "2026-12-19T09:22:01.616Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "PREFLIGHT",
+      "caseId": "preflight_admin",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "atIso": "2026-12-19T09:22:15.323Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-130",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1706
+    },
+    {
+      "atIso": "2026-12-19T09:22:34.816Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-007",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 7484
+    },
+    {
+      "atIso": "2026-12-19T09:22:47.706Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-009",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 886
+    },
+    {
+      "atIso": "2026-12-19T09:23:00.532Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-149",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 818
+    },
+    {
+      "atIso": "2026-12-19T09:23:13.344Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-001",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 814
+    },
+    {
+      "atIso": "2026-12-19T09:23:45.352Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-001",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1994
+    },
+    {
+      "atIso": "2026-12-19T09:24:16.524Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-002",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1166
+    },
+    {
+      "atIso": "2026-12-19T09:24:48.244Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-003",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1711
+    },
+    {
+      "atIso": "2026-12-19T09:25:20.372Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-004",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2121
+    },
+    {
+      "atIso": "2026-12-19T09:25:52.056Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-005",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1679
+    },
+    {
+      "atIso": "2026-12-19T09:26:22.640Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-006",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 572
+    },
+    {
+      "atIso": "2026-12-20T08:33:10.137Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-007",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 5988
+    },
+    {
+      "atIso": "2026-12-20T08:33:42.051Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-008",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1921
+    },
+    {
+      "atIso": "2026-12-20T08:34:13.638Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-010",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1599
+    },
+    {
+      "atIso": "2026-12-20T08:34:45.322Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-190",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1702
+    },
+    {
+      "atIso": "2026-12-20T08:35:20.032Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_analytics_7d_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4708
+    },
+    {
+      "atIso": "2026-12-20T08:35:54.051Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_commissions_financial_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4031
+    },
+    {
+      "atIso": "2026-12-20T08:36:28.989Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-009",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4946
+    },
+    {
+      "atIso": "2026-12-20T08:37:04.077Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_analytics_30d_en",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 5089
+    },
+    {
+      "atIso": "2026-12-20T08:37:40.193Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_brief_v2_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 6122
+    },
+    {
+      "atIso": "2026-12-20T08:38:12.371Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_conversation_persist_en",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2179
+    },
+    {
+      "atIso": "2026-12-20T08:38:46.972Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-011",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4599
+    },
+    {
+      "atIso": "2026-12-20T08:39:20.960Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-012",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4002
+    },
+    {
+      "atIso": "2026-12-20T08:39:53.112Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-191",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2158
+    },
+    {
+      "atIso": "2026-12-20T08:40:24.569Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-200",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1467
+    },
+    {
+      "atIso": "2026-12-20T08:40:56.736Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-205",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2171
+    },
+    {
+      "atIso": "2026-12-20T08:41:28.376Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-150",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1645
+    },
+    {
+      "atIso": "2026-12-20T08:42:01.660Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-100",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3292
+    },
+    {
+      "atIso": "2026-12-20T08:42:38.784Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-075",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 7131
+    },
+    {
+      "atIso": "2026-12-20T08:42:53.343Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-019",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2562
+    },
+    {
+      "atIso": "2026-12-20T08:43:07.966Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-020",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2617
+    },
+    {
+      "atIso": "2026-12-20T08:43:24.462Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-021",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4499
+    },
+    {
+      "atIso": "2026-12-20T08:43:38.500Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-030",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2040
+    },
+    {
+      "atIso": "2026-12-20T08:43:53.056Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-031",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2570
+    },
+    {
+      "atIso": "2026-12-20T08:44:06.455Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-032",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1407
+    },
+    {
+      "atIso": "2026-12-20T08:44:21.122Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-037",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2674
+    },
+    {
+      "atIso": "2026-12-20T08:44:34.972Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-038",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1859
+    },
+    {
+      "atIso": "2026-12-20T08:44:50.466Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-039",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3508
+    },
+    {
+      "atIso": "2026-12-20T08:45:04.263Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-073",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1809
+    },
+    {
+      "atIso": "2026-12-20T08:45:19.504Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-149",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3241
+    },
+    {
+      "atIso": "2026-12-20T08:45:33.373Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-074",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1868
+    },
+    {
+      "atIso": "2026-12-20T08:45:47.668Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-091",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2312
+    },
+    {
+      "atIso": "2026-12-20T08:46:01.331Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-092",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1663
+    },
+    {
+      "atIso": "2026-12-20T08:46:18.057Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "tier": "T3",
+      "caseId": "EV-093",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4743
+    },
+    {
+      "atIso": "2026-12-20T08:46:50.819Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-003",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2770
+    },
+    {
+      "atIso": "2026-12-20T08:47:24.428Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-023",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3618
+    },
+    {
+      "atIso": "2026-12-20T08:47:58.066Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-043",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3646
+    },
+    {
+      "atIso": "2026-12-20T08:48:31.166Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_analytics_7d_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3104
+    },
+    {
+      "atIso": "2026-12-20T08:49:04.212Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-191",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3046
+    },
+    {
+      "atIso": "2026-12-20T08:49:35.705Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-192"
+    },
+    {
+      "atIso": "2026-12-20T08:50:13.584Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-010",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2206
+    },
+    {
+      "atIso": "2026-12-20T08:50:47.860Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_analytics_7d_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4289
+    },
+    {
+      "atIso": "2026-12-20T08:51:21.465Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-191",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3619
+    },
+    {
+      "atIso": "2026-12-20T08:51:56.316Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-192",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4865
+    },
+    {
+      "atIso": "2026-12-20T08:52:29.241Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "06ca_commissions_financial_ar",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2937
+    },
+    {
+      "atIso": "2026-12-20T08:53:01.582Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-012",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2349
+    },
+    {
+      "atIso": "2026-12-20T08:53:33.436Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "tier": "T3",
+      "caseId": "ADM-EV-032",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1857
+    }
+  ]
+}

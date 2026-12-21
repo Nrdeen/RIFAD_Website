@@ -1,0 +1,8 @@
+{
+  "lintTypecheck": "PASS",
+  "build": "PASS",
+  "npmTest": { "total": 217, "pass": 211, "skipped": 6, "fail": 0, "minimum": 215 },
+  "npmAuditProd": 0,
+  "b2Untouched": true,
+  "port3002Untouched": true
+}

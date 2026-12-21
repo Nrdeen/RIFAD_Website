@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-12-17T18:31:55.570Z",
+  "jsonIsolated": {
+    "label": "json",
+    "registerStatus": 201,
+    "userId": "usr_2418bc5a",
+    "loginStatus": 200,
+    "duplicatePhoneStatus": 202,
+    "listingsStatus": 200,
+    "healthStatus": 200
+  },
+  "pgIsolated": {
+    "label": "pg",
+    "registerStatus": 201,
+    "userId": "usr_64954fec",
+    "loginStatus": 200,
+    "duplicatePhoneStatus": 202,
+    "listingsStatus": 200,
+    "healthStatus": 200
+  },
+  "parity": "workflows_align"
+}

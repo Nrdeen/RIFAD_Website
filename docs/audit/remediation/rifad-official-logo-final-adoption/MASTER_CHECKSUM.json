@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "promotedFrom": "public\\assets\\brand\\trial\\rifad-logo-unified-trimmed.png",
+  "master": {
+    "width": 1783,
+    "height": 674,
+    "aspect": 2.6454,
+    "sha256": "bd63d3915913c86d27da54b12ce9e4c30cff1851b3c08971b3b1264c163ecfc4"
+  },
+  "symbolMaster": {
+    "sha256": "4d9a7a004547624ee678bc6bf5fac94a261b161419fe2c5d0d20adc865c67da7"
+  },
+  "checksums": {
+    "apple-touch-icon-180.png": "fea82409997bad321f1bda4d69d59e7b6d3d32f173248495aefb33db53abf73c",
+    "favicon-16.png": "20169b71de1c35e14575bde6c2305f6dba4b472888c1dc8776de1b591a7e68bb",
+    "favicon-32.png": "62707c62c901035c6207cfb459a75d9feffdbafb6b726fc3219efbb16621bf07",
+    "pwa-512.png": "4efb47f7ac758e7dc501f5353505aa65296ebba9094832c63fde8d56ff006dda",
+    "rifad-official-logo-128.png": "3f395756103b8caafbcee0b171b95b64f2c931865a619562b8569a8f47f5c0fd",
+    "rifad-official-logo-128.webp": "5a14d04fba3929b320635a6a0c7595003f37e7f45b72436098b6e7962ce20c3f",
+    "rifad-official-logo-256.png": "320014dec46685a3aee88a7ede5b2b3fbe7370ce9db4d55ebdfd4bb20d2eb09d",
+    "rifad-official-logo-256.webp": "052741da8a20cb988f1cb2e700ff71c9c46948b1a572c8d756cdcd525e00a687",
+    "rifad-official-logo-384.png": "3a5e7a02a99cf09dc0917a8c49129ab23ca1d833bc3bce1471065d04769c7494",
+    "rifad-official-logo-384.webp": "ce7d7718b4c7978456bdccff0c6750335785e476150378b7b72eb99b6ae40d6b",
+    "rifad-official-logo-512.png": "8569951cb2f85e0591f9764bc3a00b84c4a742d9817684cdea55a20514b18c7d",
+    "rifad-official-logo-512.webp": "0a9943fd6397ce17db73a4d38f6dc145db85f68d557de715ab1075c448341e26",
+    "rifad-official-logo-640.png": "22271ed49b401e5abed25808ca43c5339cc88db179dce5cfa5943ee468d26c57",
+    "rifad-official-logo-640.webp": "676318495261064a31e17ac10543890ccd25bc8108a18e3b1c03ec762be5d8a2",
+    "rifad-official-logo-master.png": "bd63d3915913c86d27da54b12ce9e4c30cff1851b3c08971b3b1264c163ecfc4",
+    "rifad-official-symbol-128.png": "bcf4c2e49dcbbbc2d85fcbb9106cfa90e16f5d05e455d2b2f88f431dc44fd47b",
+    "rifad-official-symbol-128.webp": "5cbe52f56d1530db944030224669ca1223b2cb9dc041fb0fd6805ef74c1ace05",
+    "rifad-official-symbol-256.png": "8f2f432531b15ea880167bde1ff9674095d0bb12df503f9f11c48a1167b6c0ef",
+    "rifad-official-symbol-256.webp": "93ae9027da4710914f56c142cbd052f662cbb73c4abe04099c2ea176ce4c65ba",
+    "rifad-official-symbol-master.png": "4d9a7a004547624ee678bc6bf5fac94a261b161419fe2c5d0d20adc865c67da7"
+  }
+}

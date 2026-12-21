@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-19T15:29:36.139Z",
+  "files": {
+    "favicon-16.png": {
+      "sha256": "682be3a6cc5fa75127d5e33941275cc5ad258308704eda9ddb57347979825c7f",
+      "bytes": 1014
+    },
+    "favicon-32.png": {
+      "sha256": "2b3f1a6622bf92386ad9012b57a704c7978b81f8daa90cb8bd3c1bef156f192e",
+      "bytes": 3019
+    },
+    "rifad-official-logo-128.png": {
+      "sha256": "2ca0cd332e7cddabefa2e57bd356205328735dc296c439876d81bcc23e1cd3a4",
+      "bytes": 34378
+    },
+    "rifad-official-logo-128.webp": {
+      "sha256": "e93ced19bed6b442b4ee0c75c4603b1daf7c6befc5f688d164c4c1dbe1ffa2d4",
+      "bytes": 14210
+    },
+    "rifad-official-logo-256.png": {
+      "sha256": "4aeeba89ea6689237fdc5797146a6d9eb9f0de6ae3e16475726bd496098cbd69",
+      "bytes": 117279
+    },
+    "rifad-official-logo-256.webp": {
+      "sha256": "514e8983e36353e7412025397d294d61bac568fe670601b132595bdcef40c22b",
+      "bytes": 39484
+    },
+    "rifad-official-logo-512.png": {
+      "sha256": "55683e18646a7e48b85224bdba925d3b53b86d0b8a720f5bedc49f9acea2c733",
+      "bytes": 416264
+    },
+    "rifad-official-logo-512.webp": {
+      "sha256": "4859a3d7992f71ad0671204e8690d7ad4d76630ba9edb6ba1e29dbb45383e0ed",
+      "bytes": 106938
+    },
+    "rifad-official-logo-master.png": {
+      "sha256": "011b59044def37766502e76f88e932619c73598bf82fe9f3b69efbbe1ca7a651",
+      "bytes": 914577
+    }
+  }
+}

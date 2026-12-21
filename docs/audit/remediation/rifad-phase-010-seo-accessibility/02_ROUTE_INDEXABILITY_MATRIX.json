@@ -1,0 +1,28 @@
+{
+  "capturedAt": "2026-12-19T13:45:00+03:00",
+  "spaModel": "Vite React SPA with history routes; server crawler HTML for listing URLs when bot/heuristic",
+  "routes": [
+    { "path": "/", "index": "yes", "notes": "WebSite JSON-LD client + static sitemap" },
+    { "path": "/listings", "index": "yes", "facetQuery": "allowed in URL" },
+    { "path": "/listings/:id", "index": "yes", "crawlerHtml": "conditional server shell" },
+    { "path": "/sellers/:id", "index": "yes", "dynamicMeta": "client SeoRouteHead partial" },
+    { "path": "/breeders", "index": "yes" },
+    { "path": "/breeds", "index": "yes" },
+    { "path": "/services", "index": "yes" },
+    { "path": "/pricing", "index": "yes" },
+    { "path": "/commission", "index": "yes" },
+    { "path": "/occasions", "index": "yes" },
+    { "path": "/how", "index": "yes" },
+    { "path": "/help", "index": "yes" },
+    { "path": "/about", "index": "yes" },
+    { "path": "/rules", "index": "yes" },
+    { "path": "/privacy", "index": "yes" },
+    { "path": "/terms", "index": "yes" },
+    { "path": "/contact", "index": "yes" },
+    { "path": "/calculators/*", "index": "yes" },
+    { "path": "/admin", "index": "no", "robots": "noindex" },
+    { "path": "/dashboard/*", "index": "no", "robots": "noindex" },
+    { "path": "/messages", "index": "no" },
+    { "path": "/login", "index": "no" }
+  ]
+}

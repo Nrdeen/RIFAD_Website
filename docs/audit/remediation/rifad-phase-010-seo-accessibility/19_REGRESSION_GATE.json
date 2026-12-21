@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-12-19T13:46:00+03:00",
+  "lintTypecheck": "PASS",
+  "build": "PASS",
+  "npmTest": { "pass": 215, "fail": 0, "minimum": 204 },
+  "npmAuditProd": 0,
+  "port3002": "untouched",
+  "pgRegression": "PASS when PG env loaded (full suite)"
+}

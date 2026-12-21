@@ -1,0 +1,22 @@
+{
+  "phase": "RIFAD-011A",
+  "capturedAt": "2026-12-19T13:30:00+03:00",
+  "baselineRifad011": { "total": 217, "pass": 211, "skipped": 6, "fail": 0 },
+  "current": { "total": 231, "pass": 231, "skipped": 0, "fail": 0 },
+  "delta": { "total": 14, "newUnitTests": 13, "skippedResolved": 6 },
+  "skippedTestsRootCause": "Integration suites gated on PGHOST/PGDATABASE; npm test did not load isolated harness env when a stale temp mirbah-pg17 env pointed at a stopped port.",
+  "skippedTestsFix": "tests/helpers/register-isolated-pg.ts prefers phase-03c harness-manifest.json before newest temp env; npm test preload hook.",
+  "pgHarness": {
+    "manifest": "docs/audit/remediation/phase-03c/harness-manifest.json",
+    "port": 15433,
+    "state": "running"
+  },
+  "gates": {
+    "lintTypecheck": "pass",
+    "lintEslint": "pass (11 pre-existing script warnings)",
+    "build": "pass",
+    "npmTest": "pass",
+    "npmAudit": "4 moderate (drizzle-kit/esbuild dev chain; unchanged policy)",
+    "drizzle0014": "applied on isolated PG via scripts/run-drizzle-migrate.ts --apply"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "base": "http://127.0.0.1:3002",
+  "scannedAt": "2026-12-21T10:53:34.393Z",
+  "pages": [
+    {
+      "label": "cms-hub",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "label": "admin-access",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "label": "newsletter",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "label": "overview",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "label": "sidebar-collapsed",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "label": "sidebar-expanded",
+      "url": "http://127.0.0.1:3002/admin",
+      "violationCount": 0,
+      "violations": []
+    }
+  ]
+}

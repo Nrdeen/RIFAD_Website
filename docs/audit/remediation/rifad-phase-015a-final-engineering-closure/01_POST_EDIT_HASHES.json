@@ -1,0 +1,8 @@
+{
+  "scannedAt": "2026-12-19T17:32:17.220Z",
+  "files": {
+    "src/index.css": "c180835a3f2a48c3fbd2525098697d1d3c51942d5eed0d1de782c8de912db303",
+    "src/components/Header.tsx": "c24ed9b69ed9c7853201855193d0886285519b0c5a7992c18222897c810bae70",
+    "tests/unit/rifad-015a-contrast-tokens.test.ts": "f6f1c5365fb1cefbe15b611dedf84b51cb17046f1e10ca53902c3374b6238ee8"
+  }
+}

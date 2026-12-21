@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "006G.v1",
+  "timezone": "Asia/Riyadh",
+  "metrics": [
+    {
+      "id": "listings_published",
+      "labelAr": "إعلانات منشورة",
+      "labelEn": "Published listings",
+      "sourcePath": "overview.listings.published",
+      "kind": "stock"
+    },
+    {
+      "id": "listings_pending",
+      "labelAr": "قيد المراجعة",
+      "labelEn": "Pending listings",
+      "sourcePath": "overview.listings.pending",
+      "kind": "stock"
+    },
+    {
+      "id": "reports_open",
+      "labelAr": "بلاغات مفتوحة",
+      "labelEn": "Open reports",
+      "sourcePath": "overview.reports.open",
+      "kind": "stock"
+    },
+    {
+      "id": "users_total",
+      "labelAr": "إجمالي المستخدمين",
+      "labelEn": "Total users",
+      "sourcePath": "overview.users.total",
+      "kind": "stock"
+    },
+    {
+      "id": "commissions_pending_review",
+      "labelAr": "عمولات بانتظار المراجعة (عينة)",
+      "labelEn": "Commissions pending review (sample)",
+      "sourcePath": "commissions.pendingReview",
+      "kind": "sample"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "phase": "RIFAD-012",
+  "preserves011ABaseline": true,
+  "npmTest": { "total": 242, "pass": 241, "skipped": 0, "fail": 1, "note": "post-012A/013 run; fail: sec-ai-phase05 SEC-AI-01" },
+  "gates": {
+    "lintTypecheck": "pass",
+    "build": "pass"
+  },
+  "newTests": ["tests/unit/rifad-012-json-snapshot-integrity.test.ts"]
+}

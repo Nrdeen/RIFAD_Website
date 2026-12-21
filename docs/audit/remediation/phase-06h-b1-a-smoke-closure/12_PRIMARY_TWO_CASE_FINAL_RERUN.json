@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-19T08:39:07.657Z",
+  "model": "gemini-3.8-flash",
+  "cases": [
+    "ADM-EV-190",
+    "06ca_analytics_7d_ar"
+  ],
+  "attempts": [
+    {
+      "phase": "B1-PRIMARY-FINAL",
+      "atIso": "2026-12-19T08:30:20.919Z",
+      "status": "BLOCKED",
+      "detail": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "classification": "BLOCKED_PROVIDER_UNAVAILABLE",
+      "latencyMs": 1348,
+      "outboundAfter": 25,
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "phase": "B1-PRIMARY-FINAL",
+      "atIso": "2026-12-19T08:32:43.548Z",
+      "status": "PASS",
+      "detail": "reply_ok",
+      "classification": "PASS",
+      "latencyMs": 142629,
+      "outboundAfter": 26,
+      "model": "gemini-3.8-flash"
+    }
+  ],
+  "adminPrimaryPass": 11,
+  "overallPrimaryPass": 23,
+  "verdict": "PARTIAL",
+  "outboundAfter": 38
+}

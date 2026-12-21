@@ -1,0 +1,24 @@
+{
+  "phase": "06B-A-AI-COMPLETION",
+  "generatedAt": "2026-12-17T23:30:00+03:00",
+  "baselineAbortOnFail": true,
+  "typecheck": { "exitCode": 0 },
+  "npmTestWithoutPg": { "tests": 112, "pass": 112, "skipped": 0, "fail": 0 },
+  "npmTestFreshPg17": {
+    "tests": 113,
+    "pass": 113,
+    "skipped": 0,
+    "fail": 0,
+    "harness": "docs/audit/remediation/phase-06b-a-ai-completion/harness-manifest.json",
+    "migrations": "scripts/run-drizzle-migrate.ts --apply"
+  },
+  "eval150": { "pass": 150, "fail": 0, "blockedRealProvider": 0, "file": "08_AI_EVALUATION_CASE_RESULTS.json" },
+  "playwright": {
+    "ok": true,
+    "shots": 4,
+    "artifact": "artifacts/playwright-phase06ba-results.json"
+  },
+  "realGeminiTested": false,
+  "phase006CStarted": false,
+  "verdict": "PASS"
+}

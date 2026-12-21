@@ -1,0 +1,19 @@
+# RIFAD-015A — final engineering closure index
+
+| # | Artifact |
+|---|----------|
+| 00 | `00_INDEX.md`, `00_BASELINE_TEST.txt` |
+| 01 | `01_PRE_EDIT_HASHES.json`, `01_POST_EDIT_HASHES.json`, `01_CODE_CHANGE_LOG.md` |
+| 02 | `02_CONTRAST_BEFORE_AFTER.md`, `02_A11Y_*_MATRIX.json` |
+| 03 | `03_SCREENSHOTS_MANIFEST.md` |
+| 04–06 | `04_LOAD_PG_MEDIUM_LARGE.json`, `05_LOAD_OBSERVABILITY_NOTES.md`, `06_LOAD_SUMMARY.json` |
+| 07 | `07_QUALITY_GATES.txt` |
+| 08 | `08_FUNCTIONAL_EVIDENCE_RECONCILIATION.md` |
+| 09 | `09_OWNER_DECISION_REGISTER.md` |
+| 10 | `10_AI_B2_REMAINING_WORK.md` |
+| 11 | `11_REGRESSION_ATTESTATION.md` |
+| 12 | `12_ACCESSIBILITY_CLOSURE.md` |
+| 13 | `13_ROLLBACK_NOTES.md` |
+| 22 | `22_SCORECARD.json` |
+| 23 | `23_FINAL_ACCEPTANCE_REPORT_AR.md` |
+| — | `screenshots/`, `rollback/`, `13_REVIEW_BUNDLE.zip` |

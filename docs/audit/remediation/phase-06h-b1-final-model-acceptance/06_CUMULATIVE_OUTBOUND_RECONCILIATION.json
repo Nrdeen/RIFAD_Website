@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "006H-B1-FINAL-LEDGER-RECONCILIATION.v1",
+  "reconciledAt": "2026-12-19T11:55:00+03:00",
+  "b1EvaluationProgramCap": 80,
+  "capReset": false,
+  "authoritativeLogged": {
+    "source": "phase-06h-b1-a-smoke-closure/16_FINAL_CUMULATIVE_OUTBOUND_LEDGER.json",
+    "sessionOutbound": 38,
+    "customerOutbound": 25,
+    "adminOutbound": 13,
+    "milestones": { "afterB1": 19, "afterB1A": 21, "afterB1Final": 25, "afterPrimaryContingency": 38 }
+  },
+  "orphanUncertainty": {
+    "event": "2026-12-19 pre-fix contingency run crashed on admin RPD cap before JSON flush",
+    "estimatedUnloggedCalls": { "low": 0, "mid": 6, "high": 6 },
+    "rationale": "Runner threw after ~4 contingency reserves at admin cap 18; primary 2 + up to 4 contingency likely committed in-memory only",
+    "providerCallsNotInLedger": "possible"
+  },
+  "conservativePlanning": {
+    "loggedBaseline": 38,
+    "upperBoundSessionOutbound": 44,
+    "formula": "logged 38 + orphan mid 6",
+    "remainingUnderCapAtUpperBound": 36,
+    "quotaConfidenceForNewRealCalls": "REDUCED — no new real-provider B1 calls recommended without owner reset window",
+    "b2PreVerificationDefensibility": {
+      "verifiedAt": "2026-12-19T12:10:00+03:00",
+      "noNewRealCallsThisCheckpoint": true,
+      "rationale": [
+        "Orphan run capped at 6 unlogged attempts before runner fix; no durable ledger rows",
+        "Authoritative logged 38 reconciled across 05/06/16 in smoke-closure",
+        "Planning assumes 44 until owner reconciles provider dashboard",
+        "B1 cap 80 never reset per owner policy"
+      ],
+      "sharedOperationalPoolSeparate": "450/day tracker independent of B1 session 80"
+    }
+  },
+  "b2ProgramNote": "Separate 450/370/80 operational shared quota applies to production pacing; B1 session cap 80 remains historical eval ledger."
+}

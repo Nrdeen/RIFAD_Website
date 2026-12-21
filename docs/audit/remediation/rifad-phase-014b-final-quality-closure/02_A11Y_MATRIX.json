@@ -1,0 +1,677 @@
+{
+  "phase": "RIFAD-014B",
+  "scannedAt": "2026-12-19T13:33:38.885Z",
+  "methodology": "networkidle + #main-content (same as 014A)",
+  "baseline014aTotal": 48,
+  "totalViolations": 60,
+  "deltaFrom014a": 12,
+  "findings": [
+    {
+      "id": "public-ar-desktop-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 6
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-desktop-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-desktop-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-desktop-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-desktop-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-desktop-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-buyer-ar-desktop-_profile",
+      "surface": "buyer",
+      "route": "/profile",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-seller-ar-desktop-_dashboard_my-listings",
+      "surface": "seller",
+      "route": "/dashboard/my-listings",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-admin-ar-desktop-_admin",
+      "surface": "admin",
+      "route": "/admin",
+      "locale": "ar",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 4
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-ar-mobile-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-buyer-ar-mobile-_profile",
+      "surface": "buyer",
+      "route": "/profile",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-seller-ar-mobile-_dashboard_my-listings",
+      "surface": "seller",
+      "route": "/dashboard/my-listings",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-admin-ar-mobile-_admin",
+      "surface": "admin",
+      "route": "/admin",
+      "locale": "ar",
+      "viewport": "mobile",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 6
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-desktop-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-buyer-en-desktop-_profile",
+      "surface": "buyer",
+      "route": "/profile",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-seller-en-desktop-_dashboard_my-listings",
+      "surface": "seller",
+      "route": "/dashboard/my-listings",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-admin-en-desktop-_admin",
+      "surface": "admin",
+      "route": "/admin",
+      "locale": "en",
+      "viewport": "desktop",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_",
+      "surface": "public",
+      "route": "/",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_listings",
+      "surface": "public",
+      "route": "/listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_login",
+      "surface": "public",
+      "route": "/login",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_register",
+      "surface": "public",
+      "route": "/register",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 1,
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_breeders",
+      "surface": "public",
+      "route": "/breeders",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 4
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "public-en-mobile-_pricing",
+      "surface": "public",
+      "route": "/pricing",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-buyer-en-mobile-_profile",
+      "surface": "buyer",
+      "route": "/profile",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-seller-en-mobile-_dashboard_my-listings",
+      "surface": "seller",
+      "route": "/dashboard/my-listings",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "id": "auth-admin-en-mobile-_admin",
+      "surface": "admin",
+      "route": "/admin",
+      "locale": "en",
+      "viewport": "mobile",
+      "violationCount": 3,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ]
+    }
+  ],
+  "ruleInventory": {
+    "color-contrast": 48,
+    "region": 68,
+    "landmark-unique": 4,
+    "button-name": 4,
+    "label-content-name-mismatch": 8
+  }
+}

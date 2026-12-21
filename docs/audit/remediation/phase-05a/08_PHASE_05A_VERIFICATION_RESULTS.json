@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-17T17:47:11.980Z",
+  "withoutPg": {
+    "exitCode": 0,
+    "tail": "✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (8.0239ms)\nℹ tests 90\nℹ suites 0\nℹ pass 90\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 10912.572\n"
+  },
+  "withPg": {
+    "exitCode": 0,
+    "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-5b1b4e97\\mirbah-pg-isolated.env",
+    "tail": "✔ Nav search overlay uses crisp white header surface and sub-page headers use unified warm surface color (13.7629ms)\nℹ tests 90\nℹ suites 0\nℹ pass 90\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 11505.4545\n"
+  },
+  "note": "Real Gemini NOT TESTED"
+}

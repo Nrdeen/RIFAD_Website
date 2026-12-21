@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:3002/profile",
+  "root": 1,
+  "profileHeading": 1,
+  "mainTextLen": 1918,
+  "note": "Captured via scripts/probe-profile-blank.ts after catalog move + fs.deny fix"
+}

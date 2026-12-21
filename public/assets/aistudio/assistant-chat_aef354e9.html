@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>مساعد مِرباح — تصميم مقترح</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+:root{--g:#4a2c1b;--g2:#633b25;--gd:#2f1a10;--gs:#f5ede3;--gold:#c19a4b;--goldt:#7a5a1c;--golds:#fbf5e6;--line:#eee3d5;--ink:#2a1c14;--mut:#7a695d;--cream:#fbf8f4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 15px/1.7 "IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;display:grid;place-items:center;padding:20px}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{width:410px;max-width:100%;height:min(740px,calc(100vh - 40px));background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(47,26,16,.06),0 24px 60px rgba(47,26,16,.14)}
+.hd{background:#fff;color:var(--g);border-bottom:1px solid var(--line);padding:16px 18px;display:flex;align-items:center;gap:12px;position:relative;flex:none}
+
+.av{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#7a4a2e,var(--gd));display:grid;place-items:center;color:#fff;box-shadow:0 0 0 2px var(--gold),0 0 0 5px rgba(193,154,75,.25);flex:none;position:relative}
+.av .i{width:24px;height:24px}.av .sp{position:absolute;top:-3px;inset-inline-end:-3px;width:15px;height:15px;fill:var(--gold);stroke:none}
+.ttl{flex:1;min-width:0}
+.ttl b{display:block;font-size:16.5px;line-height:1.3;color:var(--g)}
+.st{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mut)}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:#3fcf8e;box-shadow:0 0 0 0 rgba(63,207,142,.6);animation:p 2.2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 7px rgba(63,207,142,0)}100%{box-shadow:0 0 0 0 rgba(63,207,142,0)}}
+@media(prefers-reduced-motion:reduce){.st::before{animation:none}}
+.ib{width:36px;height:36px;border-radius:10px;border:0;background:transparent;display:grid;place-items:center;color:var(--mut)}
+.ib:hover{background:var(--gs);color:var(--g)}
+.ib .i{width:18px;height:18px}
+.sc{flex:1;overflow-y:auto;padding:22px 18px 8px;scroll-behavior:smooth}
+.hero{text-align:center;padding:0 6px 6px}
+.hero .av{width:54px;height:54px;margin:0 auto 12px}.hero .av .i{width:27px;height:27px}.hero .av .sp{width:16px;height:16px}
+.hero h2{margin:0;font-size:23px;line-height:1.4;color:var(--g)}
+.hero p{margin:6px auto 0;color:var(--mut);font-size:14px;max-width:290px}
+.lab{font-size:12.5px;color:var(--mut);font-weight:600;margin:14px 4px 10px}
+.gr{display:flex;flex-direction:column;gap:8px}
+.sg{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px 10px 12px;width:100%;text-align:start;display:flex;flex-direction:row;align-items:center;gap:10px;box-shadow:0 1px 2px rgba(74,44,27,.05);transition:transform .15s,box-shadow .15s,border-color .15s}
+.sg:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 20px rgba(74,44,27,.1)}
+.sg .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--gs);color:var(--g);display:grid;place-items:center}
+.sg .ar{margin-inline-start:auto;color:var(--gold);width:18px;height:18px;transition:transform .15s}.sg:hover .ar{transform:translateX(-3px)}.sg>div:nth-child(2){flex:1;min-width:0}.sg b{font-size:14.5px;line-height:1.4;display:block}.sg span{font-size:12px;color:var(--mut);line-height:1.4;display:block;margin-top:2px;font-weight:400}
+.m{display:flex;gap:10px;margin-bottom:16px;animation:in .25s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.m.u{justify-content:flex-end}
+.m.u .bb{background:var(--g);color:#fff;border-radius:18px 18px 5px 18px;padding:9px 15px;max-width:82%}
+.m.a .av{width:34px;height:34px;box-shadow:0 0 0 1.5px var(--gold);margin-top:2px}.m.a .av .i{width:17px;height:17px}.m.a .av .sp{display:none}
+.m.a .col{flex:1;min-width:0}
+.m.a .bb{background:var(--gs);border:0;border-radius:5px 18px 18px 18px;padding:12px 15px}
+.bb h4{margin:0 0 4px;font-size:15.5px;color:var(--g);line-height:1.5}.bb p{margin:0 0 8px}.bb p:last-child{margin:0}
+.steps{margin:6px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:10px;padding:7px 0;border-top:1px solid #e6d9c8}
+.steps li:first-child{border-top:0}
+.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;background:#fff;color:var(--g);font-size:12.5px;font-weight:700;display:grid;place-items:center;flex:none}
+.stat{background:#fff;border-radius:12px;padding:12px 14px;margin-top:6px}
+.stat small{color:var(--mut);font-size:12px}.stat b{display:block;font-size:22px;color:var(--g);line-height:1.4}
+.demo{display:inline-block;font-size:11.5px;color:var(--goldt);background:var(--golds);border-radius:999px;padding:0 9px;margin-top:8px}
+.act{display:flex;gap:2px;margin-top:6px}
+.act button{width:30px;height:30px;border:0;background:transparent;border-radius:8px;color:var(--mut);display:grid;place-items:center}
+.act button:hover{background:var(--gs);color:var(--g)}.act .i{width:16px;height:16px}
+.fu{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.fu button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 13px;font-size:13px}
+.fu button:hover{border-color:var(--gold);background:var(--golds)}
+.dots{display:inline-flex;gap:4px;padding:4px 2px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:b 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes b{40%{transform:translateY(-5px);opacity:.5}}
+.ft{padding:10px 16px 12px;background:#fff;flex:none}
+.cp{background:#fff;border:1px solid #e3d5c3;border-radius:22px;padding:10px 12px 8px;box-shadow:0 4px 14px rgba(74,44,27,.07);transition:border-color .15s,box-shadow .15s}
+.cp:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px rgba(193,154,75,.2)}
+.cp textarea{width:100%;border:0;outline:0;resize:none;font:inherit;background:transparent;color:var(--ink);height:26px;max-height:100px;padding:0 4px}
+.cp textarea::placeholder{color:#a8998d}
+.tb{display:flex;align-items:center;gap:2px;margin-top:6px}
+.tb button.t{width:34px;height:34px;border:0;background:transparent;border-radius:10px;color:var(--mut);display:grid;place-items:center}
+.tb button.t:hover{background:var(--gs);color:var(--g)}
+.tb .sp1{flex:1}
+.snd{width:38px;height:38px;border-radius:50%;border:0;background:var(--g);color:#fff;display:grid;place-items:center;transition:background .15s,opacity .15s}
+.snd:disabled{background:#e3d8cb;color:#fff;cursor:default}
+.snd:not(:disabled):hover{background:var(--gold)}
+.meta{margin-top:8px;font-size:11.5px;color:var(--mut);text-align:center}.cn{font-size:11.5px;color:var(--mut);margin:0 8px;white-space:nowrap}
+.bar{width:34px;height:4px;border-radius:2px;background:var(--line);overflow:hidden;flex:none}.bar i{display:block;height:100%;background:var(--gold);width:100%;transition:width .3s}
+.gr{flex-direction:row;flex-wrap:wrap}
+.sg{width:auto;padding:8px 16px 8px 14px;border-radius:999px;gap:8px;box-shadow:none}
+.sg .ic{width:auto;height:auto;background:transparent;border-radius:0;color:var(--gold)}
+.sg .ic .i{width:17px;height:17px}
+.sg span,.sg .ar{display:none}
+.sg b{font-size:13.5px;font-weight:600}
+.sg:hover{transform:none;background:var(--golds);box-shadow:none}
+.m.a .bb{font-size:14.5px;line-height:1.85}
+.bb h4{font-size:16px}
+@media(max-width:480px){body{padding:0}.w{height:100vh;border-radius:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="bot" viewBox="0 0 24 24"><path d="M5 6h12a2 2 0 012 2v7a2 2 0 01-2 2h-6l-4 3v-3H5a2 2 0 01-2-2V8a2 2 0 012-2z"/><path d="M8 11.5h.01M11 11.5h.01M14 11.5h.01"/></symbol>
+<symbol id="spk" viewBox="0 0 24 24"><path d="M12 1l2.2 6.8L21 10l-6.8 2.2L12 19l-2.2-6.8L3 10l6.8-2.2z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.1 2.1 0 00-3-3L5 17z"/><path d="M14 7l3 3"/></symbol>
+<symbol id="hist" viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9 9 9 0 00-6.4 2.6L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+<symbol id="exp" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 15l3-4 3 2 5-6"/></symbol>
+<symbol id="cols" viewBox="0 0 24 24"><rect x="4" y="11" width="4" height="9" rx="1"/><rect x="10" y="4" width="4" height="16" rx="1"/><rect x="16" y="14" width="4" height="6" rx="1"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M20 11l-8.5 8.5a5 5 0 01-7-7L13 4a3.5 3.5 0 015 5l-8.5 8.5a2 2 0 01-3-3L14 7"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+<symbol id="sl" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="cp" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="ty" viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-7a2 2 0 012 2v4h6a2 2 0 012 2l-1 6a2 2 0 01-2 2H7"/></symbol>
+<symbol id="rf" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7M20 5v6h-6"/></symbol>
+</defs></svg>
+
+<section class="w" aria-label="مساعد مِرباح">
+ <header class="hd">
+  <div class="av"><svg class="i"><use href="#bot"/></svg><svg class="sp"><use href="#spk"/></svg></div>
+  <div class="ttl"><b>مساعد مِرباح</b><span class="st">متاح لمساعدتك</span></div>
+  <button class="ib" aria-label="المحادثات السابقة"><svg class="i"><use href="#hist"/></svg></button>
+  <button class="ib" id="nw" aria-label="محادثة جديدة"><svg class="i"><use href="#pen"/></svg></button>
+  <button class="ib" aria-label="توسيع"><svg class="i"><use href="#exp"/></svg></button>
+  <button class="ib" aria-label="إغلاق"><svg class="i"><use href="#x"/></svg></button>
+ </header>
+
+ <div class="sc" id="sc">
+  <div class="m a" style="margin-bottom:8px"><div class="av"><svg class="i"><use href="#bot"/></svg></div><div class="col"><div class="bb"><h4>حيّاك الله في مِرباح 👋</h4><p>أنا مساعدك الذكي لأسواق المواشي والسلالات، أجاوبك من بيانات السوق الفعلية.</p><p><b>كيف أقدر أساعدك اليوم؟</b></p></div></div></div>
+  <div id="wel">
+   <div class="lab">ابدأ بسؤال سريع</div>
+   <div class="gr">
+    <button class="sg" data-k="add" data-q="كيف أضيف إعلاني؟"><div class="ic"><svg class="i"><use href="#plus"/></svg></div><div><b>كيف أضيف إعلاني؟</b><span>خطوات النشر</span></div><svg class="i ar"><use href="#arr"/></svg></button>
+    <button class="sg" data-k="price" data-q="أسعار السوق اليوم"><div class="ic"><svg class="i"><use href="#chart"/></svg></div><div><b>أسعار السوق اليوم</b><span>متوسط الأسعار</span></div><svg class="i ar"><use href="#arr"/></svg></button>
+    <button class="sg" data-k="cmp" data-q="مقارنة السلالات"><div class="ic"><svg class="i"><use href="#cols"/></svg></div><div><b>مقارنة السلالات</b><span>الأوزان والأسعار</span></div><svg class="i ar"><use href="#arr"/></svg></button>
+    <button class="sg" data-k="nm" data-q="إعلانات النعيمي"><div class="ic"><svg class="i"><use href="#tag"/></svg></div><div><b>إعلانات النعيمي</b><span>أحدث العروض</span></div><svg class="i ar"><use href="#arr"/></svg></button>
+   </div>
+  </div>
+  <div id="msgs"></div>
+ </div>
+
+ <footer class="ft">
+  <div class="cp">
+   <textarea id="in" rows="1" placeholder="اكتب سؤالك هنا..." aria-label="اكتب سؤالك"></textarea>
+   <div class="tb">
+    <button class="t" aria-label="إرفاق ملف"><svg class="i"><use href="#clip"/></svg></button>
+    <button class="t" aria-label="إدخال صوتي"><svg class="i"><use href="#mic"/></svg></button>
+    <button class="t" aria-label="الإعدادات"><svg class="i"><use href="#sl"/></svg></button>
+    <span class="sp1"></span>
+    <span class="bar" aria-hidden="true"><i id="pb"></i></span><span class="cn" id="cnt">20 / 20 رسالة</span>
+    <button class="snd" id="snd" disabled aria-label="إرسال"><svg class="i"><use href="#up"/></svg></button>
+   </div>
+  </div>
+  <div class="meta">قد يخطئ المساعد، تحقق من المعلومات المهمة.</div>
+ </footer>
+</section>
+
+<script>
+var left=20,msgs=document.getElementById('msgs'),sc=document.getElementById('sc'),inp=document.getElementById('in'),snd=document.getElementById('snd'),wel=document.getElementById('wel');
+var BOT='<div class="av"><svg class="i"><use href="#bot"/></svg></div>';
+var ACT='<div class="act"><button aria-label="نسخ"><svg class="i"><use href="#cp"/></svg></button><button aria-label="مفيد"><svg class="i"><use href="#ty"/></svg></button><button aria-label="غير مفيد"><svg class="i" style="transform:rotate(180deg)"><use href="#ty"/></svg></button><button aria-label="إعادة"><svg class="i"><use href="#rf"/></svg></button></div>';
+var R={
+add:{h:'<p>نشر إعلانك يأخذ دقائق قليلة:</p><ol class="steps"><li>سجّل دخولك إلى حسابك</li><li>اضغط «أضف إعلان»</li><li>اختر الفصيلة والسلالة والعمر والعدد</li><li>أضف صوراً واضحة وحدّد السعر أو افتح السوم</li><li>راجع البيانات ثم انشر</li></ol>',f:['كيف أوثّق حسابي؟','ما أفضل صور للإعلان؟']},
+price:{h:'<p>ملخص تجريبي لمتوسط السعر حسب السلالة:</p><div class="stat"><small>نعيمي · ذبائح · للرأس</small><b>— ر.س</b></div><span class="demo">مثال للتصميم، تُملأ من بيانات السوق</span>',f:['قارن بالأسبوع الماضي','أسعار النجدي']},
+cmp:{h:'<p>أي سلالتين تريد مقارنتهما؟ اختر من الاقتراحات أو اكتبهما لي.</p>',f:['نعيمي مقابل نجدي','نعيمي مقابل حري']},
+nm:{h:'<p>سأعرض لك أحدث إعلانات النعيمي الموثّقة، ويمكنك تصفية النتائج حسب المدينة والعمر.</p>',f:['في الرياض فقط','أقل من 8 أشهر']}
+};
+function add(cls,html){var d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;msgs.appendChild(d);sc.scrollTop=sc.scrollHeight;return d}
+function user(t){var s=document.createElement('span');s.textContent=t;add('u','<div class="bb">'+s.innerHTML+'</div>');}
+function use(){left=Math.max(0,left-1);document.getElementById('cnt').textContent=left+' / 20 رسالة';document.getElementById('pb').style.width=(left/20*100)+'%'}
+function reply(k){
+ var t=add('a',BOT+'<div class="col"><div class="bb"><span class="dots"><i></i><i></i><i></i></span></div></div>');
+ setTimeout(function(){
+  var r=R[k]||{h:'<p>هذا رد تجريبي لمعاينة شكل الإجابة. ستظهر هنا إجابة المساعد الحقيقية.</p>',f:['اشرح أكثر']};
+  t.querySelector('.col').innerHTML='<div class="bb">'+r.h+'</div>'+ACT+'<div class="fu">'+r.f.map(function(x){return '<button>'+x+'</button>'}).join('')+'</div>';
+  t.querySelectorAll('.fu button').forEach(function(b){b.addEventListener('click',function(){send(b.textContent,'x')})});
+  sc.scrollTop=sc.scrollHeight},1100);
+}
+function send(q,k){if(!q||left<1)return;wel.style.display='none';user(q);use();reply(k);}
+document.querySelectorAll('.sg').forEach(function(b){b.addEventListener('click',function(){send(b.dataset.q,b.dataset.k)})});
+inp.addEventListener('input',function(){snd.disabled=!inp.value.trim();inp.style.height='26px';inp.style.height=Math.min(inp.scrollHeight,100)+'px'});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();go()}});
+function go(){var v=inp.value.trim();if(!v)return;inp.value='';snd.disabled=true;inp.style.height='26px';send(v,'x')}
+snd.addEventListener('click',go);
+document.getElementById('nw').addEventListener('click',function(){msgs.innerHTML='';wel.style.display='';left=20;use();left=20;document.getElementById('cnt').textContent='20 / 20 رسالة';document.getElementById('pb').style.width='100%';sc.scrollTop=0});
+</script>
+</body>
+</html>

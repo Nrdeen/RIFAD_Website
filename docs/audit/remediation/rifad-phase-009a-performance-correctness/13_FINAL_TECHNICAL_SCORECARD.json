@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "rifad-009a-scorecard.v1",
+  "verdicts": {
+    "visual_freeze": { "verdict": "PASS" },
+    "search_correctness": { "verdict": "PASS", "regressionFixed": true, "proof": "1601-listing API test" },
+    "search_scalability_pg": { "verdict": "PASS", "note": "predicates in DB + fetch limit after match" },
+    "search_scalability_json": { "verdict": "PARTIAL", "note": "O(n) scan correct; M/L not soaked" },
+    "migration_0013": { "verdict": "PASS", "action": "KEEP" },
+    "synthetic_m_l": { "verdict": "PARTIAL", "tierS": "PASS", "tierML": "deferred" },
+    "mixed_load": { "verdict": "PASS", "maxConcurrency": 250, "errors": 0 },
+    "frontend_fcp_lab": { "verdict": "PASS", "note": "009 gap explained; median desktop ~720ms vs misleading 5.1s networkidle" },
+    "bundle_vendor_charts": { "verdict": "PASS", "action": "documented lazy route isolation" },
+    "regression": { "verdict": "PASS", "tests": "204/204" },
+    "b2_integrity": { "verdict": "PASS" },
+    "overall_rifad_009a": { "verdict": "PASS", "residual": "M/L synthetic soak optional follow-up" }
+  }
+}

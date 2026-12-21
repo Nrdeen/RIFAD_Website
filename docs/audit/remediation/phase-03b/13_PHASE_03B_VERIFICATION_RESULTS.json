@@ -1,0 +1,34 @@
+{
+  "ticket": "MIRBAH-004B",
+  "rehearsalRun": {
+    "startedAt": "2026-12-17T15:19:35.325Z",
+    "finishedAt": "2026-12-17T15:20:32.399Z",
+    "steps": [
+      { "step": "drizzle_dry_run", "exitCode": 0 },
+      { "step": "drizzle_apply_fresh", "exitCode": 0 },
+      { "step": "json_migrate_preflight_first_run", "exitCode": 1, "note": "seed fixed later via createSeedData" },
+      { "step": "json_migrate_import_manual_truncate", "exitCode": 0, "note": "post-rehearsal manual" },
+      { "step": "pg_dump", "exitCode": 0, "dumpBytes": 102874 },
+      { "step": "drizzle_apply_through_0006", "exitCode": 1 },
+      { "step": "drizzle_apply_0007_upgrade", "exitCode": 0 },
+      { "step": "pg_restore", "exitCode": 1 },
+      { "step": "npm_test", "exitCode": 0 }
+    ]
+  },
+  "qualityGates": {
+    "typecheck": { "exitCode": 0 },
+    "lint": { "exitCode": 0 },
+    "build": { "exitCode": 0 },
+    "test": { "exitCode": 0, "pass": 42, "fail": 0, "skipped": 0 }
+  },
+  "playwright": {
+    "exitCode": 0,
+    "resultsFile": "screenshots/playwright-phase03b-results.json"
+  },
+  "pg17Preflight": {
+    "service": "Stopped",
+    "psqlInPath": false,
+    "binPath": "C:\\Program Files\\PostgreSQL\\17\\bin"
+  },
+  "phaseVerdict": "PARTIAL"
+}

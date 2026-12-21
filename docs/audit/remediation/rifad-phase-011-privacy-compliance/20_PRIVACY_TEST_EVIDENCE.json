@@ -1,0 +1,11 @@
+{
+  "tests": [
+    "tests/unit/privacy-flags.test.ts",
+    "tests/integration/crawler-privacy.test.ts",
+    "tests/unit/listing-share-url.test.ts"
+  ],
+  "npmTestTotal": 217,
+  "pass": 211,
+  "skipped": 6,
+  "fail": 0
+}

@@ -1,0 +1,7 @@
+{
+  "phase": "06D",
+  "baselineTests": 127,
+  "finalTests": 137,
+  "migration": "0009_admin_report_job_records",
+  "note": "Additive disposable PG17 only"
+}

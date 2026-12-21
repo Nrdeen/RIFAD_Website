@@ -1,0 +1,15 @@
+﻿{
+    "eslint":  0,
+    "testNoPgTail":  "ℹ suites 0 ℹ pass 84 ℹ fail 0 ℹ cancelled 0 ℹ skipped 6 ℹ todo 0 ℹ duration_ms 11899.9323",
+    "build":  0,
+    "run-phase05a-verification.mjs":  0,
+    "run-phase05-verification.mjs":  0,
+    "run-phase06a-verification.mjs":  0,
+    "testPgTail":  "ℹ suites 0 ℹ pass 90 ℹ fail 0 ℹ cancelled 0 ℹ skipped 0 ℹ todo 0 ℹ duration_ms 11220.8161",
+    "testNoPg":  0,
+    "testPg":  0,
+    "run-phase03c-rehearsal.mjs":  0,
+    "typecheck":  0,
+    "run-phase04a-verification.mjs":  0,
+    "run-phase06-verification.mjs":  0
+}

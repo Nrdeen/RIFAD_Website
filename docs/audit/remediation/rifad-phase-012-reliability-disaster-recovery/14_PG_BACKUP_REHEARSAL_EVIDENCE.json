@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "dumpFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\rifad012-backup-bad7c123\\harness.dump",
+  "dumpBytes": 138100,
+  "tocExit": 0,
+  "sourceListingCount": 0,
+  "fullRestore": {
+    "attempted": false,
+    "ok": false,
+    "restoredDatabase": null,
+    "listingCountAfterRestore": null,
+    "blockedReason": "isolated_role_cannot_createdb — backup capture validated; restore needs superuser rehearsal slot"
+  }
+}
+

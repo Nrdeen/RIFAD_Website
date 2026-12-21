@@ -1,0 +1,50 @@
+[
+  {
+    "viewport": 390,
+    "sectionHeight": 582,
+    "rowWidth": 358,
+    "circleWidth": 88,
+    "circleHeight": 88,
+    "headingPx": 28,
+    "titlePx": 17,
+    "countPx": 13,
+    "ctaW": 250,
+    "ctaH": 42
+  },
+  {
+    "viewport": 1280,
+    "sectionHeight": 410,
+    "rowWidth": 1050,
+    "circleWidth": 116,
+    "circleHeight": 116,
+    "headingPx": 32,
+    "titlePx": 19,
+    "countPx": 14,
+    "ctaW": 250,
+    "ctaH": 42
+  },
+  {
+    "viewport": 1440,
+    "sectionHeight": 410,
+    "rowWidth": 1050,
+    "circleWidth": 116,
+    "circleHeight": 116,
+    "headingPx": 32,
+    "titlePx": 19,
+    "countPx": 14,
+    "ctaW": 250,
+    "ctaH": 42
+  },
+  {
+    "viewport": 1920,
+    "sectionHeight": 410,
+    "rowWidth": 1050,
+    "circleWidth": 116,
+    "circleHeight": 116,
+    "headingPx": 32,
+    "titlePx": 19,
+    "countPx": 14,
+    "ctaW": 250,
+    "ctaH": 42
+  }
+]

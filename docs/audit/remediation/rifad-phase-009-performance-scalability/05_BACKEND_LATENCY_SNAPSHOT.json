@@ -1,0 +1,17 @@
+{
+  "health": {
+    "error": "المسار غير موجود",
+    "code": "not_found"
+  },
+  "listingsProbe": {
+    "concurrency": 10,
+    "requests": 20,
+    "durationMs": 118,
+    "ok": 20,
+    "rateLimited": 0,
+    "errors": 0,
+    "p50Ms": 80,
+    "p95Ms": 89
+  },
+  "port": 54251
+}

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-17T17:10:00.000Z",
+  "root": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "verdict": "PASS",
+  "typecheckExit": 0,
+  "lintExit": 0,
+  "buildExit": 0,
+  "npmTestWithoutPg": { "registered": 87, "pass": 81, "skip": 6, "fail": 0, "exitCode": 0 },
+  "npmTestWithPg17": { "registered": 87, "pass": 87, "skip": 0, "fail": 0, "exitCode": 0, "envFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-5b1b4e97\\mirbah-pg-isolated.env" },
+  "scripts": {
+    "run-phase03c-rehearsal.mjs": 0,
+    "run-phase04a-verification.mjs": 0,
+    "run-phase05-verification.mjs": 0,
+    "run-phase05a-verification.mjs": 0
+  },
+  "note": "Baseline captured before Phase 06 remediation edits."
+}

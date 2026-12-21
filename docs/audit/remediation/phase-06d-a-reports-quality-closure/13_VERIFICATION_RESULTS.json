@@ -1,0 +1,15 @@
+{
+  "phase": "06D-A-REPORTS-QUALITY-CLOSURE",
+  "generatedAt": "2026-12-18T19:35:00+03:00",
+  "typecheck": { "exitCode": 0, "note": "npm run lint:typecheck — 9 errors cleared (scripts, tests, reportGenerators, reportService)" },
+  "lint": { "eslintExitCode": 0, "typecheckExitCode": 0 },
+  "build": { "exitCode": 0 },
+  "npmTest": { "pass": 140, "fail": 0, "note": "PG17 + migrations 0008/0009; +3 phase06da tests" },
+  "priorBaseline": { "pass": 137, "phase": "006D" },
+  "npmAuditOmitDev": { "moderate": 6, "high": 2, "xlsxRestored": false, "auditFixForce": false },
+  "dependencies": { "exceljs": "^4.4.0", "pdfkit": "^0.21.0" },
+  "realGeminiTested": false,
+  "phase006EStarted": false,
+  "humanVisualApproval": "pending",
+  "verdict": "PASS"
+}

@@ -1,0 +1,6 @@
+npm test — 2026-12-21 (Europe/Istanbul)
+tests 354 | pass 354 | fail 0 | duration_ms ~52500
+
+Includes:
+- tests/integration/rifad-owner-financial-pg.test.ts (3 PG harness cases)
+- tests/unit/rifad-financial-config.test.ts (featured entitlement)

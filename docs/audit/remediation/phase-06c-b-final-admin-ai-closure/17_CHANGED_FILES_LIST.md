@@ -1,0 +1,3 @@
+# Changed files
+
+`drizzle/0008_*` · `drizzle/meta/_journal.json` · `server/db/schema.ts` · `server/ai/admin/adminPeriodEngine.ts` · `adminConversationsStore.ts` · `adminAnalytics.ts` · `adminBrief.ts` · `adminService.ts` · `adminRoutes.ts` · `admin/types.ts` · `server.ts` · `AdminAiCommandCenterSection.tsx` · `api.ts` · `marketplace.ts` · `tests/integration/phase06cb-admin-closure.test.ts` · `scripts/run-phase06cb-eval-audit.mjs` · `docs/.../phase-06c-b-final-admin-ai-closure/**`

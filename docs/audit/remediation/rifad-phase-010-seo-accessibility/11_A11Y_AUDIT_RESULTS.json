@@ -1,0 +1,12 @@
+{
+  "standard": "WCAG 2.2 AA (target)",
+  "method": "manual code review + existing component patterns",
+  "automatedAxe": false,
+  "findings": [
+    { "id": "A1", "severity": "fixed", "area": "navigation", "note": "Skip link to #main-content" },
+    { "id": "A2", "severity": "fixed", "area": "structure", "note": "main landmark id + tabIndex=-1" },
+    { "id": "A3", "severity": "open", "area": "contrast", "note": "Owner review — see 14" },
+    { "id": "A4", "severity": "open", "area": "icon-buttons", "note": "Some header icons may need aria-label audit" }
+  ],
+  "claim": "Full AA compliance not asserted"
+}

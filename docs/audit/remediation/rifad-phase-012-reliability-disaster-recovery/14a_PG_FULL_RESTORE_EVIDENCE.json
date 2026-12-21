@@ -1,0 +1,43 @@
+{
+  "phase": "RIFAD-012A",
+  "completedAt": "2026-12-19T12:29:53.244Z",
+  "ok": true,
+  "dumpFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\rifad012a-restore-bec7a543\\harness.dump",
+  "dumpBytes": 138100,
+  "tocExit": 0,
+  "restoreTargetDatabase": "mirbah_rifad012a_bec7a543",
+  "adminProvisionedDisposableDb": true,
+  "appRoleGrantedCreatedb": false,
+  "countsSource": {
+    "listings": 0,
+    "users": 0,
+    "messages": 0,
+    "commissions": null,
+    "privacy_requests": null,
+    "ai_conversations": null,
+    "drizzleMigrations": 13
+  },
+  "countsRestored": {
+    "listings": 0,
+    "users": 0,
+    "messages": 0,
+    "commissions": null,
+    "privacy_requests": null,
+    "ai_conversations": null,
+    "drizzleMigrations": 13
+  },
+  "countsMatch": true,
+  "catalogChecks": {
+    "constraintCountRestored": 150,
+    "indexCountRestored": 102
+  },
+  "timings": {
+    "pgDumpMs": 657,
+    "pgRestoreListMs": 44,
+    "createdbMs": 956,
+    "pgRestoreMs": 1481,
+    "dropdbMs": 348
+  },
+  "dropdbExit": 0,
+  "restoreStderr": null
+}

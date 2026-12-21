@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "rifad-010-scorecard.v1",
+  "verdicts": {
+    "visual_freeze": { "verdict": "PASS", "note": "No color/layout redesign; skip-link is focus-only" },
+    "010A_discovery": { "verdict": "PASS" },
+    "metadata_canonical_og": { "verdict": "PASS" },
+    "sitemap_robots": { "verdict": "PARTIAL", "note": "Requires APP_URL for absolute XML" },
+    "crawler_html": { "verdict": "PASS" },
+    "listing_json_ld": { "verdict": "PASS", "note": "No fake ratings" },
+    "hreflang": { "verdict": "PASS", "note": "No fake alternates — documented" },
+    "accessibility_010B": { "verdict": "PARTIAL", "note": "Non-visual fixes; axe not automated" },
+    "m_l_datasets_deferred": { "verdict": "DEFERRED" },
+    "full_mixed_load_deferred": { "verdict": "DEFERRED" },
+    "regression": { "verdict": "PASS", "tests": "215/215" },
+    "b2_integrity": { "verdict": "PASS" },
+    "overall_rifad_010": { "verdict": "PASS", "residual": "APP_URL for sitemap; owner visual a11y list" }
+  }
+}

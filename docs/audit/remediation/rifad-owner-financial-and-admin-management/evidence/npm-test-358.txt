@@ -1,0 +1,6 @@
+npm test — 2026-12-21 final closure (Europe/Istanbul)
+tests 358 | pass 358 | fail 0
+
+New:
+- tests/integration/rifad-seller-reports-entitlement.test.ts (3)
+- tests/unit subscription analytics entitlements (archived plan)

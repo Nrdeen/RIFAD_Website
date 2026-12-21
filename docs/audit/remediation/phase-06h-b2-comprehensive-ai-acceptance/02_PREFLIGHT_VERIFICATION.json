@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-12-20T08:50:09.654Z",
+  "keyPresent": true,
+  "models": {
+    "AI_MODEL": "gemini-3.5-flash-lite",
+    "AI_ADMIN_MODEL": "gemini-3.5-flash-lite"
+  },
+  "AI_FREE_TIER_SHARED_QUOTA": true,
+  "b2Limits": {
+    "maxTotal": 200,
+    "maxPerDay": 50,
+    "minIntervalMsCustomer": 12000,
+    "minIntervalMsAdmin": 30000
+  },
+  "b1LedgerPreserved": {
+    "logged": 38,
+    "upperBound": 44,
+    "cap": 80
+  },
+  "regressionBaseline": "199/199 per kickoff",
+  "blockReason": null,
+  "continuationSegment": true,
+  "b2LedgerAtStart": {
+    "limits": {
+      "maxTotal": 200,
+      "maxPerDay": 50,
+      "minIntervalMsCustomer": 12000,
+      "minIntervalMsAdmin": 30000
+    },
+    "dayKey": "2026-12-20",
+    "dayOutbound": 39,
+    "totalOutbound": 89,
+    "remainingTotal": 111,
+    "remainingToday": 11
+  },
+  "tier2AdminCatalogIds": 215,
+  "tier2AdminPromptRows": 215,
+  "tier2AdminUnmatchedCatalogIds": [],
+  "preflightConnectivitySkipped": true,
+  "modelBoundarySample": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "modelBoundaryVerified": true,
+  "tier3StopReason": null
+}

@@ -1,0 +1,14 @@
+{
+  "phase": "RIFAD-014C",
+  "note": "Baseline at 014C kickoff (3095 dev server) before final remediation pass.",
+  "methodology": "networkidle + #main-content (014A/014B parity)",
+  "baseline014bTotal": 60,
+  "totalViolations": 48,
+  "ruleNodeTotals": {
+    "color-contrast": 70,
+    "region": 56,
+    "landmark-unique": 4,
+    "label-content-name-mismatch": 4
+  },
+  "deltaFrom014b": -12
+}

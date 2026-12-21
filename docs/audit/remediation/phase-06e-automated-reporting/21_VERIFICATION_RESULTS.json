@@ -1,0 +1,16 @@
+{
+  "phase": "06E-AUTOMATED-REPORTING",
+  "generatedAt": "2026-12-18T20:05:00+03:00",
+  "repository": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "verdict": "PASS",
+  "baselinePreserved": { "priorPass": 143, "afterPass": 152, "addedSuite": "phase06e-automated-reporting.test.ts", "addedTests": 9 },
+  "lintTypecheck": { "exitCode": 0 },
+  "build": { "exitCode": 0 },
+  "npmTestPg17": { "pass": 152, "fail": 0, "migration0010Applied": true },
+  "productionAuditOmitDev": { "total": 0 },
+  "schedulerWorkerDefault": { "ADMIN_REPORT_SCHEDULER_ENABLED": "unset/false", "workerEnabled": false },
+  "singleReportEngine": true,
+  "migration": "0010_admin_report_schedule_records",
+  "realGeminiTested": false,
+  "phase006FStarted": false
+}

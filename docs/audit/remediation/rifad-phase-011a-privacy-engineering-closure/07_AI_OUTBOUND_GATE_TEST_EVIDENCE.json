@@ -1,0 +1,14 @@
+{
+  "phase": "RIFAD-011A",
+  "gateModule": "server/privacy/outboundPrivacyGate.ts",
+  "wiredAt": "server/ai/geminiSharedTransport.ts wrapGenerateContent",
+  "tests": [
+    "tests/unit/privacy-011a-outbound-gate.test.ts"
+  ],
+  "behaviors": [
+    { "id": "redact_saudi_mobile", "result": "pass" },
+    { "id": "block_api_key_field", "result": "pass" }
+  ],
+  "liveGemini": false,
+  "note": "Outbound scrub runs before mock/real transport; paid models not invoked in CI."
+}

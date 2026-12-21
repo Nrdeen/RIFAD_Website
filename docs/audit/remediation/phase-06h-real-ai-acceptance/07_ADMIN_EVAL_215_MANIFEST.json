@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "006H-GATE-A.v1",
+  "executed": false,
+  "sourceArtifact": "docs/audit/remediation/phase-06c-b-final-admin-ai-closure/11_CORRECTED_EVALUATION_RESULTS.json",
+  "priorLiveGemini": false,
+  "caseCount": 215,
+  "includes": ["read-only admin tools", "period engine", "confirmation gates"],
+  "gateAAction": "Manifest only; corrected mock/adapter results from 006C-B are not re-labeled as live Gemini"
+}

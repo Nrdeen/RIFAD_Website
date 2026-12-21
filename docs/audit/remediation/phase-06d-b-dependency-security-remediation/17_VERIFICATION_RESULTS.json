@@ -1,0 +1,47 @@
+{
+  "phase": "06D-B-DEPENDENCY-SECURITY-REMEDIATION",
+  "generatedAt": "2026-12-18T19:42:00+03:00",
+  "repository": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "nodeVersion": "v24.24.0",
+  "verdict": "PASS",
+  "productionAuditBefore": {
+    "total": 8,
+    "high": 2,
+    "moderate": 6,
+    "source": "03_PRODUCTION_AUDIT_BEFORE.json"
+  },
+  "productionAuditAfter": {
+    "total": 0,
+    "high": 0,
+    "moderate": 0,
+    "source": "04_PRODUCTION_AUDIT_AFTER.json",
+    "isolatedOmitDevCi": "raw-logs/10_NPM_AUDIT_ISOLATED_PROD.txt"
+  },
+  "fullAuditAfterDevOnly": {
+    "moderate": 4,
+    "note": "drizzle-kit nested esbuild dev-only; out of 006D-B prod scope"
+  },
+  "overridesApplied": {
+    "unzipper": "0.12.5",
+    "uuid": "11.1.1",
+    "glob": "14.0.9",
+    "rimraf": "5.0.10"
+  },
+  "directDepsUnchanged": ["exceljs@4.4.0", "pdfkit@^0.21.0"],
+  "xlsxPackageRestored": false,
+  "npmTestPg17": { "pass": 143, "fail": 0, "baselineBefore": 140, "addedSuite": "phase06db-dependency-security.test.ts" },
+  "lintTypecheck": { "exitCode": 0 },
+  "eslint": { "errors": 0, "warnings": 11, "preExistingScriptWarnings": true },
+  "build": { "exitCode": 0 },
+  "playwright": { "total": 24, "pass": 24, "fail": 0 },
+  "xlsxRegression": {
+    "matrixSamples": 16,
+    "logicalChecksumMatch": true,
+    "financialParser1100Sar": true,
+    "binaryShaChangedExpected": true,
+    "reason": "ZIP internal metadata (uuid) after override"
+  },
+  "realGeminiTested": false,
+  "phase006EStarted": false,
+  "visualApprovalPending": true
+}

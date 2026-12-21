@@ -1,0 +1,17 @@
+{
+  "phase": "RIFAD-015A-performance-closure",
+  "pgLoad": {
+    "verdict": "PASS",
+    "medium": { "listings": 25000, "maxConcurrency": 250, "peakSuccessRatePct": 94.78, "unexpectedErrors": 0 },
+    "large": { "listings": 50000, "maxConcurrency": 250, "unexpectedErrors": 0 },
+    "evidence": "04_LOAD_PG_MEDIUM_LARGE.json"
+  },
+  "tests": { "pass": 269, "fail": 0, "verdict": "PASS" },
+  "limitations": [
+    "Disposable PG17 local pod — not production cluster",
+    "admin_commissions returns 403 for super_admin without finance permission (expected_auth)",
+    "No pg_stat_statements capture",
+    "Single app process per tier (no horizontal scale)"
+  ],
+  "priorPartialVerdict": "rifad-phase-015a-final-engineering-closure/06_LOAD_SUMMARY.json — harness defect, not app regression"
+}

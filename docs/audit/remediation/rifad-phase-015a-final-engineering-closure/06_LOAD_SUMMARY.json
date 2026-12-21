@@ -1,0 +1,9 @@
+{
+  "file": "04_LOAD_PG_MEDIUM_LARGE.json",
+  "tierIds": [
+    "medium",
+    "large"
+  ],
+  "verdict": "SUPERSEDED",
+  "notes": "Harness defect — see rifad-phase-015a-performance-closure/ (PASS, 0 unexpected errors)"
+}

@@ -1,0 +1,36 @@
+{
+  "phase": "RIFAD-013A",
+  "verdict": "PASS_MVP",
+  "repoRoot": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "timestampLocal": "2026-12-19T14:36:00+03:00",
+  "storageBackend": "json",
+  "appPort": 3002,
+  "migration": "drizzle/0015_users_username.sql",
+  "backups": {
+    "preKhaledAdmin": "data/backups/store.pre-khaled-admin-20261219-143430.json",
+    "preCliCreate": "data/backups/store.pre-cli-2026-12-19T11-34-58-796Z-4752.json",
+    "preCliSetPassword": "data/backups/store.pre-cli-2026-12-19T11-35-48-995Z-19536.json"
+  },
+  "provisionedAdmin": {
+    "username": "khaled.admin",
+    "userId": "usr_4ddd425b",
+    "displayName": "خالد",
+    "phone": null
+  },
+  "login": {
+    "url": "http://127.0.0.1:3002/admin",
+    "api": "POST /api/v1/auth/login",
+    "identifierKind": "username",
+    "httpStatus": 200,
+    "role": "admin",
+    "usernameInResponse": "khaled.admin"
+  },
+  "tests": {
+    "lintTypecheck": "pass",
+    "usernameAuthUnit": { "pass": 5, "fail": 0 },
+    "authUsernameLoginIntegration": { "pass": 1, "fail": 0 },
+    "authRegressionSubset": { "pass": 8, "fail": 0 },
+    "totalReported": { "pass": 14, "fail": 0 }
+  },
+  "operatorNote": "Run set-password interactively for khaled.admin; agent used ADMIN_PASSWORD for provision/verify only."
+}

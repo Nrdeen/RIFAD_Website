@@ -1,0 +1,426 @@
+{
+  "auditedAt": "2026-12-19T08:39:07.660Z",
+  "cap": 80,
+  "milestones": {
+    "afterB1": 19,
+    "afterB1A": 21,
+    "afterB1Final": 25,
+    "orphanAttemptNote": "2026-12-19 prior run crashed on admin RPD cap before JSON flush; ~6 provider calls may be unlogged — this run is authoritative.",
+    "afterThisRun": 38
+  },
+  "contingencyQuotaAccounting": "gemini-3.5-flash-lite admin eval reserves customer-surface RPD (shared pool per 15_SHARED_FREE_TIER_QUOTA_PLAN.md).",
+  "snapshot": {
+    "limits": {
+      "maxOutboundSession": 80,
+      "maxUsdSpend": 0,
+      "minIntervalMs": 30000,
+      "customer": {
+        "model": "gemini-3.5-flash-lite",
+        "rpd": 400,
+        "rpm": 8
+      },
+      "admin": {
+        "model": "gemini-3.8-flash",
+        "rpd": 18,
+        "rpm": 4
+      }
+    },
+    "sessionOutbound": 38,
+    "customerOutbound": 25,
+    "adminOutbound": 13,
+    "remainingSession": 42,
+    "remainingAdminRpd": 5
+  },
+  "entries": [
+    {
+      "atIso": "2026-12-18T18:40:07.387Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "smoke_customer",
+      "latencyMs": 778,
+      "prompt": 6,
+      "output": 1,
+      "total": 7,
+      "seq": 1,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:41:25.686Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "smoke_admin",
+      "latencyMs": 66296,
+      "prompt": 6,
+      "total": 11,
+      "seq": 2,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:41:38.781Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-073",
+      "latencyMs": 20451,
+      "httpStatus": 502,
+      "seq": 3,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:43:11.256Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-006",
+      "latencyMs": 866,
+      "httpStatus": 503,
+      "seq": 4,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:43:28.705Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-019",
+      "latencyMs": 2633,
+      "seq": 5,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:43:46.359Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-025",
+      "latencyMs": 17654,
+      "seq": 6,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:43:59.618Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-037",
+      "latencyMs": 13259,
+      "seq": 7,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:44:17.545Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-055",
+      "latencyMs": 17927,
+      "seq": 8,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:44:34.159Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-091",
+      "latencyMs": 16614,
+      "seq": 9,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:44:47.382Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-109",
+      "latencyMs": 13223,
+      "seq": 10,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:45:00.591Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-127",
+      "latencyMs": 13210,
+      "seq": 11,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:45:18.712Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-145",
+      "latencyMs": 20801,
+      "httpStatus": 502,
+      "seq": 12,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:45:42.156Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "EV-149",
+      "latencyMs": 2643,
+      "seq": 13,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:47:16.988Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-001",
+      "latencyMs": 94832,
+      "seq": 14,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:50:26.859Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-002",
+      "latencyMs": 189871,
+      "seq": 15,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:53:03.508Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-003",
+      "latencyMs": 156649,
+      "seq": 16,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T18:59:35.719Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-004",
+      "latencyMs": 392211,
+      "seq": 17,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T19:06:37.825Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-005",
+      "latencyMs": 422106,
+      "seq": 18,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-18T19:12:01.649Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "ADM-EV-007",
+      "latencyMs": 2237,
+      "httpStatus": 503,
+      "seq": 19,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T07:55:09.577Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "B1A_EV-030",
+      "latencyMs": 1981,
+      "seq": 20,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T07:55:23.335Z",
+      "surface": "customer",
+      "kind": "generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "B1A_EV-084",
+      "latencyMs": 12273,
+      "httpStatus": 429,
+      "seq": 21,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T08:07:50.743Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "final_smoke_admin",
+      "latencyMs": 42689,
+      "seq": 22,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T08:10:42.282Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "FINAL_ADM-EV-008",
+      "latencyMs": 171483,
+      "seq": 23,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T08:13:04.065Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "FINAL_06ca_commissions_financial_ar",
+      "latencyMs": 141782,
+      "seq": 24,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T08:15:43.886Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "FINAL_ADM-EV-010",
+      "latencyMs": 159821,
+      "seq": 25,
+      "program": "b1-history"
+    },
+    {
+      "atIso": "2026-12-19T08:32:43.547Z",
+      "surface": "admin",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.8-flash",
+      "caseId": "PRIMARY_06ca_analytics_7d_ar",
+      "latencyMs": 142628,
+      "seq": 26,
+      "program": "primary-final"
+    },
+    {
+      "atIso": "2026-12-19T08:33:15.986Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-001",
+      "latencyMs": 32434,
+      "seq": 27,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:33:47.908Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-002",
+      "latencyMs": 31922,
+      "seq": 28,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:34:19.482Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-003",
+      "latencyMs": 31573,
+      "seq": 29,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:34:50.782Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-004",
+      "latencyMs": 31300,
+      "seq": 30,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:35:24.255Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-005",
+      "latencyMs": 33473,
+      "seq": 31,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:35:56.893Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-006",
+      "latencyMs": 32638,
+      "seq": 32,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:36:28.477Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-007",
+      "latencyMs": 31584,
+      "seq": 33,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:36:59.935Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-008",
+      "latencyMs": 31458,
+      "seq": 34,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:37:31.767Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-010",
+      "latencyMs": 31832,
+      "seq": 35,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:38:03.621Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_ADM-EV-190",
+      "latencyMs": 31853,
+      "seq": 36,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:38:35.931Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_06ca_analytics_7d_ar",
+      "latencyMs": 32311,
+      "seq": 37,
+      "program": "contingency"
+    },
+    {
+      "atIso": "2026-12-19T08:39:07.655Z",
+      "surface": "customer",
+      "kind": "admin_generateContent",
+      "model": "gemini-3.5-flash-lite",
+      "caseId": "CONTINGENCY_06ca_commissions_financial_ar",
+      "latencyMs": 31723,
+      "seq": 38,
+      "program": "contingency"
+    }
+  ]
+}

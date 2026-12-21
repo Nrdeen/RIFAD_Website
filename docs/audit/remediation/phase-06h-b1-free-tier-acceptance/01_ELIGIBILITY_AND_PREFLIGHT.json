@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-18T18:40:06.604Z",
+  "keyPresent": true,
+  "envInjection": "MIRBAH_B1_ENV_FILE",
+  "repoEnvFileEdited": false,
+  "modelsDeclared": {
+    "customer": "gemini-3.5-flash-lite",
+    "admin": "gemini-3.8-flash"
+  },
+  "publicCatalogCheck": "gemini-3.5-flash-lite and gemini-3.8-flash listed on ai.google.dev (2026-12-18 fetch)",
+  "sdkVersion": "^2.4.0",
+  "connectivity": {
+    "customer": {
+      "ok": true,
+      "text": "OK",
+      "status": 200
+    },
+    "admin": {
+      "ok": true,
+      "text": "[empty-body]",
+      "status": 200
+    }
+  },
+  "freeTierBillingConfirmed": true,
+  "blockReason": "Owner attestation: free-tier project key; API did not return billing-forbidden on minimal smoke."
+}

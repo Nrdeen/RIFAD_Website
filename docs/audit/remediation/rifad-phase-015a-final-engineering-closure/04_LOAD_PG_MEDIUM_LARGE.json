@@ -1,0 +1,158 @@
+{
+  "phase": "RIFAD-015A",
+  "scannedAt": "2026-12-19T17:23:11.796Z",
+  "backend": "postgres-disposable",
+  "pgEnvFile": "C:\\Users\\nrdan\\AppData\\Local\\Temp\\mirbah-pg17-a6c7f85c\\mirbah-pg-isolated.env",
+  "host": {
+    "cpus": 8,
+    "memMb": 16124,
+    "loadavg": [
+      0,
+      0,
+      0
+    ]
+  },
+  "tiers": [
+    {
+      "id": "medium",
+      "syntheticUsers": 5000,
+      "syntheticListings": 25000,
+      "pgBulkInserted": 25000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 200,
+          "errors": 108,
+          "errorRate": 54,
+          "throughputRps": 60.83,
+          "p50Ms": 27,
+          "p95Ms": 546,
+          "p99Ms": 908
+        },
+        {
+          "concurrency": 25,
+          "requests": 500,
+          "errors": 283,
+          "errorRate": 56.6,
+          "throughputRps": 85.95,
+          "p50Ms": 45,
+          "p95Ms": 822,
+          "p99Ms": 903
+        },
+        {
+          "concurrency": 50,
+          "requests": 1000,
+          "errors": 521,
+          "errorRate": 52.1,
+          "throughputRps": 82.92,
+          "p50Ms": 125,
+          "p95Ms": 1457,
+          "p99Ms": 1577
+        },
+        {
+          "concurrency": 100,
+          "requests": 2000,
+          "errors": 1044,
+          "errorRate": 52.2,
+          "throughputRps": 81.26,
+          "p50Ms": 113,
+          "p95Ms": 2767,
+          "p99Ms": 2962
+        },
+        {
+          "concurrency": 150,
+          "requests": 3000,
+          "errors": 1548,
+          "errorRate": 51.6,
+          "throughputRps": 77.56,
+          "p50Ms": 146,
+          "p95Ms": 4154,
+          "p99Ms": 4331
+        },
+        {
+          "concurrency": 250,
+          "requests": 5000,
+          "errors": 2632,
+          "errorRate": 52.64,
+          "throughputRps": 74.03,
+          "p50Ms": 236,
+          "p95Ms": 7578,
+          "p99Ms": 7961
+        }
+      ],
+      "poolNote": "default pg pool; disposable cluster only"
+    },
+    {
+      "id": "large",
+      "syntheticUsers": 10000,
+      "syntheticListings": 50000,
+      "pgBulkInserted": 50000,
+      "runs": [
+        {
+          "concurrency": 10,
+          "requests": 200,
+          "errors": 93,
+          "errorRate": 46.5,
+          "throughputRps": 35.2,
+          "p50Ms": 16,
+          "p95Ms": 893,
+          "p99Ms": 1222
+        },
+        {
+          "concurrency": 25,
+          "requests": 500,
+          "errors": 263,
+          "errorRate": 52.6,
+          "throughputRps": 43.92,
+          "p50Ms": 37,
+          "p95Ms": 1563,
+          "p99Ms": 1777
+        },
+        {
+          "concurrency": 50,
+          "requests": 1000,
+          "errors": 519,
+          "errorRate": 51.9,
+          "throughputRps": 44.32,
+          "p50Ms": 77,
+          "p95Ms": 2798,
+          "p99Ms": 3059
+        },
+        {
+          "concurrency": 100,
+          "requests": 2000,
+          "errors": 1027,
+          "errorRate": 51.35,
+          "throughputRps": 43.35,
+          "p50Ms": 136,
+          "p95Ms": 5300,
+          "p99Ms": 5703
+        },
+        {
+          "concurrency": 150,
+          "requests": 3000,
+          "errors": 1569,
+          "errorRate": 52.3,
+          "throughputRps": 43.38,
+          "p50Ms": 202,
+          "p95Ms": 8040,
+          "p99Ms": 8564
+        },
+        {
+          "concurrency": 250,
+          "requests": 1250,
+          "errors": 678,
+          "errorRate": 54.24,
+          "throughputRps": 42.38,
+          "p50Ms": 333,
+          "p95Ms": 13534,
+          "p99Ms": 14021,
+          "note": "aborted_high_error_rate"
+        }
+      ],
+      "poolNote": "default pg pool; disposable cluster only"
+    }
+  ],
+  "aiCalls": false,
+  "heapDeltaMb": 14
+}

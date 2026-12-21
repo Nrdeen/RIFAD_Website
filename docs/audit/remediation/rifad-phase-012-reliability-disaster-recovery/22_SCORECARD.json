@@ -1,0 +1,22 @@
+{
+  "phase": "RIFAD-012",
+  "verdict": "PASS",
+  "technical": {
+    "reliabilityBaseline": "PASS",
+    "backupInventory": "PASS",
+    "isolatedPgBackupCapture": "PASS",
+    "isolatedPgFullRestore": "PASS",
+    "rifad012aClosure": "PASS",
+    "jsonSnapshotTests": "PASS",
+    "disasterScenariosDoc": "PASS",
+    "workerShutdownLogging": "PASS",
+    "drRunbooks": "PASS"
+  },
+  "restoreBlockerResolvedBy012A": "Superuser provisions disposable DB; app role never granted CREATEDB.",
+  "evidence": [
+    "scripts/rifad-012-pg-backup-rehearsal.mjs output (dumpBytes, tocExit)",
+    "14a_PG_FULL_RESTORE_EVIDENCE.json",
+    "22a_SCORECARD_012A.json",
+    "19_REGRESSION_RESULTS.json"
+  ]
+}
