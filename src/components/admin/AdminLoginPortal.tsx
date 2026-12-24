@@ -1,24 +1,20 @@
-import { useState } from 'react';
-import { ArrowRight, Eye, EyeOff, Loader2, Lock, LogOut, Mail, ShieldAlert } from 'lucide-react';
-import type { User } from '../../types/marketplace';
-import {
-  DEFAULT_PHONE_COUNTRY,
-  normalizeSaudiMobileClient,
-  type CountryCode,
-} from '../../lib/auth-validation';
+import { useCallback, useEffect, useState } from 'react';
+import { ArrowRight, Eye, EyeOff, Loader2, Lock, LogOut, ShieldAlert, User } from 'lucide-react';
+import type { PublicIntegrationsPayload, User as MarketplaceUser } from '../../types/marketplace';
+import { ApiError } from '../../lib/api';
 import { useI18n } from '../../lib/i18n';
-import { classifyLoginIdentifierInput } from '../../lib/login-identifier';
+import { normalizeUsernameClient } from '../../lib/login-identifier';
 import { BrandLogo } from '../BrandLogo';
-import { IntlPhoneField } from '../IntlPhoneField';
+import { TurnstileField } from '../TurnstileField';
 import { userRoleLabel } from './AdminShared';
 
 interface AdminLoginPortalProps {
-  currentUser: User | null;
+  currentUser: MarketplaceUser | null;
+  integrations?: PublicIntegrationsPayload;
   onLogin: (payload: {
-    username?: string;
-    phone?: string;
-    email?: string;
+    username: string;
     password: string;
+    turnstileToken?: string;
   }) => Promise<void>;
   onLogout: () => Promise<void>;
   onBackToMarketplace: () => void;
@@ -30,93 +26,107 @@ const adminLoginFieldCls =
 
 export function AdminLoginPortal({
   currentUser,
+  integrations: integrationsFromBootstrap,
   onLogin,
   onLogout,
   onBackToMarketplace,
   onOpenUserAccount,
 }: AdminLoginPortalProps) {
   const { isEn, dir } = useI18n();
-  const [loginViaEmail, setLoginViaEmail] = useState(false);
-  const [phoneCountry, setPhoneCountry] = useState<CountryCode>(DEFAULT_PHONE_COUNTRY);
-  const [phone, setPhone] = useState('');
-  const [emailOrUsername, setEmailOrUsername] = useState('');
+  const [integrations, setIntegrations] = useState<PublicIntegrationsPayload | undefined>(
+    integrationsFromBootstrap
+  );
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
+
+  useEffect(() => {
+    setIntegrations(integrationsFromBootstrap);
+  }, [integrationsFromBootstrap]);
+
+  useEffect(() => {
+    if (integrations?.turnstile?.siteKey) return;
+    let cancelled = false;
+    fetch('/api/v1/integrations/public', { credentials: 'include', headers: { Accept: 'application/json' } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((payload) => {
+        if (!cancelled && payload) setIntegrations(payload as PublicIntegrationsPayload);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [integrations?.turnstile?.siteKey]);
+
+  const turnstileCfg = integrations?.turnstile;
+  const showTurnstile = Boolean(turnstileCfg?.enabled && turnstileCfg?.siteKey);
+  const turnstileRequired = Boolean(showTurnstile && turnstileCfg?.enforceOnAuth);
+  const turnstileSiteKey = turnstileCfg?.siteKey || '';
+
+  const resetTurnstile = useCallback(() => {
+    setTurnstileToken(null);
+    setTurnstileResetKey((k) => k + 1);
+  }, []);
+
+  const onTurnstileToken = useCallback((token: string) => {
+    setTurnstileToken(token);
+  }, []);
+
+  const genericLoginError = isEn
+    ? 'Invalid username or password.'
+    : 'اسم المستخدم أو كلمة المرور غير صحيحة';
+
+  const failWithTurnstileRetry = (err: unknown, fallback: string) => {
+    if (err instanceof ApiError && err.code === 'turnstile_failed') {
+      resetTurnstile();
+      setError(
+        err.message ||
+          (isEn ? 'Security verification failed. Please try again.' : 'فشل التحقق الأمني. أعد المحاولة.')
+      );
+      return;
+    }
+    setError(
+      err instanceof ApiError
+        ? err.message
+        : (err as { message?: string })?.message || fallback
+    );
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (busy) return;
     setError('');
 
-    if (loginViaEmail) {
-      const rawId = emailOrUsername.trim();
-      if (!rawId) {
-        setError(
-          isEn
-            ? 'Enter your email address or username.'
-            : 'أدخل البريد الإلكتروني أو اسم المستخدم'
-        );
-        return;
-      }
-      if (!password) {
-        setError(isEn ? 'Enter your password.' : 'أدخل كلمة المرور');
-        return;
-      }
-      const classified = classifyLoginIdentifierInput(rawId);
-      if (!classified.ok) {
-        setError(classified.message);
-        return;
-      }
-      setBusy(true);
-      try {
-        const payload =
-          classified.kind === 'email'
-            ? { email: classified.value, password }
-            : classified.kind === 'phone'
-              ? { phone: classified.value, password }
-              : { username: classified.value, password };
-        await onLogin(payload);
-        setPassword('');
-      } catch (err: any) {
-        setError(
-          err?.message ||
-            (isEn
-              ? 'Invalid credentials or insufficient admin permissions.'
-              : 'بيانات الدخول غير صحيحة أو لا تملك صلاحية الوصول')
-        );
-      } finally {
-        setBusy(false);
-      }
-      return;
-    }
-
-    const cleanedPhone = normalizeSaudiMobileClient(phone, phoneCountry);
-    if (!cleanedPhone) {
-      setError(
-        isEn
-          ? 'Enter a valid mobile number with the correct country code.'
-          : 'أدخل رقم جوال صحيحاً مع رمز الدولة المناسب'
-      );
+    const normalizedUsername = normalizeUsernameClient(username);
+    if (!normalizedUsername) {
+      setError(isEn ? 'Enter a valid admin username.' : 'أدخل اسم مستخدم صالحاً');
       return;
     }
     if (!password) {
       setError(isEn ? 'Enter your password.' : 'أدخل كلمة المرور');
       return;
     }
+    if (turnstileRequired && !turnstileToken) {
+      setError(
+        isEn
+          ? 'Complete the security check before signing in.'
+          : 'أكمل التحقق الأمني قبل تسجيل الدخول.'
+      );
+      return;
+    }
 
     setBusy(true);
     try {
-      await onLogin({ phone: cleanedPhone, password });
+      const ts = turnstileToken || undefined;
+      await onLogin({ username: normalizedUsername, password, turnstileToken: ts });
       setPassword('');
-    } catch (err: any) {
-      setError(
-        err?.message ||
-          (isEn
-            ? 'Invalid credentials or insufficient admin permissions.'
-            : 'بيانات الدخول غير صحيحة أو لا تملك صلاحية الوصول')
-      );
+      resetTurnstile();
+    } catch (err: unknown) {
+      failWithTurnstileRetry(err, genericLoginError);
     } finally {
       setBusy(false);
     }
@@ -126,42 +136,40 @@ export function AdminLoginPortal({
     <section
       dir={dir}
       aria-label={isEn ? 'Admin sign in' : 'تسجيل دخول الإدارة'}
-      className="min-h-[100dvh] h-full overflow-y-auto w-full py-6 sm:py-12 px-4 sm:px-6 pb-[calc(2.5rem+env(safe-area-inset-bottom))] md:pb-12 bg-[#F6F1E8] dark:bg-[var(--color-canvas)] text-[var(--color-ink)] flex flex-col items-center justify-center transition-colors"
+      className="min-h-[100dvh] h-full overflow-y-auto w-full py-4 sm:py-12 px-3.5 sm:px-6 pb-[calc(2rem+env(safe-area-inset-bottom))] md:pb-12 bg-[#F6F1E8] dark:bg-[var(--color-canvas)] text-[var(--color-ink)] flex flex-col items-center justify-center transition-colors"
     >
-      <div className="w-full max-w-[464px] space-y-4 my-auto">
+      <div className="w-full max-w-[464px] space-y-3 sm:space-y-4 my-auto">
         <div className="flex items-center justify-between">
           <button
             type="button"
             onClick={onBackToMarketplace}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#6B5A48] dark:text-[var(--color-muted)] hover:text-[#4E3B29] dark:hover:text-[#E6C891] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 min-h-[36px] text-xs sm:text-sm font-semibold text-[#6B5A48] dark:text-[var(--color-muted)] hover:text-[#4E3B29] dark:hover:text-[#E6C891] transition-colors cursor-pointer"
           >
             <ArrowRight size={15} className="ltr:rotate-180" aria-hidden="true" />
             <span>{isEn ? 'Back to home' : 'العودة إلى الرئيسية'}</span>
           </button>
         </div>
 
-        {/* Single-Elevation Clean Global Auth Card — identical to regular login */}
-        <div className="w-full bg-white dark:bg-[var(--color-surface)] rounded-2xl border border-[#DFD4C2] dark:border-[#423222] shadow-[0_14px_38px_-18px_rgba(78,59,41,0.18)] dark:shadow-[0_18px_44px_-16px_rgba(0,0,0,0.52)] p-5 sm:p-8 space-y-5">
-          {/* Clean Balanced Brand Header */}
-          <div className="space-y-2 text-center">
-            <div className="flex justify-center pb-1">
-              <span className="rifad-auth-brand-mark inline-flex w-[min(100%,176px)] max-w-[176px] shrink-0 items-center justify-center">
+        <div className="w-full bg-white dark:bg-[var(--color-surface)] rounded-2xl border border-[#DFD4C2] dark:border-[#423222] shadow-[0_14px_38px_-18px_rgba(78,59,41,0.18)] dark:shadow-[0_18px_44px_-16px_rgba(0,0,0,0.52)] p-4 sm:p-8 space-y-4 sm:space-y-5">
+          <div className="space-y-1.5 sm:space-y-2 text-center">
+            <div className="flex justify-center pb-0.5 sm:pb-1">
+              <span className="rifad-auth-brand-mark inline-flex w-[min(100%,148px)] max-w-[148px] sm:w-[min(100%,176px)] sm:max-w-[176px] shrink-0 items-center justify-center">
                 <BrandLogo
                   variant="auth"
                   surface="auto"
                   loading="eager"
                   decorative={false}
-                  className="h-auto w-full max-h-[46px] object-contain"
+                  className="h-auto w-full max-h-[40px] sm:max-h-[46px] object-contain"
                 />
               </span>
             </div>
-            <h1 className="font-display text-[24px] sm:text-[26px] font-extrabold text-[#4E3B29] dark:text-[var(--color-ink)] tracking-tight leading-snug">
+            <h1 className="font-display text-[21px] sm:text-[26px] font-extrabold text-[#4E3B29] dark:text-[var(--color-ink)] tracking-tight leading-snug">
               {isEn ? 'Admin sign in' : 'تسجيل دخول المشرف'}
             </h1>
-            <p className="text-[13px] sm:text-sm text-[var(--color-muted)] leading-relaxed max-w-[36ch] mx-auto">
+            <p className="text-[12.5px] sm:text-sm text-[var(--color-muted)] leading-relaxed max-w-[36ch] mx-auto">
               {isEn
-                ? 'Enter your authorized mobile number, email, or username to access the admin dashboard'
-                : 'أدخل رقم جوالك أو بريدك الإلكتروني للمتابعة إلى لوحة إدارة رِفاد'}
+                ? 'Enter your administrator username and password to access the Rifad admin dashboard.'
+                : 'أدخل اسم المستخدم وكلمة مرور المشرف للمتابعة إلى لوحة إدارة رِفاد'}
             </p>
           </div>
 
@@ -230,106 +238,36 @@ export function AdminLoginPortal({
                 </p>
               )}
 
-              {/* Unified Segmented Selector — identical to regular login */}
-              <div className="space-y-3">
-                <div
-                  role="tablist"
-                  aria-label={isEn ? 'Sign-in method' : 'طريقة تسجيل الدخول'}
-                  className="grid grid-cols-2 gap-1 p-1 rounded-xl bg-[#FAF7F2] dark:bg-[#2C2117] border border-[var(--color-border)]"
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="admin-portal-username"
+                  className="block text-[12px] font-bold text-[var(--color-ink)]"
                 >
-                  <button
-                    type="button"
-                    role="tab"
-                    aria-selected={!loginViaEmail}
-                    onClick={() => {
-                      if (!loginViaEmail) return;
-                      setLoginViaEmail(false);
-                      setError('');
-                    }}
-                    className={`h-9 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
-                      !loginViaEmail
-                        ? 'bg-white dark:bg-[#3A2B1D] text-[#4E3B29] dark:text-[#F6EFE4] border border-[#E2D6C5] dark:border-[#C79A54]/40 shadow-[0_1px_3px_rgba(78,59,41,0.08)]'
-                        : 'text-[var(--color-muted)] hover:text-[var(--color-ink)] border border-transparent'
-                    }`}
-                  >
-                    {isEn ? 'Mobile number' : 'رقم الجوال'}
-                  </button>
-                  <button
-                    type="button"
-                    role="tab"
-                    aria-selected={loginViaEmail}
-                    onClick={() => {
-                      if (loginViaEmail) return;
-                      setLoginViaEmail(true);
-                      setError('');
-                    }}
-                    className={`h-9 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
-                      loginViaEmail
-                        ? 'bg-white dark:bg-[#3A2B1D] text-[#4E3B29] dark:text-[#F6EFE4] border border-[#E2D6C5] dark:border-[#C79A54]/40 shadow-[0_1px_3px_rgba(78,59,41,0.08)]'
-                        : 'text-[var(--color-muted)] hover:text-[var(--color-ink)] border border-transparent'
-                    }`}
-                  >
-                    {isEn ? 'Email / Username' : 'البريد الإلكتروني'}
-                  </button>
-                </div>
-
-                <div className="space-y-1.5">
-                  <label
-                    htmlFor={loginViaEmail ? 'admin-portal-email' : 'admin-portal-phone'}
-                    className="block text-[12px] font-bold text-[var(--color-ink)]"
-                  >
-                    {loginViaEmail
-                      ? isEn
-                        ? 'Email or username'
-                        : 'البريد الإلكتروني أو اسم المستخدم'
-                      : isEn
-                        ? 'Mobile number'
-                        : 'رقم الجوال'}
-                  </label>
-                  {loginViaEmail ? (
-                    <div
-                      dir="ltr"
-                      className="flex h-12 items-center gap-2.5 px-3.5 rounded-xl border border-[var(--color-border)] bg-white dark:bg-[#1E1711] focus-within:border-[#C79A54] focus-within:ring-2 focus-within:ring-[#C79A54]/20 transition-colors"
-                    >
-                      <Mail
-                        size={15}
-                        className="shrink-0 text-[var(--color-muted)] pointer-events-none"
-                        aria-hidden="true"
-                      />
-                      <input
-                        id="admin-portal-email"
-                        type="text"
-                        dir="ltr"
-                        autoComplete="username"
-                        placeholder="admin@souq.sa"
-                        value={emailOrUsername}
-                        onChange={(e) => setEmailOrUsername(e.target.value)}
-                        required
-                        className="flex-1 min-w-0 h-full bg-transparent text-base sm:text-sm text-[var(--color-ink)] text-left placeholder:text-[var(--color-muted)]/70 focus:outline-none"
-                      />
-                    </div>
-                  ) : (
-                    <>
-                      <IntlPhoneField
-                        id="admin-portal-phone"
-                        value={phone}
-                        onChange={setPhone}
-                        country={phoneCountry}
-                        onCountryChange={setPhoneCountry}
-                        autoComplete="tel"
-                        ariaLabel={isEn ? 'Mobile number' : 'رقم الجوال'}
-                        describedBy="admin-portal-phone-hint"
-                        required
-                      />
-                      <p id="admin-portal-phone-hint" className="sr-only">
-                        {isEn ? 'Enter your admin mobile number' : 'أدخل رقم الجوال المسجل'}
-                      </p>
-                    </>
-                  )}
+                  {isEn ? 'Username' : 'اسم المستخدم'}
+                </label>
+                <div
+                  dir="ltr"
+                  className="flex h-12 items-center gap-2.5 px-3.5 rounded-xl border border-[var(--color-border)] bg-white dark:bg-[#1E1711] focus-within:border-[#C79A54] focus-within:ring-2 focus-within:ring-[#C79A54]/20 transition-colors"
+                >
+                  <User
+                    size={15}
+                    className="shrink-0 text-[var(--color-muted)] pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <input
+                    id="admin-portal-username"
+                    type="text"
+                    dir="ltr"
+                    autoComplete="username"
+                    placeholder={isEn ? 'khaled.admin' : 'khaled.admin'}
+                    value={username}
+                    onChange={(e) => setUsername(e.target.value)}
+                    required
+                    className="flex-1 min-w-0 h-full bg-transparent text-base sm:text-sm text-[var(--color-ink)] text-left placeholder:text-[var(--color-muted)]/70 focus:outline-none"
+                  />
                 </div>
               </div>
 
-              {/* Password Input — identical to regular login */}
               <div>
                 <div className="mb-1.5 flex items-center justify-between gap-2">
                   <label
@@ -349,7 +287,9 @@ export function AdminLoginPortal({
                     id="admin-portal-password"
                     type={showPassword ? 'text' : 'password'}
                     autoComplete="current-password"
-                    placeholder={isEn ? 'Enter your password' : 'أدخل كلمة المرور'}
+                    placeholder={
+                      isEn ? '12+ characters minimum (admin)' : '12 حرفاً على الأقل (مشرف)'
+                    }
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     className={`${adminLoginFieldCls} ps-10 pe-12`}
@@ -367,7 +307,16 @@ export function AdminLoginPortal({
                 </div>
               </div>
 
-              {/* Primary Submit Button — identical to regular login */}
+              {showTurnstile ? (
+                <TurnstileField
+                  siteKey={turnstileSiteKey}
+                  resetKey={turnstileResetKey}
+                  onToken={onTurnstileToken}
+                  onExpire={resetTurnstile}
+                  onError={resetTurnstile}
+                />
+              ) : null}
+
               <button
                 type="submit"
                 disabled={busy}

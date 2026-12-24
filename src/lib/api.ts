@@ -116,6 +116,7 @@ export async function registerWithStatus(payload: {
   email?: string;
   password: string;
   role?: 'buyer' | 'seller';
+  turnstileToken?: string;
 }): Promise<RegisterOutcome> {
   const res = await fetch('/api/v1/auth/register', {
     method: 'POST',
@@ -334,7 +335,14 @@ export const api = {
     }>('/api/v1/me/activity'),
 
   // Authentication
-  login: (payload: { username?: string; phone?: string; email?: string; password: string }) =>
+  login: (payload: {
+    username?: string;
+    phone?: string;
+    email?: string;
+    password: string;
+    turnstileToken?: string;
+    loginContext?: 'admin_portal';
+  }) =>
     apiFetch<{ user: User; csrfToken: string }>('/api/v1/auth/login', {
       method: 'POST',
       body: JSON.stringify(payload),
@@ -346,7 +354,18 @@ export const api = {
     email?: string;
     password: string;
     role?: 'buyer' | 'seller';
+    turnstileToken?: string;
   }) => registerWithStatus(payload),
+  requestPasswordRecovery: (payload: { email: string; turnstileToken?: string }) =>
+    apiFetch<{ ok: boolean; message: string }>('/api/v1/auth/password-recovery/request', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    }),
+  confirmPasswordRecovery: (payload: { token: string; password: string }) =>
+    apiFetch<{ ok: boolean }>('/api/v1/auth/password-recovery/confirm', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    }),
   changePassword: (payload: { currentPassword: string; newPassword: string }) =>
     apiFetch<{
       ok: boolean;
@@ -750,6 +769,7 @@ export const api = {
     preferredReply?: string;
     message: string;
     website?: string;
+    turnstileToken?: string;
   }) =>
     apiFetch<{
       ok: boolean;
@@ -867,9 +887,40 @@ export const api = {
     ),
   getAdminNewsletterActiveRecipientCount: () =>
     apiFetch<{ activeCount: number }>('/api/v1/admin/newsletter/recipients/count'),
+  countAdminNewsletterRecipients: (recipientFilter: Record<string, unknown>) =>
+    apiFetch<{ count: number }>('/api/v1/admin/newsletter/recipients/count', {
+      method: 'POST',
+      body: JSON.stringify({ recipientFilter }),
+    }),
+  duplicateAdminNewsletterCampaign: (id: string) =>
+    apiFetch<{ campaign: Record<string, unknown> }>(
+      `/api/v1/admin/newsletter/campaigns/${encodeURIComponent(id)}/duplicate`,
+      { method: 'POST', body: '{}' }
+    ),
+  sendAdminNewsletterTestEmail: (id: string, testEmail: string) =>
+    apiFetch<{ ok: boolean }>(`/api/v1/admin/newsletter/campaigns/${encodeURIComponent(id)}/test`, {
+      method: 'POST',
+      body: JSON.stringify({ testEmail }),
+    }),
 
   // Admin APIs
   getAdminOverview: () => apiFetch<{ overview: AdminOverviewStats }>('/api/v1/admin/overview'),
+  getAdminMediaStorage: () =>
+    apiFetch<{
+      provider: string;
+      selfHosted: boolean;
+      rootConfigured: boolean;
+      healthy: boolean;
+      usage: { assetCount: number; totalBytes: number; totalBytesLabel: string };
+      limits: {
+        globalMaxBytes: number;
+        perUserMaxBytes: number;
+        diskFreeMinBytes: number;
+        globalMaxLabel: string;
+        perUserMaxLabel: string;
+      };
+      disk: { totalBytes: number; availableBytes: number; totalLabel: string; availableLabel: string } | null;
+    }>('/api/v1/admin/media/storage'),
   getAdminUsers: (params?: {
     q?: string;
     role?: string;

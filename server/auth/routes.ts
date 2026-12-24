@@ -1,4 +1,5 @@
 import crypto from 'node:crypto';
+import path from 'node:path';
 import express from 'express';
 import { RepositoryError } from '../domain/marketplace';
 import {
@@ -32,15 +33,23 @@ import {
   validatePassword,
 } from './phone';
 import { validatePasswordWithPolicy } from './passwordPolicy';
-import { resolveLoginIdentifier } from './username';
+import { resolveAdminPortalLoginIdentifier, resolveLoginIdentifier } from './username';
 import { hashPassword, passwordNeedsRehash, verifyAgainstDummy, verifyPassword } from './password';
 import { REGISTER_ACK_MESSAGE, REGISTER_CONFLICT_HTTP_STATUS } from './registerMessages';
 import { RateLimiter } from './rateLimit';
 import { toSelfUser } from './serialize';
 import type { AdminEnterpriseStore } from '../adminEnterprise/enterpriseStore';
+import type { TurnstileConfig } from '../integrations/config';
+import type { EmailTransport } from '../newsletter/emailTransport';
+import { PasswordRecoveryStore } from './passwordRecoveryStore';
+import { assertTurnstileForAuthAction } from './turnstileGate';
 
 export interface AuthRouterDeps extends AuthDeps {
   enterpriseStore?: AdminEnterpriseStore;
+  turnstileConfig?: TurnstileConfig;
+  transactionalEmail?: EmailTransport | null;
+  passwordRecoveryStore?: PasswordRecoveryStore;
+  appPublicUrl?: string;
   loginPhoneLimiter?: RateLimiter;
   loginIpLimiter?: RateLimiter;
   registerIpLimiter?: RateLimiter;
@@ -201,10 +210,24 @@ export function createAuthRouter(deps: AuthRouterDeps) {
     codeFlowEnabled: Boolean(config.googleClientId && config.googleClientSecret),
   });
 
-  const getFacebookPublicConfig = () => ({
-    enabled: Boolean(config.facebookAppId && config.facebookAppSecret),
-    appId: config.facebookAppId || null,
-  });
+  const getFacebookPublicConfig = () => {
+    const configured = Boolean(config.facebookAppId && config.facebookAppSecret);
+    const enabled = configured && config.facebookAuthPublic;
+    return {
+      enabled,
+      appId: enabled ? config.facebookAppId || null : null,
+      pendingReview: configured && !config.facebookAuthPublic,
+    };
+  };
+
+  const turnstileConfig = deps.turnstileConfig;
+  const transactionalEmail = deps.transactionalEmail ?? null;
+  const passwordRecoveryStore =
+    deps.passwordRecoveryStore ||
+    new PasswordRecoveryStore(
+      path.join(process.env.DATA_DIR || 'data', 'password-recovery-tokens.json')
+    );
+  const appPublicUrl = (deps.appPublicUrl || config.appOrigin || '').replace(/\/+$/, '');
 
   const allowedOriginSet = new Set(config.allowedOrigins);
 
@@ -278,6 +301,12 @@ export function createAuthRouter(deps: AuthRouterDeps) {
   router.post(
     '/register',
     asyncHandler(async (req, res) => {
+      if (turnstileConfig) {
+        const ts = await assertTurnstileForAuthAction(turnstileConfig, req, 'register');
+        if (!ts.ok) {
+          return res.status(ts.status).json({ error: ts.message, code: ts.code });
+        }
+      }
       const ip = req.ip || 'unknown';
       const gate = await registerIpLimiter.consume(`register:ip:${ip}`);
       if (!gate.allowed) return tooMany(res, gate.retryAfterMs);
@@ -367,17 +396,31 @@ export function createAuthRouter(deps: AuthRouterDeps) {
   router.post(
     '/login',
     asyncHandler(async (req, res) => {
+      if (turnstileConfig) {
+        const ts = await assertTurnstileForAuthAction(turnstileConfig, req, 'login');
+        if (!ts.ok) {
+          return res.status(ts.status).json({ error: ts.message, code: ts.code });
+        }
+      }
       const ip = req.ip || 'unknown';
       const password = typeof req.body?.password === 'string' ? req.body.password : '';
       if (!password || password.length > 256) {
         return res.status(400).json({ error: 'أدخل كلمة المرور' });
       }
 
-      const resolved = resolveLoginIdentifier({
-        username: req.body?.username,
-        phone: req.body?.phone,
-        email: req.body?.email,
-      });
+      const adminPortal =
+        req.body?.loginContext === 'admin_portal' || req.body?.adminPortal === true;
+      const resolved = adminPortal
+        ? resolveAdminPortalLoginIdentifier({
+            username: req.body?.username,
+            phone: req.body?.phone,
+            email: req.body?.email,
+          })
+        : resolveLoginIdentifier({
+            username: req.body?.username,
+            phone: req.body?.phone,
+            email: req.body?.email,
+          });
       if (!resolved.ok) {
         return res.status(400).json({ error: resolved.message, code: resolved.code });
       }
@@ -445,6 +488,12 @@ export function createAuthRouter(deps: AuthRouterDeps) {
         return res.status(401).json({ error: genericSuspended });
       }
 
+      if (adminPortal && user.role !== 'admin') {
+        await loginPhoneLimiter.hit(identifierKey);
+        await loginIpLimiter.hit(ipKey);
+        return res.status(401).json({ error: GENERIC_USERNAME_LOGIN_ERROR });
+      }
+
       loginPhoneLimiter.reset(identifierKey);
       if (await passwordNeedsRehash(credential.passwordHash)) {
         await repo.updateCredential(user.id, await hashPassword(password));
@@ -485,7 +534,7 @@ export function createAuthRouter(deps: AuthRouterDeps) {
 
       if (!config.googleClientId) {
         return res.status(503).json({
-          error: 'تسجيل الدخول عبر Google غير مفعّل حالياً على الخادم (يرجى ضبط GOOGLE_CLIENT_ID)',
+          error: 'تسجيل الدخول عبر Google غير متاح حالياً على المنصة.',
           code: 'google_not_configured',
         });
       }
@@ -544,7 +593,7 @@ export function createAuthRouter(deps: AuthRouterDeps) {
     asyncHandler(async (req, res) => {
       if (!config.googleClientId || !config.googleClientSecret) {
         return res.status(503).json({
-          error: 'مسار Google OAuth البديل يتطلب ضبط GOOGLE_CLIENT_ID و GOOGLE_CLIENT_SECRET',
+          error: 'مسار تسجيل الدخول البديل عبر Google غير متاح حالياً.',
           code: 'google_code_flow_disabled',
         });
       }
@@ -864,8 +913,15 @@ export function createAuthRouter(deps: AuthRouterDeps) {
       if (!config.facebookAppId || !config.facebookAppSecret) {
         return res.status(503).json({
           error:
-            'تسجيل الدخول عبر Facebook غير مفعّل حالياً على الخادم (يرجى ضبط FACEBOOK_APP_ID و FACEBOOK_APP_SECRET)',
+            'تسجيل الدخول عبر Facebook غير متاح حالياً على المنصة.',
           code: 'facebook_not_configured',
+        });
+      }
+      if (!config.facebookAuthPublic) {
+        return res.status(503).json({
+          error:
+            'تسجيل الدخول عبر Facebook غير متاح للجمهور حتى اكتمال مراجعة Meta.',
+          code: 'facebook_not_public',
         });
       }
 
@@ -1304,6 +1360,73 @@ export function createAuthRouter(deps: AuthRouterDeps) {
         user: toSelfUser(user, await repo.getUserAuthMeta(user.id)),
         csrfToken: req.auth!.csrfToken,
       });
+    })
+  );
+
+  const PASSWORD_RECOVERY_ACK =
+    'إذا وُجد حساب مرتبط بهذا البريد، ستصلك تعليمات الاستعادة خلال دقائق.';
+
+  router.post(
+    '/password-recovery/request',
+    asyncHandler(async (req, res) => {
+      const ip = req.ip || 'unknown';
+      const gate = await loginIpLimiter.consume(`pwd-recovery:ip:${ip}`);
+      if (!gate.allowed) return tooMany(res, gate.retryAfterMs);
+      if (turnstileConfig) {
+        const ts = await assertTurnstileForAuthAction(turnstileConfig, req, 'password_recovery');
+        if (!ts.ok) {
+          return res.status(ts.status).json({ error: ts.message, code: ts.code });
+        }
+      }
+      const email = normalizeEmail(req.body?.email);
+      if (!email) {
+        return res.status(400).json({ error: 'أدخل بريداً إلكترونياً صالحاً', code: 'invalid_email' });
+      }
+      if (!transactionalEmail) {
+        return res.status(503).json({ code: 'email_unavailable', error: 'خدمة البريد غير متاحة حالياً' });
+      }
+      const user = await repo.findUserByEmail(email);
+      if (user && appPublicUrl) {
+        const { raw } = passwordRecoveryStore.issueToken(user.id, email);
+        const resetUrl = `${appPublicUrl}/login?recoveryToken=${encodeURIComponent(raw)}`;
+        await transactionalEmail.send({
+          to: email,
+          subject: 'استعادة كلمة المرور — رِفاد',
+          html: `<p>اضغط الرابط لإعادة تعيين كلمة المرور (ساعة واحدة):</p><p><a href="${resetUrl}">${resetUrl}</a></p>`,
+          text: `استعادة كلمة المرور: ${resetUrl}`,
+          category: 'transactional_auth',
+        });
+      }
+      res.json({ ok: true, message: PASSWORD_RECOVERY_ACK });
+    })
+  );
+
+  router.post(
+    '/password-recovery/confirm',
+    asyncHandler(async (req, res) => {
+      const ip = req.ip || 'unknown';
+      const gate = await loginIpLimiter.consume(`pwd-recovery-confirm:ip:${ip}`);
+      if (!gate.allowed) return tooMany(res, gate.retryAfterMs);
+      const token = typeof req.body?.token === 'string' ? req.body.token.trim() : '';
+      const newPassword = typeof req.body?.password === 'string' ? req.body.password : '';
+      if (!token || token.length > 256) {
+        return res.status(400).json({ error: 'رمز الاستعادة غير صالح', code: 'invalid_token' });
+      }
+      const row = passwordRecoveryStore.consumeValid(token);
+      if (!row) {
+        return res.status(400).json({ error: 'انتهت صلاحية رابط الاستعادة', code: 'invalid_token' });
+      }
+      const user = await repo.findUserById(row.userId);
+      if (!user) {
+        return res.status(400).json({ error: 'تعذر إكمال الاستعادة', code: 'invalid_token' });
+      }
+      const phone = typeof user.phone === 'string' ? user.phone : undefined;
+      const pwPolicy = user.role === 'admin' ? 'admin' : 'standard';
+      const pwError = validatePasswordWithPolicy(newPassword, { policy: pwPolicy, phone });
+      if (pwError) return res.status(400).json({ error: pwError });
+      await repo.updateCredential(user.id, await hashPassword(newPassword));
+      await repo.revokeAllSessionsForUser(user.id);
+      res.json({ ok: true });
     })
   );
 

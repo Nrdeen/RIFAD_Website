@@ -14,6 +14,11 @@
     "lint:eslint": "eslint \"scripts/**/*.mjs\"",
     "lint:typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "tsx --import ./tests/helpers/register-isolated-pg.ts --test tests/unit/*.test.ts tests/integration/*.test.ts",
+    "db:production-init": "tsx scripts/run-production-init.ts",
+    "db:bootstrap-owner": "tsx scripts/bootstrap-production-owner.ts",
+    "package:production-init": "node scripts/rifad-build-production-init-package.mjs",
+    "package:production-patch-73": "node scripts/rifad-build-production-patch-73.mjs",
+    "package:production-patch-74": "node scripts/rifad-build-production-patch-74.mjs",
     "test:unit": "tsx --test tests/unit/*.test.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },

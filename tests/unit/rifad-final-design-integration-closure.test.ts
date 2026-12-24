@@ -13,7 +13,7 @@ test('final design closure: production api client not replaced by Tasmem4 mock',
   const hash = createHash('sha256').update(api).digest('hex').toUpperCase();
   assert.equal(
     hash,
-    'D90A22B7D81BFF9D18AB964FC32AC9DCDA5CE6FCCD1FFB07962AEE5A5FED1013',
+    'C7DBCBB5668F10E64D3AD14DF38A1D79087566E4B142ECB24EDE8D975B8286EE',
   );
 });
 
@@ -24,22 +24,26 @@ test('final design closure: service worker fail-closed cache policy', () => {
   assert.match(sw, /messages/);
 });
 
-test('final design closure: InnerPageBanner uses full Tasmem4 light artwork', () => {
+test('final design closure: InnerPageBanner uses Rifad-design unified banner artwork', () => {
   const banner = readFileSync(resolve(root, 'src/components/InnerPageBanner.tsx'), 'utf8');
-  assert.ok(banner.includes('/assets/aistudio/image_72b2c0c4.png'));
-  assert.ok(banner.includes('bg-[#FAF6F0]'));
-  assert.ok(banner.includes('object-cover object-left-bottom'));
+  assert.ok(
+    banner.includes('/assets/aistudio/image_9abd823a.png'),
+    'approved design uses unified panoramic banner asset',
+  );
+  assert.ok(banner.includes('UNIFIED_BANNER_HEIGHT_CLASS'));
+  assert.ok(banner.includes('UNIFIED_BANNER_LIGHT_BG'));
   assert.equal(
     banner.includes('357.14%'),
     false,
-    'light banner must not crop silhouettes via inline sprite offsets',
+    'banner must not crop via legacy inline sprite offsets',
   );
 });
 
-test('final design closure: IntlPhoneField 016B ISO trigger', () => {
+test('Rifad-design parity: IntlPhoneField ISO country trigger', () => {
   const phone = readFileSync(resolve(root, 'src/components/IntlPhoneField.tsx'), 'utf8');
-  assert.match(phone, /font-mono.*selected\.code/s);
-  assert.match(phone, /mobile-sheet-enter|Country code/);
+  assert.match(phone, /font-mono[\s\S]*selected\.code/s);
+  assert.match(phone, /data-testid="intl-phone-field"/);
+  assert.match(phone, /rifad-intl-phone/);
 });
 
 test('final design a11y shell: account center avoids nested main landmark', () => {

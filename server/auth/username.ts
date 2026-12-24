@@ -75,6 +75,28 @@ export function resolveLoginIdentifier(body: {
   return { ok: false, code: 'missing_identifier', message: 'أدخل اسم المستخدم أو الجوال أو البريد الإلكتروني' };
 }
 
+/** Admin portal accepts username only (no email/phone channels). */
+export function resolveAdminPortalLoginIdentifier(body: {
+  username?: unknown;
+  phone?: unknown;
+  email?: unknown;
+}): LoginIdentifierResolution {
+  const rawEmail = typeof body.email === 'string' ? body.email.trim() : '';
+  const rawPhone = typeof body.phone === 'string' ? body.phone.trim() : '';
+  if (rawEmail || rawPhone) {
+    return { ok: false, code: 'admin_username_only', message: 'أدخل اسم المستخدم' };
+  }
+  const rawUsername = typeof body.username === 'string' ? body.username.trim() : '';
+  if (!rawUsername) {
+    return { ok: false, code: 'missing_identifier', message: 'أدخل اسم المستخدم' };
+  }
+  const username = normalizeUsername(rawUsername);
+  if (!username) {
+    return { ok: false, code: 'invalid_username', message: 'اسم المستخدم غير صالح' };
+  }
+  return { ok: true, identifier: { kind: 'username', value: username } };
+}
+
 /** Classify a single identifier string from admin UI (no separate username field yet). */
 export function classifyLoginIdentifierInput(rawId: string): LoginIdentifierResolution {
   const trimmed = rawId.trim();

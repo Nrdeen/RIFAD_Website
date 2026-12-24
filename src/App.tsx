@@ -1,8 +1,10 @@
+import { StyledSelect } from './components/StyledSelect';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { SeoRouteHead } from './components/SeoRouteHead';
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpDown,
   Bell,
   Check,
   ChevronDown,
@@ -32,6 +34,7 @@ import { cmsToLegacySiteCustomization } from './lib/cms/legacy';
 import { cmsPreviewParams } from './lib/cms/preview-params';
 import { announcementsByDevice, deviceVisibilityClass, pickList } from './lib/cms/runtime';
 import type { AnnouncementIcon, CmsAnnouncement, CmsHomeSection, HomeBuiltinSection } from './lib/cms/types';
+import { buildHomeShowcaseGridClass } from './lib/home-showcase-grid';
 import { CmsHomeSections, CmsImage, CmsPageNotices, useCmsOverride } from './components/cms/CmsPublic';
 
 /** Public pages without an inner banner; their owner notices render from the app shell. */
@@ -284,26 +287,28 @@ function SiteAnnouncementBanner({ currentPage }: { currentPage: PageView }) {
             className={`relative w-full overflow-x-clip ${toneClass} transition-colors${deviceClass ? ` ${deviceClass}` : ''}`}
             style={isCustom ? { backgroundColor: bar.backgroundColor, color: bar.textColor } : undefined}
           >
-            <div className="mx-auto flex min-h-[30px] max-w-[1440px] items-center justify-center ps-3 pe-9 py-1 sm:h-[34px] sm:min-h-[34px] sm:px-12 sm:py-0">
-              <div className="flex min-w-0 flex-wrap items-center justify-center gap-x-2 gap-y-0.5 text-center sm:flex-nowrap sm:gap-x-3">
+            <div className="mx-auto flex h-9 min-h-9 max-w-[1440px] items-center justify-center ps-3 pe-8 sm:h-[34px] sm:min-h-[34px] sm:px-12 sm:py-0">
+              <div className="flex min-w-0 max-w-full flex-nowrap items-center justify-center gap-x-1.5 text-center sm:gap-x-3">
                 {bar.iconImage ? (
-                  <CmsImage value={bar.iconImage} alt="" className="h-4 w-4 shrink-0 object-contain" />
+                  <CmsImage value={bar.iconImage} alt="" className="h-3.5 w-3.5 shrink-0 object-contain sm:h-4 sm:w-4" />
                 ) : Icon ? (
-                  <Icon size={13} strokeWidth={1.9} aria-hidden="true" className="shrink-0 opacity-90" />
+                  <Icon size={12} strokeWidth={1.9} aria-hidden="true" className="shrink-0 opacity-90 sm:h-[13px] sm:w-[13px]" />
                 ) : null}
-                <p className="truncate max-w-[68vw] sm:max-w-none text-[11px] font-medium leading-tight tracking-[0.01em] text-inherit sm:whitespace-nowrap sm:text-[12px]">
+                <p
+                  className={`truncate text-[11px] font-bold leading-tight tracking-[0.005em] text-inherit sm:max-w-none sm:whitespace-nowrap sm:text-[12px] sm:font-medium ${
+                    ctaLabel ? 'max-w-[58vw]' : 'max-w-[84vw]'
+                  }`}
+                >
                   {headline}
                 </p>
                 {ctaLabel && (
                   <button
                     type="button"
                     onClick={handleCtaClick}
-                    className={`inline-flex shrink-0 items-center gap-0.5 whitespace-nowrap text-[11px] font-semibold leading-tight underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C79A54] rounded-sm cursor-pointer sm:gap-1 sm:text-[12px] ${linkClass}${
-                      compactMobile ? ' max-sm:hidden' : ''
-                    }`}
+                    className={`inline-flex shrink-0 items-center gap-0.5 whitespace-nowrap text-[10px] font-semibold leading-tight underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C79A54] rounded-sm cursor-pointer sm:gap-1 sm:text-[12px] ${linkClass}`}
                   >
                     <span>{ctaLabel}</span>
-                    <CtaArrow size={11} strokeWidth={1.9} aria-hidden="true" className="shrink-0" />
+                    <CtaArrow size={10} strokeWidth={1.9} aria-hidden="true" className="shrink-0" />
                   </button>
                 )}
               </div>
@@ -313,9 +318,9 @@ function SiteAnnouncementBanner({ currentPage }: { currentPage: PageView }) {
                 type="button"
                 onClick={() => setDismissed((prev) => new Set(prev).add(bar.id))}
                 aria-label={isEn ? 'Dismiss announcement' : 'إغلاق الشريط الإعلاني'}
-                className={`absolute end-1 top-1/2 -translate-y-1/2 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C79A54] cursor-pointer sm:end-4 sm:h-6 sm:w-6 lg:end-6 ${closeClass}`}
+                className={`absolute end-1 top-1/2 -translate-y-1/2 inline-flex h-7 w-7 items-center justify-center rounded-full transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C79A54] cursor-pointer sm:end-4 sm:h-6 sm:w-6 lg:end-6 ${closeClass}`}
               >
-                <X size={13} strokeWidth={1.75} aria-hidden="true" />
+                <X size={12} strokeWidth={1.75} aria-hidden="true" />
               </button>
             )}
           </div>
@@ -387,21 +392,33 @@ function LatestListingsShowcaseHeader({
   const DirArrow = isEn ? ArrowRight : ArrowLeft;
 
   return (
-    <div className="mb-4 flex flex-col gap-1.5 border-b border-[var(--color-border)] pb-3 sm:mb-5 sm:flex-row sm:items-end sm:justify-between sm:gap-4 sm:pb-3.5">
-      <div className="text-center sm:text-start">
+    <div className="mb-2 flex flex-row items-center justify-between gap-2 border-b border-[#E8DEC8]/70 pb-1.5 dark:border-white/10 sm:mb-5 sm:items-end sm:border-[var(--color-border)] sm:gap-4 sm:pb-3.5">
+      <div className="text-start min-w-0 flex-1 flex items-center gap-1.5 sm:block">
+        <span
+          className="sm:hidden w-[3px] h-3.5 rounded-full bg-gradient-to-b from-[#D5A95A] to-[#8C5E22] shrink-0"
+          aria-hidden="true"
+        />
         <div
-          className={`text-[11px] font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] ${
+          className={`hidden sm:block text-[11px] font-extrabold text-[var(--color-gold-hover)] dark:text-[var(--color-gold)] ${
             isEn ? 'uppercase tracking-[0.16em]' : ''
           }`}
         >
           {override(section?.eyebrow, isEn ? 'Listing Showcase' : 'أحدث العروض المعتمدة')}
         </div>
-        <h2
-          id="home-latest-listings-heading"
-          className="mt-0.5 font-display text-[22px] font-black leading-[1.18] tracking-tight text-[var(--color-ink)] sm:mt-1 sm:text-[30px]"
-        >
-          {override(section?.title, isEn ? 'Latest Livestock Listings' : 'حلال معروض الآن')}
-        </h2>
+        <div className="flex items-baseline gap-1.5 min-w-0 sm:block">
+          <h2
+            id="home-latest-listings-heading"
+            className="font-display text-[15px] font-extrabold leading-tight tracking-tight text-[#2B1B10] dark:text-[#F6EFE2] truncate sm:mt-1 sm:text-[30px] sm:font-black sm:leading-[1.18] sm:text-[var(--color-ink)]"
+          >
+            {override(section?.title, isEn ? 'Latest Livestock Listings' : 'حلال معروض الآن')}
+          </h2>
+          <span
+            className="sm:hidden inline-flex items-center rounded-full bg-[#F3E9D8] dark:bg-white/10 px-1.5 py-[1px] text-[9.5px] font-bold text-[#7A5628] dark:text-[#E6C891] tabular-nums shrink-0"
+            aria-live="polite"
+          >
+            {count.toLocaleString('en-US')}
+          </span>
+        </div>
         <p className="mt-1 hidden text-[13.5px] text-[var(--color-muted)] sm:block">
           {override(
             section?.subtitle,
@@ -412,22 +429,23 @@ function LatestListingsShowcaseHeader({
         </p>
       </div>
 
-      <div className="hidden sm:flex shrink-0 items-center gap-3">
+      <div className="flex shrink-0 items-center gap-2 sm:gap-3">
         <p
-          className="text-[13px] font-semibold text-[var(--color-muted)] tabular-nums"
+          className="hidden sm:block text-[13px] font-semibold text-[var(--color-muted)] tabular-nums"
           aria-live="polite"
         >
           <strong className="text-[var(--color-ink)]">{count.toLocaleString('en-US')}</strong>{' '}
           {isEn ? 'listings' : 'إعلان'}
         </p>
-        <span aria-hidden="true" className="h-4 w-px bg-[var(--color-border)]" />
-        <button
+        <span aria-hidden="true" className="hidden sm:block h-4 w-px bg-[var(--color-border)]" />
+          <button
           type="button"
           onClick={onBrowseAll}
-          className="inline-flex items-center gap-1.5 text-[13px] font-extrabold text-[var(--color-green-ink)] hover:underline cursor-pointer whitespace-nowrap"
+          className="inline-flex items-center gap-0.5 sm:gap-1.5 text-[10.5px] sm:text-[13px] font-bold sm:font-extrabold text-[#8A612E] dark:text-[#E2B96D] sm:text-[var(--color-green-ink)] hover:underline cursor-pointer whitespace-nowrap"
         >
-          <span>{isEn ? 'Explore Marketplace' : 'عرض جميع الإعلانات'}</span>
-          <DirArrow className="h-4 w-4" aria-hidden="true" />
+          <span className="hidden sm:inline">{isEn ? 'Explore Marketplace' : 'عرض جميع الإعلانات'}</span>
+          <span className="sm:hidden">{isEn ? 'See all' : 'عرض المزيد'}</span>
+          <DirArrow className="h-3 w-3 sm:h-4 sm:w-4 shrink-0" aria-hidden="true" />
         </button>
       </div>
     </div>
@@ -435,17 +453,24 @@ function LatestListingsShowcaseHeader({
 }
 
 /** Home showcase pagination/grid driven by the owner's section limit, layout and density presets. */
-function useShowcaseGrid(section: CmsHomeSection | undefined) {
+function useShowcaseGrid(section: CmsHomeSection | undefined, listingCount: number) {
   const { docs } = useCms();
-  const responsive = docs.responsive;
-  const mobile = responsive.listingGridMobile === 'double' ? 'grid-cols-1 min-[360px]:grid-cols-2' : 'grid-cols-1';
-  const tablet = responsive.listingGridTablet === 'three' ? 'sm:grid-cols-2 md:grid-cols-3' : 'sm:grid-cols-2';
-  const desktop = section?.layout === 'three-columns' ? 'lg:grid-cols-3' : 'lg:grid-cols-3 xl:grid-cols-4';
-  return { pageSize: section?.limit || 8, gridClass: `grid ${mobile} gap-4 ${tablet} ${desktop} sm:gap-5` };
+  return {
+    pageSize: section?.limit || 8,
+    gridClass: buildHomeShowcaseGridClass(section, docs.responsive, listingCount),
+  };
 }
 
-function ShowcaseGrid({ section, children }: { section: CmsHomeSection; children: ReactNode }) {
-  const { gridClass } = useShowcaseGrid(section);
+function ShowcaseGrid({
+  section,
+  listingCount,
+  children,
+}: {
+  section: CmsHomeSection;
+  listingCount: number;
+  children: ReactNode;
+}) {
+  const { gridClass } = useShowcaseGrid(section, listingCount);
   return <div className={gridClass}>{children}</div>;
 }
 
@@ -1405,8 +1430,21 @@ export default function App() {
     phone?: string;
     email?: string;
     password: string;
+    turnstileToken?: string;
   }) => {
     const res = await api.login(payload);
+    setCsrfToken(res.csrfToken);
+    await loadAllData();
+    notify(`مرحباً ${res.user.name}`);
+    finishPostAuthNavigation();
+  };
+
+  const handleAdminPortalLogin = async (payload: {
+    username: string;
+    password: string;
+    turnstileToken?: string;
+  }) => {
+    const res = await api.login({ ...payload, loginContext: 'admin_portal' });
     setCsrfToken(res.csrfToken);
     await loadAllData();
     notify(`مرحباً ${res.user.name}`);
@@ -1418,7 +1456,8 @@ export default function App() {
     phone: string,
     password: string,
     role: 'buyer' | 'seller',
-    email?: string
+    email?: string,
+    turnstileToken?: string
   ) => {
     const res = await api.register({
       name,
@@ -1426,6 +1465,7 @@ export default function App() {
       ...(email ? { email } : {}),
       password,
       role,
+      ...(turnstileToken ? { turnstileToken } : {}),
     });
     if (res.outcome === 'acknowledged') {
       notify(res.message);
@@ -1715,7 +1755,10 @@ export default function App() {
         id="main-content"
         className="min-h-screen bg-[var(--color-canvas)] flex items-center justify-center"
       >
-        <div className="text-center space-y-2">
+        <div className="text-center space-y-3" role="status" aria-live="polite">
+          <span className="inline-flex h-14 w-14 opacity-90" aria-hidden="true">
+            <BrandLogo variant="loader" loading="eager" className="h-full w-full object-contain" />
+          </span>
           <h1 className="font-display text-2xl font-extrabold text-[var(--color-green-ink)]">
             رِفاد
           </h1>
@@ -1781,7 +1824,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                   aria-labelledby="home-latest-listings-heading"
                   className="bg-[var(--color-canvas)] scroll-mt-20 transition-colors"
                 >
-                  <div className="mx-auto max-w-[1280px] px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+                  <div className="mx-auto max-w-[1280px] px-3 py-3.5 sm:px-6 sm:py-14 lg:px-8">
                     {/* Showcase Header */}
                     <LatestListingsShowcaseHeader
                       count={homeFilteredListings.length}
@@ -1796,9 +1839,9 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                       }
                     />
 
-                {/* Quick Breed Tabs */}
+                {/* Quick Breed Tabs — sleek single-line horizontal rail on mobile, wrap on desktop */}
                 <div
-                  className="mb-3.5 flex flex-nowrap sm:flex-wrap gap-2 overflow-x-auto no-scrollbar pb-1"
+                  className="mb-1.5 sm:mb-3.5 flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden -mx-3 px-3 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible sm:gap-2 w-[calc(100%+1.5rem)] sm:w-full"
                   aria-label={isEn ? 'Quick filter by breed' : 'تصفية سريعة حسب السلالة'}
                 >
                   <button
@@ -1808,13 +1851,13 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                       setHomeBreedFilter('all');
                       setHomePage(1);
                     }}
-                    className={`shrink-0 rounded-full border min-h-[38px] px-4 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer ${
+                    className={`shrink-0 h-[26px] sm:h-auto sm:min-h-[38px] px-2.5 sm:px-4 sm:py-1.5 rounded-full border text-[10.5px] sm:text-[13px] font-bold leading-none whitespace-nowrap transition-all duration-150 cursor-pointer ${
                       homeBreedFilter === 'all'
-                        ? 'border-[#3D2310] bg-[#3D2310] text-white dark:border-[#C79A54] dark:bg-[#C79A54] dark:text-[#1A140D]'
-                        : 'border-[var(--color-border)] bg-[var(--color-canvas)] text-[#2A1B10] dark:text-[#F4EBDD] hover:border-[#4A2A15]/45'
+                        ? 'border-[#3D2310] bg-[#3D2310] text-[#FAF5EC] shadow-[0_2px_8px_-3px_rgba(61,35,16,0.45)] dark:border-[#C79A54] dark:bg-[#C79A54] dark:text-[#1A140D]'
+                        : 'border-[#E6DAC6] dark:border-[var(--color-border)] bg-[var(--color-surface)] text-[#594431] dark:text-[#F4EBDD] hover:border-[#C79A54]/70'
                     }`}
                   >
-                    {isEn ? 'All Listings' : 'جميع الإعلانات'}
+                    {isEn ? 'All' : 'الكل'}
                   </button>
                   {bootstrap.breeds.map((b) => (
                     <button
@@ -1825,10 +1868,10 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                         setHomeBreedFilter(b.id);
                         setHomePage(1);
                       }}
-                      className={`shrink-0 rounded-full border min-h-[38px] px-4 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer ${
+                      className={`shrink-0 h-[26px] sm:h-auto sm:min-h-[38px] px-2.5 sm:px-4 sm:py-1.5 rounded-full border text-[10.5px] sm:text-[13px] font-bold leading-none whitespace-nowrap transition-all duration-150 cursor-pointer ${
                         homeBreedFilter === b.id
-                          ? 'border-[#3D2310] bg-[#3D2310] text-white dark:border-[#C79A54] dark:bg-[#C79A54] dark:text-[#1A140D]'
-                          : 'border-[var(--color-border)] bg-[var(--color-canvas)] text-[#2A1B10] dark:text-[#F4EBDD] hover:border-[#4A2A15]/45'
+                          ? 'border-[#3D2310] bg-[#3D2310] text-[#FAF5EC] shadow-[0_2px_8px_-3px_rgba(61,35,16,0.45)] dark:border-[#C79A54] dark:bg-[#C79A54] dark:text-[#1A140D]'
+                          : 'border-[#E6DAC6] dark:border-[var(--color-border)] bg-[var(--color-surface)] text-[#594431] dark:text-[#F4EBDD] hover:border-[#C79A54]/70'
                       }`}
                     >
                       {trBreedName(b.name, lang)}
@@ -1836,9 +1879,10 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                   ))}
                 </div>
 
-                {/* Filter Info & Sort Row */}
-                <div className="mb-5 flex items-center justify-between gap-2 sm:gap-4 flex-wrap">
-                  <div className="flex min-h-9 min-w-0 flex-wrap items-center gap-2 text-[12px] text-[var(--color-muted)]">
+                {/* Compact Luxury Filter & Sort Utility Row */}
+                <div className="mb-2.5 sm:mb-5 flex items-center justify-between gap-2 sm:gap-4">
+                  {/* Desktop filter summary line (hidden on mobile unless a filter is active) */}
+                  <div className="hidden sm:flex min-h-9 min-w-0 flex-wrap items-center gap-2 text-[12px] text-[var(--color-muted)]">
                     <SlidersHorizontal className="h-4 w-4 shrink-0" aria-hidden="true" />
                     {homeBreedFilter !== 'all' || homeRegionFilter !== 'all' ? (
                       <>
@@ -1883,81 +1927,128 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                     )}
                   </div>
 
-                  <div className="flex items-center gap-2.5 flex-wrap">
-                    {bootstrap.regions.length > 0 && (
-                      <div className="relative shrink-0">
-                        <MapPin
-                          className="pointer-events-none absolute top-1/2 -translate-y-1/2 start-3.5 h-3.5 w-3.5 text-[var(--color-gold)]"
+                  {/* Sleek inline Region + Sort controls (and mobile clear chip when filtered) */}
+                  <div className="flex w-full sm:w-auto items-center justify-between sm:justify-end gap-1.5 sm:gap-2.5">
+                    <div className="flex items-center gap-1.5 min-w-0">
+                      {bootstrap.regions.length > 0 && (
+                        <div className="relative min-w-0 max-w-[148px] sm:max-w-none shrink-0 h-[26px] sm:h-10 rounded-full border border-[#E6DAC6] dark:border-[var(--color-border)] bg-[var(--color-surface)] sm:bg-[var(--color-canvas)] focus-within:border-[#4A2A15] flex items-center transition-colors">
+                          <MapPin
+                            className="pointer-events-none absolute top-1/2 -translate-y-1/2 start-2 sm:start-3.5 h-2.5 w-2.5 sm:h-3.5 sm:w-3.5 text-[#C79A54]"
+                            aria-hidden="true"
+                          />
+                          <span
+                            aria-hidden="true"
+                            className="sm:hidden pointer-events-none block truncate ps-5.5 pe-4.5 text-[10px] font-semibold text-[#3B2918] dark:text-[#F4EBDD]"
+                          >
+                            {homeRegionFilter === 'all'
+                              ? isEn
+                                ? 'All Regions'
+                                : 'كل المناطق'
+                              : trRegionName(
+                                  bootstrap.regions.find((r) => r.id === homeRegionFilter)?.name,
+                                  lang
+                                )}
+                          </span>
+                          <StyledSelect
+                            aria-label={isEn ? 'Filter by region' : 'تصفية حسب المنطقة'}
+                            value={homeRegionFilter}
+                            onChange={(e) => {
+                              setHomeRegionFilter(e.target.value);
+                              setHomePage(1);
+                            }}
+                            className="absolute inset-0 h-full w-full opacity-0 text-[16px] sm:static sm:opacity-100 sm:h-10 sm:w-auto sm:appearance-none sm:rounded-full sm:border-0 sm:bg-transparent sm:ps-9 sm:pe-8 sm:text-[13px] font-semibold text-[#2A1B10] dark:text-[#F4EBDD] outline-none cursor-pointer"
+                          >
+                            <option value="all">{isEn ? 'All Regions' : 'كل المناطق'}</option>
+                            {bootstrap.regions
+                              .filter((reg) =>
+                                publishedListings.some((listing) => listing.regionId === reg.id)
+                              )
+                              .map((reg) => (
+                                <option key={reg.id} value={reg.id}>
+                                  {trRegionName(reg.name, lang)}
+                                </option>
+                              ))}
+                          </StyledSelect>
+                          <ChevronDown
+                            className="pointer-events-none absolute top-1/2 -translate-y-1/2 end-1.5 sm:end-3 h-2.5 w-2.5 sm:w-[14px] sm:h-[14px] text-[#8B7560] dark:text-[#C8B9A6]"
+                            aria-hidden="true"
+                          />
+                        </div>
+                      )}
+
+                      <div className="relative min-w-0 max-w-[148px] sm:max-w-none shrink-0 h-[26px] sm:h-10 rounded-full border border-[#E6DAC6] dark:border-[var(--color-border)] bg-[var(--color-surface)] sm:bg-[var(--color-canvas)] focus-within:border-[#4A2A15] flex items-center transition-colors">
+                        <ArrowUpDown
+                          className="pointer-events-none absolute top-1/2 -translate-y-1/2 start-2 sm:start-3.5 h-2.5 w-2.5 sm:h-3.5 sm:w-3.5 text-[#C79A54]"
                           aria-hidden="true"
                         />
-                        <select
-                          aria-label={isEn ? 'Filter by region' : 'تصفية حسب المنطقة'}
-                          value={homeRegionFilter}
+                        <span
+                          aria-hidden="true"
+                          className="sm:hidden pointer-events-none block truncate ps-5.5 pe-4.5 text-[10px] font-semibold text-[#3B2918] dark:text-[#F4EBDD]"
+                        >
+                          {homeSortBy === 'recommended'
+                            ? isEn ? 'Recommended' : 'المقترحة'
+                            : homeSortBy === 'newest'
+                            ? isEn ? 'Newest' : 'الأحدث'
+                            : homeSortBy === 'price-asc'
+                            ? isEn ? 'Lowest Price' : 'الأقل سعراً'
+                            : homeSortBy === 'price-desc'
+                            ? isEn ? 'Highest Price' : 'الأعلى سعراً'
+                            : isEn ? 'Most Viewed' : 'الأكثر مشاهدة'}
+                        </span>
+                        <StyledSelect
+                          aria-label={isEn ? 'Sort listings' : 'ترتيب الإعلانات'}
+                          value={homeSortBy}
                           onChange={(e) => {
-                            setHomeRegionFilter(e.target.value);
+                            setHomeSortBy(
+                              e.target.value as
+                                | 'recommended'
+                                | 'newest'
+                                | 'price-asc'
+                                | 'price-desc'
+                                | 'most-viewed'
+                            );
                             setHomePage(1);
                           }}
-                          className="h-10 appearance-none rounded-full border border-[var(--color-border)] bg-[var(--color-canvas)] ps-9 pe-8 text-[13px] font-semibold text-[#2A1B10] dark:text-[#F4EBDD] outline-none focus:border-[#4A2A15] cursor-pointer"
+                          className="absolute inset-0 h-full w-full opacity-0 text-[16px] sm:static sm:opacity-100 sm:h-10 sm:w-auto sm:appearance-none sm:rounded-full sm:border-0 sm:bg-transparent sm:ps-9 sm:pe-8 sm:text-[13px] font-semibold text-[#2A1B10] dark:text-[#F4EBDD] outline-none cursor-pointer"
                         >
-                          <option value="all">{isEn ? 'All Regions' : 'كل المناطق'}</option>
-                          {bootstrap.regions
-                            .filter((reg) =>
-                              publishedListings.some((listing) => listing.regionId === reg.id)
-                            )
-                            .map((reg) => (
-                              <option key={reg.id} value={reg.id}>
-                                {trRegionName(reg.name, lang)}
-                              </option>
-                            ))}
-                        </select>
+                          <option value="recommended">{isEn ? 'Recommended' : 'المقترحة'}</option>
+                          <option value="newest">{isEn ? 'Newest First' : 'الأحدث نشراً'}</option>
+                          <option value="price-asc">{isEn ? 'Lowest Price' : 'الأقل سعراً'}</option>
+                          <option value="price-desc">{isEn ? 'Highest Price' : 'الأعلى سعراً'}</option>
+                          <option value="most-viewed">{isEn ? 'Most Viewed' : 'الأكثر مشاهدة'}</option>
+                        </StyledSelect>
                         <ChevronDown
-                          size={14}
-                          className="pointer-events-none absolute top-1/2 -translate-y-1/2 end-3 text-[var(--color-muted)]"
+                          className="pointer-events-none absolute top-1/2 -translate-y-1/2 end-1.5 sm:end-3 h-2.5 w-2.5 sm:w-[14px] sm:h-[14px] text-[#8B7560] dark:text-[#C8B9A6]"
                           aria-hidden="true"
                         />
                       </div>
-                    )}
+                    </div>
 
-                    <div className="relative shrink-0">
-                      <select
-                        aria-label={isEn ? 'Sort listings' : 'ترتيب الإعلانات'}
-                        value={homeSortBy}
-                        onChange={(e) => {
-                          setHomeSortBy(
-                            e.target.value as
-                              | 'recommended'
-                              | 'newest'
-                              | 'price-asc'
-                              | 'price-desc'
-                              | 'most-viewed'
-                          );
+                    {(homeBreedFilter !== 'all' || homeRegionFilter !== 'all') && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setHomeBreedFilter('all');
+                          setHomeRegionFilter('all');
                           setHomePage(1);
                         }}
-                        className="h-10 min-w-[148px] appearance-none rounded-full border-[1.5px] border-[#4A2A15] dark:border-[#C79A54] bg-[var(--color-canvas)] ps-4 pe-9 text-[13px] font-semibold text-[#2A1B10] dark:text-[#F4EBDD] outline-none cursor-pointer"
+                        className="sm:hidden inline-flex h-[24px] shrink-0 items-center gap-0.5 rounded-full border border-[#DFC79C] bg-[#FDF7EC] dark:border-[#C79A54]/45 dark:bg-[#2E2317] px-2 text-[9.5px] font-bold text-[#8A5E22] dark:text-[#E6C891] whitespace-nowrap cursor-pointer"
                       >
-                        <option value="recommended">{isEn ? 'Recommended' : 'المقترحة'}</option>
-                        <option value="newest">{isEn ? 'Newest First' : 'الأحدث نشراً'}</option>
-                        <option value="price-asc">{isEn ? 'Lowest Price' : 'الأقل سعراً'}</option>
-                        <option value="price-desc">{isEn ? 'Highest Price' : 'الأعلى سعراً'}</option>
-                        <option value="most-viewed">{isEn ? 'Most Viewed' : 'الأكثر مشاهدة'}</option>
-                      </select>
-                      <ChevronDown
-                        size={14}
-                        className="pointer-events-none absolute top-1/2 -translate-y-1/2 end-3.5 text-[#2A1B10] dark:text-[#F4EBDD]"
-                        aria-hidden="true"
-                      />
-                    </div>
+                        <X className="h-2.5 w-2.5 shrink-0" aria-hidden="true" />
+                        <span>{isEn ? 'Clear' : 'مسح'}</span>
+                      </button>
+                    )}
                   </div>
                 </div>
 
                 {/* Listings Grid or Empty State */}
                 {showcaseListings.length === 0 ? (
-                  <div className="rounded-2xl border border-dashed border-[var(--color-border)] bg-[var(--color-cream)]/45 px-6 py-14 text-center">
+                  <div className="rounded-xl sm:rounded-2xl border border-dashed border-[var(--color-border)] bg-[var(--color-cream)]/45 px-4 py-8 sm:px-6 sm:py-14 text-center">
                     <Search
-                      className="mx-auto h-7 w-7 text-[var(--color-gold)]"
+                      className="mx-auto h-6 w-6 sm:h-7 sm:w-7 text-[var(--color-gold)]"
                       aria-hidden="true"
                     />
-                    <h3 className="mt-4 text-[18px] font-extrabold text-[var(--color-ink)]">
+                    <h3 className="mt-2.5 sm:mt-4 text-[15px] sm:text-[18px] font-extrabold text-[var(--color-ink)]">
                       <ShowcaseEmptyTitle
                         hasBreed={homeBreedFilter !== 'all'}
                         breedName={
@@ -1968,10 +2059,10 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                         }
                       />
                     </h3>
-                    <p className="mt-2 text-[14px] text-[var(--color-muted)] max-w-xl mx-auto">
+                    <p className="mt-1.5 sm:mt-2 text-[12px] sm:text-[14px] text-[var(--color-muted)] max-w-xl mx-auto">
                       <ShowcaseEmptyText />
                     </p>
-                    <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                    <div className="mt-3.5 sm:mt-5 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
                       <button
                         type="button"
                         onClick={() => {
@@ -1979,21 +2070,21 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                           setHomeRegionFilter('all');
                           setHomePage(1);
                         }}
-                        className="rounded-lg border border-[var(--color-green)] bg-[var(--color-green)] px-5 py-2.5 text-[13px] font-bold text-white hover:bg-[var(--color-green-hover)] cursor-pointer"
+                        className="rounded-lg border border-[var(--color-green)] bg-[var(--color-green)] px-3.5 py-2 sm:px-5 sm:py-2.5 text-[11.5px] sm:text-[13px] font-bold text-white hover:bg-[var(--color-green-hover)] cursor-pointer"
                       >
                         {isEn ? 'Show All Breeds' : 'عرض جميع السلالات'}
                       </button>
                       <button
                         type="button"
                         onClick={() => navigate('breeds')}
-                        className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-2.5 text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] cursor-pointer"
+                        className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-2 sm:px-5 sm:py-2.5 text-[11.5px] sm:text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] cursor-pointer"
                       >
                         {isEn ? 'Seasonal Price Index' : 'مؤشر الأسعار الموسمي'}
                       </button>
                     </div>
                   </div>
                 ) : (
-                  <ShowcaseGrid section={section}>
+                  <ShowcaseGrid section={section} listingCount={showcaseListings.length}>
                     {showcaseListings.map((listing) => (
                       <ListingCard
                         key={listing.id}
@@ -2020,29 +2111,29 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                 {showcaseTotalPages > 1 && (
                   <nav
                     aria-label={isEn ? 'Listings pagination' : 'صفحات الإعلانات'}
-                    className="mt-6 flex items-center justify-center gap-4"
+                    className="mt-4 sm:mt-6 flex items-center justify-center gap-3 sm:gap-4"
                   >
                     <button
                       type="button"
                       onClick={() => setHomePage((p) => Math.max(1, p - 1))}
                       disabled={showcaseSafePage <= 1}
-                      className="inline-flex h-10 items-center gap-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                      className="inline-flex h-8 sm:h-10 items-center gap-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 sm:px-4 text-[11.5px] sm:text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
                     >
                       {isEn ? (
-                        <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                        <ChevronLeft className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                       ) : (
-                        <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                        <ChevronRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                       )}
                       <span>{isEn ? 'Previous' : 'السابق'}</span>
                     </button>
-                    <span className="text-[13px] font-semibold text-[var(--color-muted)] tabular-nums">
+                    <span className="text-[11.5px] sm:text-[13px] font-semibold text-[var(--color-muted)] tabular-nums">
                       {showcaseSafePage} / {showcaseTotalPages}
                     </span>
                     <button
                       type="button"
                       onClick={() => setHomePage((p) => Math.min(showcaseTotalPages, p + 1))}
                       disabled={showcaseSafePage >= showcaseTotalPages}
-                      className="inline-flex h-10 items-center gap-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                      className="inline-flex h-8 sm:h-10 items-center gap-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 sm:px-4 text-[11.5px] sm:text-[13px] font-bold text-[var(--color-ink)] hover:border-[var(--color-border)] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
                     >
                       <span>{isEn ? 'Next' : 'التالي'}</span>
                       {isEn ? (
@@ -2055,7 +2146,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                 )}
 
                 {/* Bottom Action Buttons */}
-                <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+                <div className="mt-3.5 sm:mt-7 flex flex-nowrap items-center justify-center gap-1.5 sm:gap-3">
                   <button
                     type="button"
                     onClick={() => {
@@ -2067,7 +2158,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                         },
                       });
                     }}
-                    className="min-h-[44px] inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[var(--color-green)] hover:bg-[var(--color-green-hover)] text-white text-sm font-bold transition-colors cursor-pointer shadow-xs"
+                    className="min-h-[28px] sm:min-h-[44px] flex-1 sm:flex-initial inline-flex items-center justify-center gap-1 sm:gap-2 px-2.5 sm:px-6 py-1 sm:py-2.5 rounded-md sm:rounded-xl bg-[var(--color-green)] hover:bg-[var(--color-green-hover)] text-white text-[10px] sm:text-sm font-bold whitespace-nowrap transition-colors cursor-pointer shadow-xs"
                   >
                     <span>
                       {isEn
@@ -2075,18 +2166,18 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
                         : `عرض جميع الإعلانات (${publishedListingsTotal || publishedListings.length})`}
                     </span>
                     {isEn ? (
-                      <ArrowRight size={16} aria-hidden="true" />
+                      <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
                     ) : (
-                      <ArrowLeft size={16} aria-hidden="true" />
+                      <ArrowLeft className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
                     )}
                   </button>
 
                   <button
                     type="button"
                     onClick={() => navigate('add')}
-                    className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border)] hover:bg-[var(--color-surface-warm)] text-[var(--color-ink)] text-sm font-bold transition-colors cursor-pointer"
+                    className="min-h-[28px] sm:min-h-[44px] flex-1 sm:flex-initial inline-flex items-center justify-center gap-1 sm:gap-2 px-2.5 sm:px-5 py-1 sm:py-2.5 rounded-md sm:rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border)] hover:bg-[var(--color-surface-warm)] text-[var(--color-ink)] text-[10px] sm:text-sm font-bold whitespace-nowrap transition-colors cursor-pointer"
                   >
-                    <Plus size={16} className="text-[var(--color-green-ink)]" aria-hidden="true" />
+                    <Plus className="w-3 h-3 text-[var(--color-green-ink)] sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
                     <span>{isEn ? 'Post Listing' : 'أضف إعلانك'}</span>
                   </button>
                 </div>
@@ -2166,7 +2257,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
             ? ''
             : showDetailBottomBar
             ? 'pb-[calc(8.75rem+env(safe-area-inset-bottom))] lg:pb-0'
-            : 'pb-[calc(5.25rem+env(safe-area-inset-bottom))] md:pb-0'
+            : ''
         }`}
       >
         {!dashboardShell && <SiteAnnouncementBanner currentPage={page} />}
@@ -2428,6 +2519,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
             }}
             googleAuth={bootstrap.googleAuth}
             facebookAuth={bootstrap.facebookAuth}
+            integrations={bootstrap.integrations}
             onGoogleSuccess={handleGoogleAuthSuccess}
             onLogin={handleLogin}
             onRegister={handleRegister}
@@ -2619,6 +2711,7 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
             onNavigate={(nextPage) => navigate(nextPage)}
             onNotify={notify}
             embedded={false}
+            integrations={bootstrap?.integrations}
           />
         )}
 
@@ -2872,7 +2965,8 @@ const renderHomeSection = (key: HomeBuiltinSection, section: CmsHomeSection): Re
           ) : (
             <AdminLoginPortal
               currentUser={bootstrap.currentUser}
-              onLogin={handleLogin}
+              integrations={bootstrap.integrations}
+              onLogin={handleAdminPortalLogin}
               onLogout={handleLogout}
               onBackToMarketplace={() => navigate('home')}
               onOpenUserAccount={() => navigate('dashboard', { dashboardTab: 'profile' })}
